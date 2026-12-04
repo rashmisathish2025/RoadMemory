@@ -1,0 +1,5016 @@
+{
+  "intersections": [
+    {
+      "node_id": "NODE_728330708",
+      "osm_node_id": "728330708",
+      "unity_x_m": 303.4308,
+      "unity_z_m": -10.279,
+      "degree": 5
+    },
+    {
+      "node_id": "NODE_1034973038",
+      "osm_node_id": "1034973038",
+      "unity_x_m": 168.8972,
+      "unity_z_m": -115.7471,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1034973040",
+      "osm_node_id": "1034973040",
+      "unity_x_m": 69.5163,
+      "unity_z_m": -112.0863,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1034973048",
+      "osm_node_id": "1034973048",
+      "unity_x_m": 204.1412,
+      "unity_z_m": -132.3436,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1034973049",
+      "osm_node_id": "1034973049",
+      "unity_x_m": 298.4542,
+      "unity_z_m": -121.0193,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035391382",
+      "osm_node_id": "1035391382",
+      "unity_x_m": 159.5662,
+      "unity_z_m": 245.0514,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035391385",
+      "osm_node_id": "1035391385",
+      "unity_x_m": 87.9672,
+      "unity_z_m": 394.683,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035400436",
+      "osm_node_id": "1035400436",
+      "unity_x_m": 75.4624,
+      "unity_z_m": 249.8744,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035404684",
+      "osm_node_id": "1035404684",
+      "unity_x_m": 99.4043,
+      "unity_z_m": 513.3541,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035415354",
+      "osm_node_id": "1035415354",
+      "unity_x_m": 222.979,
+      "unity_z_m": 495.9757,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035415361",
+      "osm_node_id": "1035415361",
+      "unity_x_m": 81.6066,
+      "unity_z_m": 329.8254,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035421344",
+      "osm_node_id": "1035421344",
+      "unity_x_m": 556.3746,
+      "unity_z_m": 303.6067,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035421345",
+      "osm_node_id": "1035421345",
+      "unity_x_m": 891.8937,
+      "unity_z_m": 356.0031,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035421348",
+      "osm_node_id": "1035421348",
+      "unity_x_m": 320.3439,
+      "unity_z_m": 311.0182,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035426765",
+      "osm_node_id": "1035426765",
+      "unity_x_m": 515.9871,
+      "unity_z_m": 439.0266,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035426767",
+      "osm_node_id": "1035426767",
+      "unity_x_m": 323.2253,
+      "unity_z_m": 429.1204,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035426769",
+      "osm_node_id": "1035426769",
+      "unity_x_m": 539.091,
+      "unity_z_m": 436.3374,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035426773",
+      "osm_node_id": "1035426773",
+      "unity_x_m": 429.646,
+      "unity_z_m": 434.438,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035426774",
+      "osm_node_id": "1035426774",
+      "unity_x_m": 230.3568,
+      "unity_z_m": 423.7385,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035448715",
+      "osm_node_id": "1035448715",
+      "unity_x_m": 361.2231,
+      "unity_z_m": 308.5214,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035448736",
+      "osm_node_id": "1035448736",
+      "unity_x_m": 408.3995,
+      "unity_z_m": 432.8873,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035448737",
+      "osm_node_id": "1035448737",
+      "unity_x_m": 266.8692,
+      "unity_z_m": 425.1125,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035448738",
+      "osm_node_id": "1035448738",
+      "unity_x_m": 91.5945,
+      "unity_z_m": 432.6518,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035448740",
+      "osm_node_id": "1035448740",
+      "unity_x_m": 368.7313,
+      "unity_z_m": 431.7572,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035454035",
+      "osm_node_id": "1035454035",
+      "unity_x_m": 437.6151,
+      "unity_z_m": 674.2554,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035454037",
+      "osm_node_id": "1035454037",
+      "unity_x_m": 441.9796,
+      "unity_z_m": 695.6556,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035469399",
+      "osm_node_id": "1035469399",
+      "unity_x_m": -61.3047,
+      "unity_z_m": -109.0278,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_1035470407",
+      "osm_node_id": "1035470407",
+      "unity_x_m": -127.5712,
+      "unity_z_m": -108.8253,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035481767",
+      "osm_node_id": "1035481767",
+      "unity_x_m": 6.0073,
+      "unity_z_m": -8.0872,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_1035513586",
+      "osm_node_id": "1035513586",
+      "unity_x_m": 163.2526,
+      "unity_z_m": -19.8337,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_1035519605",
+      "osm_node_id": "1035519605",
+      "unity_x_m": 59.2637,
+      "unity_z_m": -111.8463,
+      "degree": 5
+    },
+    {
+      "node_id": "NODE_1035519612",
+      "osm_node_id": "1035519612",
+      "unity_x_m": 54.2253,
+      "unity_z_m": -17.6964,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035520071",
+      "osm_node_id": "1035520071",
+      "unity_x_m": 72.1596,
+      "unity_z_m": -18.0473,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035547448",
+      "osm_node_id": "1035547448",
+      "unity_x_m": 622.014,
+      "unity_z_m": 178.8813,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_1035547452",
+      "osm_node_id": "1035547452",
+      "unity_x_m": 452.2632,
+      "unity_z_m": 155.1105,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035547458",
+      "osm_node_id": "1035547458",
+      "unity_x_m": 954.0176,
+      "unity_z_m": 240.1885,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_1035564803",
+      "osm_node_id": "1035564803",
+      "unity_x_m": 82.4558,
+      "unity_z_m": -18.2544,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035570227",
+      "osm_node_id": "1035570227",
+      "unity_x_m": -187.1643,
+      "unity_z_m": 140.3991,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035570243",
+      "osm_node_id": "1035570243",
+      "unity_x_m": -67.8888,
+      "unity_z_m": 157.0072,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035570255",
+      "osm_node_id": "1035570255",
+      "unity_x_m": -146.322,
+      "unity_z_m": -110.3383,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035570256",
+      "osm_node_id": "1035570256",
+      "unity_x_m": -402.3108,
+      "unity_z_m": 35.1628,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035570261",
+      "osm_node_id": "1035570261",
+      "unity_x_m": -191.4864,
+      "unity_z_m": 45.4317,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035572232",
+      "osm_node_id": "1035572232",
+      "unity_x_m": -61.0987,
+      "unity_z_m": 63.5749,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035572248",
+      "osm_node_id": "1035572248",
+      "unity_x_m": -61.9853,
+      "unity_z_m": -54.564,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035583343",
+      "osm_node_id": "1035583343",
+      "unity_x_m": -190.1868,
+      "unity_z_m": 69.0779,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1035615133",
+      "osm_node_id": "1035615133",
+      "unity_x_m": 1305.8575,
+      "unity_z_m": -963.5341,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1039222450",
+      "osm_node_id": "1039222450",
+      "unity_x_m": -742.6078,
+      "unity_z_m": -561.2098,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1039222463",
+      "osm_node_id": "1039222463",
+      "unity_x_m": -789.334,
+      "unity_z_m": -541.7849,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1039226157",
+      "osm_node_id": "1039226157",
+      "unity_x_m": -884.5085,
+      "unity_z_m": -387.3656,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_1040849989",
+      "osm_node_id": "1040849989",
+      "unity_x_m": -942.0388,
+      "unity_z_m": -771.182,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040850861",
+      "osm_node_id": "1040850861",
+      "unity_x_m": -800.1879,
+      "unity_z_m": -1077.9092,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040850867",
+      "osm_node_id": "1040850867",
+      "unity_x_m": -686.1553,
+      "unity_z_m": -1084.799,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040852732",
+      "osm_node_id": "1040852732",
+      "unity_x_m": -590.3019,
+      "unity_z_m": -870.3241,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040852742",
+      "osm_node_id": "1040852742",
+      "unity_x_m": -489.9969,
+      "unity_z_m": -1007.5628,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040852743",
+      "osm_node_id": "1040852743",
+      "unity_x_m": -608.2143,
+      "unity_z_m": -812.9361,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040852750",
+      "osm_node_id": "1040852750",
+      "unity_x_m": -437.9855,
+      "unity_z_m": -1099.0323,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040852752",
+      "osm_node_id": "1040852752",
+      "unity_x_m": -601.1265,
+      "unity_z_m": -838.1479,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040852753",
+      "osm_node_id": "1040852753",
+      "unity_x_m": -553.1221,
+      "unity_z_m": -920.9142,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_1040853166",
+      "osm_node_id": "1040853166",
+      "unity_x_m": -452.5488,
+      "unity_z_m": -1072.1068,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040854340",
+      "osm_node_id": "1040854340",
+      "unity_x_m": -729.4486,
+      "unity_z_m": -593.1264,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040854342",
+      "osm_node_id": "1040854342",
+      "unity_x_m": -686.6707,
+      "unity_z_m": -795.0077,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040860495",
+      "osm_node_id": "1040860495",
+      "unity_x_m": -708.4494,
+      "unity_z_m": -679.7026,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040860502",
+      "osm_node_id": "1040860502",
+      "unity_x_m": -524.8921,
+      "unity_z_m": -959.1469,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040860503",
+      "osm_node_id": "1040860503",
+      "unity_x_m": -887.2639,
+      "unity_z_m": -683.3739,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_1040860506",
+      "osm_node_id": "1040860506",
+      "unity_x_m": -902.4304,
+      "unity_z_m": -1071.7905,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_1040860515",
+      "osm_node_id": "1040860515",
+      "unity_x_m": -597.1503,
+      "unity_z_m": -972.3656,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040860522",
+      "osm_node_id": "1040860522",
+      "unity_x_m": -729.9425,
+      "unity_z_m": -902.2843,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040860523",
+      "osm_node_id": "1040860523",
+      "unity_x_m": -719.5461,
+      "unity_z_m": -945.6103,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040860524",
+      "osm_node_id": "1040860524",
+      "unity_x_m": -711.5826,
+      "unity_z_m": -978.7727,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040860526",
+      "osm_node_id": "1040860526",
+      "unity_x_m": -585.817,
+      "unity_z_m": -974.7602,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040863780",
+      "osm_node_id": "1040863780",
+      "unity_x_m": -892.5327,
+      "unity_z_m": -806.8366,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040863782",
+      "osm_node_id": "1040863782",
+      "unity_x_m": -895.5855,
+      "unity_z_m": -895.5953,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040863784",
+      "osm_node_id": "1040863784",
+      "unity_x_m": -890.8465,
+      "unity_z_m": -762.8789,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040863788",
+      "osm_node_id": "1040863788",
+      "unity_x_m": -740.9898,
+      "unity_z_m": -769.1105,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040863790",
+      "osm_node_id": "1040863790",
+      "unity_x_m": -898.9089,
+      "unity_z_m": -979.7492,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040863791",
+      "osm_node_id": "1040863791",
+      "unity_x_m": -736.2158,
+      "unity_z_m": -811.1235,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040863792",
+      "osm_node_id": "1040863792",
+      "unity_x_m": -849.0246,
+      "unity_z_m": -897.482,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040863793",
+      "osm_node_id": "1040863793",
+      "unity_x_m": -745.346,
+      "unity_z_m": -733.8499,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040863794",
+      "osm_node_id": "1040863794",
+      "unity_x_m": -709.16,
+      "unity_z_m": -988.8699,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040863795",
+      "osm_node_id": "1040863795",
+      "unity_x_m": -743.2658,
+      "unity_z_m": -680.4129,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040864062",
+      "osm_node_id": "1040864062",
+      "unity_x_m": -900.6896,
+      "unity_z_m": -1026.2731,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040864063",
+      "osm_node_id": "1040864063",
+      "unity_x_m": -698.1316,
+      "unity_z_m": -1034.856,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040865180",
+      "osm_node_id": "1040865180",
+      "unity_x_m": -794.7472,
+      "unity_z_m": -640.3184,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040865186",
+      "osm_node_id": "1040865186",
+      "unity_x_m": -795.5398,
+      "unity_z_m": -596.9844,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_1040865190",
+      "osm_node_id": "1040865190",
+      "unity_x_m": -716.6285,
+      "unity_z_m": -637.3995,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040865648",
+      "osm_node_id": "1040865648",
+      "unity_x_m": -889.6553,
+      "unity_z_m": -736.2997,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_1040866269",
+      "osm_node_id": "1040866269",
+      "unity_x_m": -938.0126,
+      "unity_z_m": -738.2392,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040866278",
+      "osm_node_id": "1040866278",
+      "unity_x_m": -938.8506,
+      "unity_z_m": -683.243,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1040878720",
+      "osm_node_id": "1040878720",
+      "unity_x_m": 1318.0274,
+      "unity_z_m": -465.1866,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_1040878740",
+      "osm_node_id": "1040878740",
+      "unity_x_m": -10.7781,
+      "unity_z_m": -186.6111,
+      "degree": 5
+    },
+    {
+      "node_id": "NODE_1040878751",
+      "osm_node_id": "1040878751",
+      "unity_x_m": 674.8541,
+      "unity_z_m": -371.6839,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_1040878757",
+      "osm_node_id": "1040878757",
+      "unity_x_m": -23.9813,
+      "unity_z_m": -186.2502,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_1040878777",
+      "osm_node_id": "1040878777",
+      "unity_x_m": -261.9636,
+      "unity_z_m": -191.4447,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_1040878802",
+      "osm_node_id": "1040878802",
+      "unity_x_m": -824.478,
+      "unity_z_m": -183.7734,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_1041159978",
+      "osm_node_id": "1041159978",
+      "unity_x_m": 289.305,
+      "unity_z_m": -268.6402,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_1041161741",
+      "osm_node_id": "1041161741",
+      "unity_x_m": 119.5666,
+      "unity_z_m": -224.1203,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_1041329848",
+      "osm_node_id": "1041329848",
+      "unity_x_m": -876.9125,
+      "unity_z_m": -166.0219,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_1041330849",
+      "osm_node_id": "1041330849",
+      "unity_x_m": -916.1633,
+      "unity_z_m": -140.8863,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_1041332194",
+      "osm_node_id": "1041332194",
+      "unity_x_m": -1008.8565,
+      "unity_z_m": -117.2657,
+      "degree": 3
+    },
+    {
+      "node_id": "NODE_1041414574",
+      "osm_node_id": "1041414574",
+      "unity_x_m": -733.1327,
+      "unity_z_m": -855.857,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_1041414598",
+      "osm_node_id": "1041414598",
+      "unity_x_m": -894.0841,
+      "unity_z_m": -850.1757,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041524834",
+      "osm_node_id": "1041524834",
+      "unity_x_m": -407.417,
+      "unity_z_m": -373.3527,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041524837",
+      "osm_node_id": "1041524837",
+      "unity_x_m": -328.2616,
+      "unity_z_m": -366.4903,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041524841",
+      "osm_node_id": "1041524841",
+      "unity_x_m": -237.6815,
+      "unity_z_m": -361.3589,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041524843",
+      "osm_node_id": "1041524843",
+      "unity_x_m": -226.4837,
+      "unity_z_m": -446.9675,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041524844",
+      "osm_node_id": "1041524844",
+      "unity_x_m": -229.0968,
+      "unity_z_m": -425.6829,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041524846",
+      "osm_node_id": "1041524846",
+      "unity_x_m": -247.194,
+      "unity_z_m": -297.7917,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041524848",
+      "osm_node_id": "1041524848",
+      "unity_x_m": -234.1982,
+      "unity_z_m": -385.3606,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041524853",
+      "osm_node_id": "1041524853",
+      "unity_x_m": -240.9198,
+      "unity_z_m": -340.9881,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041524861",
+      "osm_node_id": "1041524861",
+      "unity_x_m": -442.3412,
+      "unity_z_m": -372.5245,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041525740",
+      "osm_node_id": "1041525740",
+      "unity_x_m": -499.5888,
+      "unity_z_m": -373.504,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041526214",
+      "osm_node_id": "1041526214",
+      "unity_x_m": -494.6823,
+      "unity_z_m": -205.4604,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_1041527992",
+      "osm_node_id": "1041527992",
+      "unity_x_m": -625.8043,
+      "unity_z_m": -136.0329,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_1041528154",
+      "osm_node_id": "1041528154",
+      "unity_x_m": -717.0249,
+      "unity_z_m": -84.42,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041528839",
+      "osm_node_id": "1041528839",
+      "unity_x_m": -767.062,
+      "unity_z_m": -81.7446,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041530391",
+      "osm_node_id": "1041530391",
+      "unity_x_m": -722.4005,
+      "unity_z_m": -933.6954,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041531912",
+      "osm_node_id": "1041531912",
+      "unity_x_m": -645.8356,
+      "unity_z_m": -941.6523,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041531914",
+      "osm_node_id": "1041531914",
+      "unity_x_m": -599.8033,
+      "unity_z_m": -935.6237,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041531917",
+      "osm_node_id": "1041531917",
+      "unity_x_m": -718.4611,
+      "unity_z_m": -950.1325,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041532708",
+      "osm_node_id": "1041532708",
+      "unity_x_m": -648.6891,
+      "unity_z_m": -925.1125,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041533490",
+      "osm_node_id": "1041533490",
+      "unity_x_m": -730.8655,
+      "unity_z_m": -888.9007,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041533710",
+      "osm_node_id": "1041533710",
+      "unity_x_m": -535.3687,
+      "unity_z_m": -1000.297,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041533714",
+      "osm_node_id": "1041533714",
+      "unity_x_m": -580.4107,
+      "unity_z_m": -1002.9139,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1041533715",
+      "osm_node_id": "1041533715",
+      "unity_x_m": -500.7925,
+      "unity_z_m": -992.3486,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1050770948",
+      "osm_node_id": "1050770948",
+      "unity_x_m": -896.2393,
+      "unity_z_m": -918.4053,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1050773200",
+      "osm_node_id": "1050773200",
+      "unity_x_m": -975.9722,
+      "unity_z_m": -911.8631,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_1050773205",
+      "osm_node_id": "1050773205",
+      "unity_x_m": -977.499,
+      "unity_z_m": -959.2741,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_1079608967",
+      "osm_node_id": "1079608967",
+      "unity_x_m": 140.6708,
+      "unity_z_m": -114.5918,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1079608968",
+      "osm_node_id": "1079608968",
+      "unity_x_m": 142.8771,
+      "unity_z_m": -19.4321,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_1626955135",
+      "osm_node_id": "1626955135",
+      "unity_x_m": 110.5485,
+      "unity_z_m": 116.8376,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_2186778078",
+      "osm_node_id": "2186778078",
+      "unity_x_m": -627.5177,
+      "unity_z_m": -1083.896,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_2186778125",
+      "osm_node_id": "2186778125",
+      "unity_x_m": -522.5979,
+      "unity_z_m": -90.9963,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_2186778126",
+      "osm_node_id": "2186778126",
+      "unity_x_m": -748.2285,
+      "unity_z_m": -79.3253,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_2186778129",
+      "osm_node_id": "2186778129",
+      "unity_x_m": -521.341,
+      "unity_z_m": -47.81,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_2186778147",
+      "osm_node_id": "2186778147",
+      "unity_x_m": -1003.978,
+      "unity_z_m": 4.6288,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_2186778152",
+      "osm_node_id": "2186778152",
+      "unity_x_m": -866.4097,
+      "unity_z_m": 34.1678,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_2186778156",
+      "osm_node_id": "2186778156",
+      "unity_x_m": -748.2464,
+      "unity_z_m": 48.3691,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_2186778160",
+      "osm_node_id": "2186778160",
+      "unity_x_m": -997.3117,
+      "unity_z_m": 73.8658,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_2186778171",
+      "osm_node_id": "2186778171",
+      "unity_x_m": -983.8899,
+      "unity_z_m": 155.8995,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_2186778181",
+      "osm_node_id": "2186778181",
+      "unity_x_m": -814.8478,
+      "unity_z_m": 144.4599,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_2186778189",
+      "osm_node_id": "2186778189",
+      "unity_x_m": -979.4764,
+      "unity_z_m": 154.0086,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_2186778206",
+      "osm_node_id": "2186778206",
+      "unity_x_m": -805.417,
+      "unity_z_m": 282.2097,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_2186778208",
+      "osm_node_id": "2186778208",
+      "unity_x_m": -911.6742,
+      "unity_z_m": 286.1565,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_2186778236",
+      "osm_node_id": "2186778236",
+      "unity_x_m": -903.6032,
+      "unity_z_m": 411.4024,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_2186778411",
+      "osm_node_id": "2186778411",
+      "unity_x_m": 71.4896,
+      "unity_z_m": 860.822,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_2186778450",
+      "osm_node_id": "2186778450",
+      "unity_x_m": 6.1475,
+      "unity_z_m": 933.0136,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_2186778473",
+      "osm_node_id": "2186778473",
+      "unity_x_m": 331.9032,
+      "unity_z_m": 966.9179,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_2186778488",
+      "osm_node_id": "2186778488",
+      "unity_x_m": -96.1758,
+      "unity_z_m": 988.3896,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_2186778500",
+      "osm_node_id": "2186778500",
+      "unity_x_m": -147.6205,
+      "unity_z_m": 1003.1787,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_2460222206",
+      "osm_node_id": "2460222206",
+      "unity_x_m": -52.7631,
+      "unity_z_m": 66.856,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_3243015080",
+      "osm_node_id": "3243015080",
+      "unity_x_m": 241.0015,
+      "unity_z_m": -9.1978,
+      "degree": 3
+    },
+    {
+      "node_id": "NODE_3319617519",
+      "osm_node_id": "3319617519",
+      "unity_x_m": -853.8199,
+      "unity_z_m": 34.5079,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_3319617529",
+      "osm_node_id": "3319617529",
+      "unity_x_m": -996.8402,
+      "unity_z_m": 82.0168,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_3319617535",
+      "osm_node_id": "3319617535",
+      "unity_x_m": -992.0019,
+      "unity_z_m": 119.1913,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_4137466085",
+      "osm_node_id": "4137466085",
+      "unity_x_m": 485.6963,
+      "unity_z_m": 159.7931,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_4137466086",
+      "osm_node_id": "4137466086",
+      "unity_x_m": 490.5093,
+      "unity_z_m": 302.09,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_4137696562",
+      "osm_node_id": "4137696562",
+      "unity_x_m": 860.0695,
+      "unity_z_m": 63.6805,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_4137696572",
+      "osm_node_id": "4137696572",
+      "unity_x_m": 943.6975,
+      "unity_z_m": 105.8093,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_4137696585",
+      "osm_node_id": "4137696585",
+      "unity_x_m": 793.07,
+      "unity_z_m": 210.6764,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_4137696586",
+      "osm_node_id": "4137696586",
+      "unity_x_m": 841.5827,
+      "unity_z_m": 219.4553,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_5125995615",
+      "osm_node_id": "5125995615",
+      "unity_x_m": 1289.622,
+      "unity_z_m": 1071.9358,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_5125995833",
+      "osm_node_id": "5125995833",
+      "unity_x_m": 1575.299,
+      "unity_z_m": 122.2183,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_5125995836",
+      "osm_node_id": "5125995836",
+      "unity_x_m": 1446.7272,
+      "unity_z_m": 172.299,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_5125995841",
+      "osm_node_id": "5125995841",
+      "unity_x_m": 1313.4779,
+      "unity_z_m": 380.8989,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_5125995843",
+      "osm_node_id": "5125995843",
+      "unity_x_m": 1302.5308,
+      "unity_z_m": 438.5229,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_5125995844",
+      "osm_node_id": "5125995844",
+      "unity_x_m": 1305.9211,
+      "unity_z_m": 463.3711,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_5444313025",
+      "osm_node_id": "5444313025",
+      "unity_x_m": 1387.1963,
+      "unity_z_m": -479.8562,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_5444313026",
+      "osm_node_id": "5444313026",
+      "unity_x_m": 1565.7713,
+      "unity_z_m": -495.4428,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_5444323764",
+      "osm_node_id": "5444323764",
+      "unity_x_m": 1649.3996,
+      "unity_z_m": -503.2781,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_5444333025",
+      "osm_node_id": "5444333025",
+      "unity_x_m": 1295.0871,
+      "unity_z_m": -853.9315,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_5444333032",
+      "osm_node_id": "5444333032",
+      "unity_x_m": 1565.9373,
+      "unity_z_m": -667.5929,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_5444333034",
+      "osm_node_id": "5444333034",
+      "unity_x_m": 1615.9736,
+      "unity_z_m": -608.3704,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_5487048328",
+      "osm_node_id": "5487048328",
+      "unity_x_m": 798.7037,
+      "unity_z_m": 195.8982,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_5487048336",
+      "osm_node_id": "5487048336",
+      "unity_x_m": 83.1653,
+      "unity_z_m": -13.181,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_5487048337",
+      "osm_node_id": "5487048337",
+      "unity_x_m": 54.2616,
+      "unity_z_m": -11.1687,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_5487048368",
+      "osm_node_id": "5487048368",
+      "unity_x_m": -54.3356,
+      "unity_z_m": 51.9637,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_5487048383",
+      "osm_node_id": "5487048383",
+      "unity_x_m": 257.7991,
+      "unity_z_m": 120.1227,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_5487048387",
+      "osm_node_id": "5487048387",
+      "unity_x_m": 237.3472,
+      "unity_z_m": -1.3379,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_5487048398",
+      "osm_node_id": "5487048398",
+      "unity_x_m": 288.4127,
+      "unity_z_m": -2.7907,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_5487048399",
+      "osm_node_id": "5487048399",
+      "unity_x_m": 258.8684,
+      "unity_z_m": -2.3563,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_5487048400",
+      "osm_node_id": "5487048400",
+      "unity_x_m": 256.4001,
+      "unity_z_m": -1.5529,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_5487048402",
+      "osm_node_id": "5487048402",
+      "unity_x_m": 267.202,
+      "unity_z_m": 129.9575,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_5487048403",
+      "osm_node_id": "5487048403",
+      "unity_x_m": 265.4868,
+      "unity_z_m": 117.8323,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_5487048828",
+      "osm_node_id": "5487048828",
+      "unity_x_m": 1348.4309,
+      "unity_z_m": 313.2222,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_5487048830",
+      "osm_node_id": "5487048830",
+      "unity_x_m": 1246.9118,
+      "unity_z_m": 311.9707,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_6869329073",
+      "osm_node_id": "6869329073",
+      "unity_x_m": 890.5119,
+      "unity_z_m": 524.3566,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_6869329074",
+      "osm_node_id": "6869329074",
+      "unity_x_m": 886.8092,
+      "unity_z_m": 353.6166,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9748691663",
+      "osm_node_id": "9748691663",
+      "unity_x_m": -170.374,
+      "unity_z_m": -1185.9307,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_9949267078",
+      "osm_node_id": "9949267078",
+      "unity_x_m": -737.4813,
+      "unity_z_m": -798.5673,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267083",
+      "osm_node_id": "9949267083",
+      "unity_x_m": -518.7781,
+      "unity_z_m": -799.6427,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267085",
+      "osm_node_id": "9949267085",
+      "unity_x_m": -428.9509,
+      "unity_z_m": -855.2719,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267087",
+      "osm_node_id": "9949267087",
+      "unity_x_m": -484.3207,
+      "unity_z_m": -863.5456,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267088",
+      "osm_node_id": "9949267088",
+      "unity_x_m": -506.4349,
+      "unity_z_m": -863.3855,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267090",
+      "osm_node_id": "9949267090",
+      "unity_x_m": -213.5859,
+      "unity_z_m": -698.1888,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_9949267092",
+      "osm_node_id": "9949267092",
+      "unity_x_m": -212.6716,
+      "unity_z_m": -732.329,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267106",
+      "osm_node_id": "9949267106",
+      "unity_x_m": -391.4468,
+      "unity_z_m": -742.5981,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267109",
+      "osm_node_id": "9949267109",
+      "unity_x_m": -605.4478,
+      "unity_z_m": -708.1543,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267113",
+      "osm_node_id": "9949267113",
+      "unity_x_m": -609.1196,
+      "unity_z_m": -734.1732,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267116",
+      "osm_node_id": "9949267116",
+      "unity_x_m": -699.2095,
+      "unity_z_m": -743.3567,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267117",
+      "osm_node_id": "9949267117",
+      "unity_x_m": -646.8494,
+      "unity_z_m": -557.3896,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267127",
+      "osm_node_id": "9949267127",
+      "unity_x_m": -214.1741,
+      "unity_z_m": -618.9637,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_9949267128",
+      "osm_node_id": "9949267128",
+      "unity_x_m": -349.265,
+      "unity_z_m": -623.7843,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_9949267129",
+      "osm_node_id": "9949267129",
+      "unity_x_m": -407.4795,
+      "unity_z_m": -623.363,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267130",
+      "osm_node_id": "9949267130",
+      "unity_x_m": -446.825,
+      "unity_z_m": -671.1087,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_9949267132",
+      "osm_node_id": "9949267132",
+      "unity_x_m": -492.5164,
+      "unity_z_m": -709.5475,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267134",
+      "osm_node_id": "9949267134",
+      "unity_x_m": -505.1988,
+      "unity_z_m": -692.671,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267136",
+      "osm_node_id": "9949267136",
+      "unity_x_m": -506.6054,
+      "unity_z_m": -648.6467,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267138",
+      "osm_node_id": "9949267138",
+      "unity_x_m": -459.4125,
+      "unity_z_m": -642.6153,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267141",
+      "osm_node_id": "9949267141",
+      "unity_x_m": -344.5637,
+      "unity_z_m": -698.4032,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267143",
+      "osm_node_id": "9949267143",
+      "unity_x_m": -346.047,
+      "unity_z_m": -661.9465,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267147",
+      "osm_node_id": "9949267147",
+      "unity_x_m": -397.2963,
+      "unity_z_m": -585.2314,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267148",
+      "osm_node_id": "9949267148",
+      "unity_x_m": -429.7508,
+      "unity_z_m": -590.9712,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267151",
+      "osm_node_id": "9949267151",
+      "unity_x_m": -213.3099,
+      "unity_z_m": -660.0187,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267155",
+      "osm_node_id": "9949267155",
+      "unity_x_m": -611.3222,
+      "unity_z_m": -555.9099,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267158",
+      "osm_node_id": "9949267158",
+      "unity_x_m": -495.4514,
+      "unity_z_m": -488.4598,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267160",
+      "osm_node_id": "9949267160",
+      "unity_x_m": -496.9967,
+      "unity_z_m": -445.6184,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267162",
+      "osm_node_id": "9949267162",
+      "unity_x_m": -710.9163,
+      "unity_z_m": -481.112,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267164",
+      "osm_node_id": "9949267164",
+      "unity_x_m": -722.9272,
+      "unity_z_m": -371.6422,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_9949267167",
+      "osm_node_id": "9949267167",
+      "unity_x_m": -717.3983,
+      "unity_z_m": -412.7755,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_9949267168",
+      "osm_node_id": "9949267168",
+      "unity_x_m": -708.2743,
+      "unity_z_m": -519.3254,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267169",
+      "osm_node_id": "9949267169",
+      "unity_x_m": -706.779,
+      "unity_z_m": -554.0564,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9949267174",
+      "osm_node_id": "9949267174",
+      "unity_x_m": -882.5994,
+      "unity_z_m": -635.7312,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_9949267175",
+      "osm_node_id": "9949267175",
+      "unity_x_m": -881.1161,
+      "unity_z_m": -591.3184,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_9974635547",
+      "osm_node_id": "9974635547",
+      "unity_x_m": -885.5257,
+      "unity_z_m": -324.1583,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_9974635551",
+      "osm_node_id": "9974635551",
+      "unity_x_m": -761.3763,
+      "unity_z_m": -376.5416,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9974635553",
+      "osm_node_id": "9974635553",
+      "unity_x_m": -808.5353,
+      "unity_z_m": -377.9367,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9974635555",
+      "osm_node_id": "9974635555",
+      "unity_x_m": -884.6198,
+      "unity_z_m": -380.2725,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9974635559",
+      "osm_node_id": "9974635559",
+      "unity_x_m": -758.1551,
+      "unity_z_m": -414.1729,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9974635565",
+      "osm_node_id": "9974635565",
+      "unity_x_m": -884.3876,
+      "unity_z_m": -277.9837,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9974635567",
+      "osm_node_id": "9974635567",
+      "unity_x_m": -883.3619,
+      "unity_z_m": -257.7543,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_9974635577",
+      "osm_node_id": "9974635577",
+      "unity_x_m": -498.6577,
+      "unity_z_m": -399.2687,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9979735181",
+      "osm_node_id": "9979735181",
+      "unity_x_m": -225.1048,
+      "unity_z_m": -460.3764,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9979735182",
+      "osm_node_id": "9979735182",
+      "unity_x_m": -220.3968,
+      "unity_z_m": -492.0767,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_9979735184",
+      "osm_node_id": "9979735184",
+      "unity_x_m": -213.3313,
+      "unity_z_m": -581.9373,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10008889165",
+      "osm_node_id": "10008889165",
+      "unity_x_m": -281.015,
+      "unity_z_m": -1088.1407,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10008889167",
+      "osm_node_id": "10008889167",
+      "unity_x_m": -265.7126,
+      "unity_z_m": -1144.9342,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_10008889168",
+      "osm_node_id": "10008889168",
+      "unity_x_m": -166.0628,
+      "unity_z_m": -1132.9304,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10008889170",
+      "osm_node_id": "10008889170",
+      "unity_x_m": -161.0717,
+      "unity_z_m": -1084.9582,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10032681599",
+      "osm_node_id": "10032681599",
+      "unity_x_m": 1648.4113,
+      "unity_z_m": -50.5876,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_10032681600",
+      "osm_node_id": "10032681600",
+      "unity_x_m": 1646.3261,
+      "unity_z_m": 79.3661,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_10032681601",
+      "osm_node_id": "10032681601",
+      "unity_x_m": 1632.8891,
+      "unity_z_m": 89.4756,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10032681602",
+      "osm_node_id": "10032681602",
+      "unity_x_m": 1630.3865,
+      "unity_z_m": -49.2413,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10032681603",
+      "osm_node_id": "10032681603",
+      "unity_x_m": 1606.9513,
+      "unity_z_m": -48.83,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10032681604",
+      "osm_node_id": "10032681604",
+      "unity_x_m": 1610.2178,
+      "unity_z_m": 104.1102,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10032681605",
+      "osm_node_id": "10032681605",
+      "unity_x_m": 1585.6882,
+      "unity_z_m": 116.8329,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10032723213",
+      "osm_node_id": "10032723213",
+      "unity_x_m": -232.6603,
+      "unity_z_m": -402.267,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10032723257",
+      "osm_node_id": "10032723257",
+      "unity_x_m": 294.5341,
+      "unity_z_m": -444.8001,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10032723259",
+      "osm_node_id": "10032723259",
+      "unity_x_m": 571.4237,
+      "unity_z_m": -693.6301,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10032723262",
+      "osm_node_id": "10032723262",
+      "unity_x_m": 412.3348,
+      "unity_z_m": -694.7631,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10032723263",
+      "osm_node_id": "10032723263",
+      "unity_x_m": 419.1729,
+      "unity_z_m": -543.9834,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_10032723264",
+      "osm_node_id": "10032723264",
+      "unity_x_m": 422.0322,
+      "unity_z_m": -498.0649,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10032723266",
+      "osm_node_id": "10032723266",
+      "unity_x_m": 413.5276,
+      "unity_z_m": -634.6702,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_10032723267",
+      "osm_node_id": "10032723267",
+      "unity_x_m": 284.1882,
+      "unity_z_m": -665.094,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10032723268",
+      "osm_node_id": "10032723268",
+      "unity_x_m": 291.4898,
+      "unity_z_m": -624.6623,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10032723269",
+      "osm_node_id": "10032723269",
+      "unity_x_m": 298.0029,
+      "unity_z_m": -488.9276,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10032723270",
+      "osm_node_id": "10032723270",
+      "unity_x_m": 293.5527,
+      "unity_z_m": -580.8623,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10032723271",
+      "osm_node_id": "10032723271",
+      "unity_x_m": 416.2893,
+      "unity_z_m": -590.2447,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_10032723272",
+      "osm_node_id": "10032723272",
+      "unity_x_m": 609.2534,
+      "unity_z_m": -602.9427,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10032723275",
+      "osm_node_id": "10032723275",
+      "unity_x_m": 294.4714,
+      "unity_z_m": -534.7417,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10032723276",
+      "osm_node_id": "10032723276",
+      "unity_x_m": 480.6453,
+      "unity_z_m": -548.5202,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10032723277",
+      "osm_node_id": "10032723277",
+      "unity_x_m": 481.1187,
+      "unity_z_m": -502.3965,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10032723279",
+      "osm_node_id": "10032723279",
+      "unity_x_m": 491.5534,
+      "unity_z_m": -322.289,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_10095004755",
+      "osm_node_id": "10095004755",
+      "unity_x_m": 650.6277,
+      "unity_z_m": -443.4165,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10095004757",
+      "osm_node_id": "10095004757",
+      "unity_x_m": 485.0829,
+      "unity_z_m": -428.128,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10095004758",
+      "osm_node_id": "10095004758",
+      "unity_x_m": 533.4234,
+      "unity_z_m": -429.8815,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10095004759",
+      "osm_node_id": "10095004759",
+      "unity_x_m": 532.6164,
+      "unity_z_m": -552.4353,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10219868282",
+      "osm_node_id": "10219868282",
+      "unity_x_m": -1007.4113,
+      "unity_z_m": -111.0138,
+      "degree": 5
+    },
+    {
+      "node_id": "NODE_10219868285",
+      "osm_node_id": "10219868285",
+      "unity_x_m": -780.1573,
+      "unity_z_m": -189.1624,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_10219868321",
+      "osm_node_id": "10219868321",
+      "unity_x_m": -62.4124,
+      "unity_z_m": -128.6701,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10219868322",
+      "osm_node_id": "10219868322",
+      "unity_x_m": -127.9514,
+      "unity_z_m": -128.3955,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10219868334",
+      "osm_node_id": "10219868334",
+      "unity_x_m": 22.0699,
+      "unity_z_m": -192.4138,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10219868335",
+      "osm_node_id": "10219868335",
+      "unity_x_m": -64.854,
+      "unity_z_m": -184.2287,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_10219868336",
+      "osm_node_id": "10219868336",
+      "unity_x_m": -145.6548,
+      "unity_z_m": -186.1341,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10219868348",
+      "osm_node_id": "10219868348",
+      "unity_x_m": 27.9179,
+      "unity_z_m": -195.5319,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10219868351",
+      "osm_node_id": "10219868351",
+      "unity_x_m": -627.5081,
+      "unity_z_m": -206.4233,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_10219868359",
+      "osm_node_id": "10219868359",
+      "unity_x_m": 291.3188,
+      "unity_z_m": -258.7411,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_10219868360",
+      "osm_node_id": "10219868360",
+      "unity_x_m": 28.995,
+      "unity_z_m": -189.1335,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10219868363",
+      "osm_node_id": "10219868363",
+      "unity_x_m": 282.9044,
+      "unity_z_m": -266.9233,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10219868364",
+      "osm_node_id": "10219868364",
+      "unity_x_m": 285.5241,
+      "unity_z_m": -257.2609,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10254598901",
+      "osm_node_id": "10254598901",
+      "unity_x_m": -624.2548,
+      "unity_z_m": -88.434,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10254598907",
+      "osm_node_id": "10254598907",
+      "unity_x_m": -497.4978,
+      "unity_z_m": -197.1749,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_10254604711",
+      "osm_node_id": "10254604711",
+      "unity_x_m": -747.7784,
+      "unity_z_m": -42.7054,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10254604713",
+      "osm_node_id": "10254604713",
+      "unity_x_m": -517.135,
+      "unity_z_m": 41.4713,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10769597319",
+      "osm_node_id": "10769597319",
+      "unity_x_m": 515.5247,
+      "unity_z_m": 824.8324,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10769597330",
+      "osm_node_id": "10769597330",
+      "unity_x_m": 917.7678,
+      "unity_z_m": 1081.9901,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10769597334",
+      "osm_node_id": "10769597334",
+      "unity_x_m": 1624.9911,
+      "unity_z_m": 1094.4781,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_10858550789",
+      "osm_node_id": "10858550789",
+      "unity_x_m": 1165.1217,
+      "unity_z_m": -447.249,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10858550793",
+      "osm_node_id": "10858550793",
+      "unity_x_m": 1174.9277,
+      "unity_z_m": -304.1918,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10858550794",
+      "osm_node_id": "10858550794",
+      "unity_x_m": 1224.8092,
+      "unity_z_m": -302.8572,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10858550797",
+      "osm_node_id": "10858550797",
+      "unity_x_m": 1238.5227,
+      "unity_z_m": -242.7216,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10858552406",
+      "osm_node_id": "10858552406",
+      "unity_x_m": 1269.598,
+      "unity_z_m": -244.5601,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10858552407",
+      "osm_node_id": "10858552407",
+      "unity_x_m": 1215.0412,
+      "unity_z_m": -303.1189,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10858552412",
+      "osm_node_id": "10858552412",
+      "unity_x_m": 1311.8474,
+      "unity_z_m": -156.0393,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10858552415",
+      "osm_node_id": "10858552415",
+      "unity_x_m": 1336.5541,
+      "unity_z_m": -156.2166,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10858552416",
+      "osm_node_id": "10858552416",
+      "unity_x_m": 1417.4927,
+      "unity_z_m": -157.6715,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10858552419",
+      "osm_node_id": "10858552419",
+      "unity_x_m": 1421.5618,
+      "unity_z_m": -423.9073,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_10858552423",
+      "osm_node_id": "10858552423",
+      "unity_x_m": 1420.5632,
+      "unity_z_m": 69.1463,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10858552429",
+      "osm_node_id": "10858552429",
+      "unity_x_m": 1417.7982,
+      "unity_z_m": -16.7812,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10858552432",
+      "osm_node_id": "10858552432",
+      "unity_x_m": 1221.0789,
+      "unity_z_m": -7.8564,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10858552434",
+      "osm_node_id": "10858552434",
+      "unity_x_m": 1417.5319,
+      "unity_z_m": -65.9932,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10946008055",
+      "osm_node_id": "10946008055",
+      "unity_x_m": 1164.0998,
+      "unity_z_m": -453.5483,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_10946008056",
+      "osm_node_id": "10946008056",
+      "unity_x_m": 1046.0795,
+      "unity_z_m": -435.7832,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_10946008057",
+      "osm_node_id": "10946008057",
+      "unity_x_m": 1047.0911,
+      "unity_z_m": -429.3953,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_10946008058",
+      "osm_node_id": "10946008058",
+      "unity_x_m": 861.9334,
+      "unity_z_m": -399.7063,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10946008059",
+      "osm_node_id": "10946008059",
+      "unity_x_m": 860.5829,
+      "unity_z_m": -406.4347,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_10946008062",
+      "osm_node_id": "10946008062",
+      "unity_x_m": 779.1389,
+      "unity_z_m": -384.6053,
+      "degree": 5
+    },
+    {
+      "node_id": "NODE_10946016474",
+      "osm_node_id": "10946016474",
+      "unity_x_m": 488.8953,
+      "unity_z_m": -173.1669,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10946016478",
+      "osm_node_id": "10946016478",
+      "unity_x_m": 298.2454,
+      "unity_z_m": -146.9527,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10946016481",
+      "osm_node_id": "10946016481",
+      "unity_x_m": 921.1498,
+      "unity_z_m": 62.1568,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_10946016485",
+      "osm_node_id": "10946016485",
+      "unity_x_m": 946.6827,
+      "unity_z_m": 93.9047,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11174394328",
+      "osm_node_id": "11174394328",
+      "unity_x_m": 1243.8303,
+      "unity_z_m": -502.4939,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11174394331",
+      "osm_node_id": "11174394331",
+      "unity_x_m": 1209.763,
+      "unity_z_m": -504.7499,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11174394334",
+      "osm_node_id": "11174394334",
+      "unity_x_m": 1249.9851,
+      "unity_z_m": -465.9153,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_11288398841",
+      "osm_node_id": "11288398841",
+      "unity_x_m": -1004.3573,
+      "unity_z_m": -44.6052,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_11288398845",
+      "osm_node_id": "11288398845",
+      "unity_x_m": -809.3612,
+      "unity_z_m": 224.6592,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11288398847",
+      "osm_node_id": "11288398847",
+      "unity_x_m": -811.4499,
+      "unity_z_m": 194.0259,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11288398849",
+      "osm_node_id": "11288398849",
+      "unity_x_m": -847.1854,
+      "unity_z_m": 145.7678,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11288398850",
+      "osm_node_id": "11288398850",
+      "unity_x_m": -842.3632,
+      "unity_z_m": 248.0344,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11288398851",
+      "osm_node_id": "11288398851",
+      "unity_x_m": -893.949,
+      "unity_z_m": 252.5358,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11288398852",
+      "osm_node_id": "11288398852",
+      "unity_x_m": -892.1585,
+      "unity_z_m": 285.4284,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11288398853",
+      "osm_node_id": "11288398853",
+      "unity_x_m": -807.8086,
+      "unity_z_m": 247.2082,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11288398854",
+      "osm_node_id": "11288398854",
+      "unity_x_m": -163.8091,
+      "unity_z_m": 146.9241,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11288398863",
+      "osm_node_id": "11288398863",
+      "unity_x_m": -211.6247,
+      "unity_z_m": 377.0661,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11288420171",
+      "osm_node_id": "11288420171",
+      "unity_x_m": -488.3889,
+      "unity_z_m": 339.7361,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11288420176",
+      "osm_node_id": "11288420176",
+      "unity_x_m": -801.9071,
+      "unity_z_m": 335.2271,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_11288420179",
+      "osm_node_id": "11288420179",
+      "unity_x_m": -908.103,
+      "unity_z_m": 341.6297,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11288420184",
+      "osm_node_id": "11288420184",
+      "unity_x_m": -421.0854,
+      "unity_z_m": 133.7607,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11288420185",
+      "osm_node_id": "11288420185",
+      "unity_x_m": -799.5906,
+      "unity_z_m": 370.3398,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11288420187",
+      "osm_node_id": "11288420187",
+      "unity_x_m": -905.8286,
+      "unity_z_m": 376.8976,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11711562130",
+      "osm_node_id": "11711562130",
+      "unity_x_m": 929.6887,
+      "unity_z_m": 365.2243,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_11711562134",
+      "osm_node_id": "11711562134",
+      "unity_x_m": 933.2069,
+      "unity_z_m": 436.4642,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11711562136",
+      "osm_node_id": "11711562136",
+      "unity_x_m": 993.7049,
+      "unity_z_m": 434.0485,
+      "degree": 5
+    },
+    {
+      "node_id": "NODE_11711562139",
+      "osm_node_id": "11711562139",
+      "unity_x_m": 1058.3381,
+      "unity_z_m": 69.5571,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11721345256",
+      "osm_node_id": "11721345256",
+      "unity_x_m": 842.636,
+      "unity_z_m": 578.3521,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11827076579",
+      "osm_node_id": "11827076579",
+      "unity_x_m": 44.1534,
+      "unity_z_m": 764.317,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_11827076668",
+      "osm_node_id": "11827076668",
+      "unity_x_m": 285.8133,
+      "unity_z_m": 316.6447,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11827076669",
+      "osm_node_id": "11827076669",
+      "unity_x_m": 238.1569,
+      "unity_z_m": 423.4941,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11869181427",
+      "osm_node_id": "11869181427",
+      "unity_x_m": 778.1602,
+      "unity_z_m": 337.2047,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_11973812133",
+      "osm_node_id": "11973812133",
+      "unity_x_m": 793.0845,
+      "unity_z_m": -394.9069,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_11986853366",
+      "osm_node_id": "11986853366",
+      "unity_x_m": -145.66,
+      "unity_z_m": -191.3675,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_12684362457",
+      "osm_node_id": "12684362457",
+      "unity_x_m": 1302.0863,
+      "unity_z_m": 698.4374,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841441034",
+      "osm_node_id": "12841441034",
+      "unity_x_m": -939.1071,
+      "unity_z_m": 496.6461,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_12841441042",
+      "osm_node_id": "12841441042",
+      "unity_x_m": -933.1553,
+      "unity_z_m": 7.2347,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841441044",
+      "osm_node_id": "12841441044",
+      "unity_x_m": -961.4786,
+      "unity_z_m": -126.0187,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_12841441070",
+      "osm_node_id": "12841441070",
+      "unity_x_m": -983.2322,
+      "unity_z_m": -683.1422,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_12841441071",
+      "osm_node_id": "12841441071",
+      "unity_x_m": -978.6995,
+      "unity_z_m": -770.3074,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_12841441089",
+      "osm_node_id": "12841441089",
+      "unity_x_m": -801.5586,
+      "unity_z_m": -1030.4773,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841441090",
+      "osm_node_id": "12841441090",
+      "unity_x_m": -732.168,
+      "unity_z_m": -987.7627,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841441091",
+      "osm_node_id": "12841441091",
+      "unity_x_m": -731.7394,
+      "unity_z_m": -1033.4286,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_12841441092",
+      "osm_node_id": "12841441092",
+      "unity_x_m": -730.2993,
+      "unity_z_m": -1083.2841,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841441096",
+      "osm_node_id": "12841441096",
+      "unity_x_m": -572.7553,
+      "unity_z_m": -1036.6826,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841441097",
+      "osm_node_id": "12841441097",
+      "unity_x_m": -570.9049,
+      "unity_z_m": -926.5168,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841441098",
+      "osm_node_id": "12841441098",
+      "unity_x_m": -557.9963,
+      "unity_z_m": -967.626,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841441099",
+      "osm_node_id": "12841441099",
+      "unity_x_m": -479.0177,
+      "unity_z_m": -901.4795,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841441100",
+      "osm_node_id": "12841441100",
+      "unity_x_m": -502.7178,
+      "unity_z_m": -799.6263,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841441101",
+      "osm_node_id": "12841441101",
+      "unity_x_m": -555.8534,
+      "unity_z_m": -731.6602,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841441103",
+      "osm_node_id": "12841441103",
+      "unity_x_m": -537.4518,
+      "unity_z_m": -802.4175,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841441104",
+      "osm_node_id": "12841441104",
+      "unity_x_m": -574.4214,
+      "unity_z_m": -700.3684,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841441105",
+      "osm_node_id": "12841441105",
+      "unity_x_m": -549.4937,
+      "unity_z_m": -694.0984,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841441107",
+      "osm_node_id": "12841441107",
+      "unity_x_m": -517.0348,
+      "unity_z_m": -731.2332,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841441108",
+      "osm_node_id": "12841441108",
+      "unity_x_m": -434.6152,
+      "unity_z_m": -706.8133,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841441113",
+      "osm_node_id": "12841441113",
+      "unity_x_m": -269.5412,
+      "unity_z_m": -620.9421,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841441114",
+      "osm_node_id": "12841441114",
+      "unity_x_m": -268.0825,
+      "unity_z_m": -660.8176,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841441118",
+      "osm_node_id": "12841441118",
+      "unity_x_m": -173.8821,
+      "unity_z_m": -620.3282,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841559741",
+      "osm_node_id": "12841559741",
+      "unity_x_m": -222.4179,
+      "unity_z_m": 512.5058,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841559743",
+      "osm_node_id": "12841559743",
+      "unity_x_m": -98.6914,
+      "unity_z_m": 468.1166,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841559753",
+      "osm_node_id": "12841559753",
+      "unity_x_m": -142.464,
+      "unity_z_m": 235.5835,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841559755",
+      "osm_node_id": "12841559755",
+      "unity_x_m": -201.3136,
+      "unity_z_m": 728.3297,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841559763",
+      "osm_node_id": "12841559763",
+      "unity_x_m": -271.7682,
+      "unity_z_m": 996.5536,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841559773",
+      "osm_node_id": "12841559773",
+      "unity_x_m": -232.9194,
+      "unity_z_m": 1043.4509,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841559778",
+      "osm_node_id": "12841559778",
+      "unity_x_m": -100.1418,
+      "unity_z_m": 1055.1143,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841559796",
+      "osm_node_id": "12841559796",
+      "unity_x_m": 270.8543,
+      "unity_z_m": 1214.4368,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841559800",
+      "osm_node_id": "12841559800",
+      "unity_x_m": 303.2995,
+      "unity_z_m": 1112.51,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584002",
+      "osm_node_id": "12841584002",
+      "unity_x_m": 297.3984,
+      "unity_z_m": 1078.1868,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_12841584004",
+      "osm_node_id": "12841584004",
+      "unity_x_m": 344.0586,
+      "unity_z_m": 1061.9836,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584007",
+      "osm_node_id": "12841584007",
+      "unity_x_m": 265.9356,
+      "unity_z_m": 1083.2602,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584008",
+      "osm_node_id": "12841584008",
+      "unity_x_m": 233.823,
+      "unity_z_m": 957.8121,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584009",
+      "osm_node_id": "12841584009",
+      "unity_x_m": 277.8554,
+      "unity_z_m": 966.8656,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584011",
+      "osm_node_id": "12841584011",
+      "unity_x_m": 368.422,
+      "unity_z_m": 1086.5365,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_12841584022",
+      "osm_node_id": "12841584022",
+      "unity_x_m": 277.8355,
+      "unity_z_m": 1300.6552,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_12841584085",
+      "osm_node_id": "12841584085",
+      "unity_x_m": 910.1261,
+      "unity_z_m": 1206.6847,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_12841584086",
+      "osm_node_id": "12841584086",
+      "unity_x_m": 1055.9377,
+      "unity_z_m": 1190.3223,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584089",
+      "osm_node_id": "12841584089",
+      "unity_x_m": 1143.9469,
+      "unity_z_m": 1074.1668,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584090",
+      "osm_node_id": "12841584090",
+      "unity_x_m": 1048.5167,
+      "unity_z_m": 1083.3395,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584091",
+      "osm_node_id": "12841584091",
+      "unity_x_m": 1090.7658,
+      "unity_z_m": 1202.0765,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584092",
+      "osm_node_id": "12841584092",
+      "unity_x_m": 1078.5757,
+      "unity_z_m": 1082.2271,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584093",
+      "osm_node_id": "12841584093",
+      "unity_x_m": 1122.0023,
+      "unity_z_m": 1200.2586,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584094",
+      "osm_node_id": "12841584094",
+      "unity_x_m": 1110.0927,
+      "unity_z_m": 1078.6479,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584095",
+      "osm_node_id": "12841584095",
+      "unity_x_m": 965.8409,
+      "unity_z_m": 738.8605,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584108",
+      "osm_node_id": "12841584108",
+      "unity_x_m": 1125.0645,
+      "unity_z_m": 430.8912,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584110",
+      "osm_node_id": "12841584110",
+      "unity_x_m": 1305.2205,
+      "unity_z_m": 551.6581,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584111",
+      "osm_node_id": "12841584111",
+      "unity_x_m": 1351.9746,
+      "unity_z_m": 528.7069,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584112",
+      "osm_node_id": "12841584112",
+      "unity_x_m": 1351.4402,
+      "unity_z_m": 510.1892,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584113",
+      "osm_node_id": "12841584113",
+      "unity_x_m": 1305.793,
+      "unity_z_m": 516.547,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584115",
+      "osm_node_id": "12841584115",
+      "unity_x_m": 1407.7913,
+      "unity_z_m": 510.5812,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584119",
+      "osm_node_id": "12841584119",
+      "unity_x_m": 1380.8029,
+      "unity_z_m": 507.2233,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_12841584120",
+      "osm_node_id": "12841584120",
+      "unity_x_m": 1384.6495,
+      "unity_z_m": 524.5998,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584125",
+      "osm_node_id": "12841584125",
+      "unity_x_m": 1311.3638,
+      "unity_z_m": 388.7144,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584126",
+      "osm_node_id": "12841584126",
+      "unity_x_m": 1476.5068,
+      "unity_z_m": 157.8124,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584128",
+      "osm_node_id": "12841584128",
+      "unity_x_m": 1507.6811,
+      "unity_z_m": 7.9666,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584130",
+      "osm_node_id": "12841584130",
+      "unity_x_m": 1551.6804,
+      "unity_z_m": 127.3112,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_12841584131",
+      "osm_node_id": "12841584131",
+      "unity_x_m": 1519.5587,
+      "unity_z_m": 135.9836,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584149",
+      "osm_node_id": "12841584149",
+      "unity_x_m": 889.1333,
+      "unity_z_m": -180.0098,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584153",
+      "osm_node_id": "12841584153",
+      "unity_x_m": 1196.2853,
+      "unity_z_m": 63.2881,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584155",
+      "osm_node_id": "12841584155",
+      "unity_x_m": 1417.5203,
+      "unity_z_m": -97.8582,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584195",
+      "osm_node_id": "12841584195",
+      "unity_x_m": 1050.8269,
+      "unity_z_m": -436.5365,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_12841584199",
+      "osm_node_id": "12841584199",
+      "unity_x_m": 1128.767,
+      "unity_z_m": -576.0972,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584200",
+      "osm_node_id": "12841584200",
+      "unity_x_m": 1048.8631,
+      "unity_z_m": -501.4366,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584205",
+      "osm_node_id": "12841584205",
+      "unity_x_m": 1198.5442,
+      "unity_z_m": -633.0261,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_12841584208",
+      "osm_node_id": "12841584208",
+      "unity_x_m": 1249.8468,
+      "unity_z_m": -584.955,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584213",
+      "osm_node_id": "12841584213",
+      "unity_x_m": 1335.5724,
+      "unity_z_m": -590.9032,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584215",
+      "osm_node_id": "12841584215",
+      "unity_x_m": 1364.8039,
+      "unity_z_m": -477.7151,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584216",
+      "osm_node_id": "12841584216",
+      "unity_x_m": 1520.722,
+      "unity_z_m": -491.7231,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584217",
+      "osm_node_id": "12841584217",
+      "unity_x_m": 1509.1963,
+      "unity_z_m": -610.0393,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584221",
+      "osm_node_id": "12841584221",
+      "unity_x_m": 1360.1749,
+      "unity_z_m": -558.7609,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584225",
+      "osm_node_id": "12841584225",
+      "unity_x_m": 1635.7856,
+      "unity_z_m": -643.5418,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12841584286",
+      "osm_node_id": "12841584286",
+      "unity_x_m": 1599.6645,
+      "unity_z_m": 1092.7789,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_12850006662",
+      "osm_node_id": "12850006662",
+      "unity_x_m": -31.7618,
+      "unity_z_m": -672.882,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13164955303",
+      "osm_node_id": "13164955303",
+      "unity_x_m": 1003.5816,
+      "unity_z_m": -422.8202,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_13164955315",
+      "osm_node_id": "13164955315",
+      "unity_x_m": 845.5845,
+      "unity_z_m": 205.574,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_13164955316",
+      "osm_node_id": "13164955316",
+      "unity_x_m": 915.1882,
+      "unity_z_m": 218.4167,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_13164955317",
+      "osm_node_id": "13164955317",
+      "unity_x_m": 1039.6185,
+      "unity_z_m": 245.9128,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13164955329",
+      "osm_node_id": "13164955329",
+      "unity_x_m": 1042.5881,
+      "unity_z_m": 114.1156,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13164955330",
+      "osm_node_id": "13164955330",
+      "unity_x_m": 1015.2183,
+      "unity_z_m": 238.8633,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13164955331",
+      "osm_node_id": "13164955331",
+      "unity_x_m": 996.5067,
+      "unity_z_m": 322.7214,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13164955333",
+      "osm_node_id": "13164955333",
+      "unity_x_m": 989.4282,
+      "unity_z_m": 433.8469,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13164955334",
+      "osm_node_id": "13164955334",
+      "unity_x_m": 782.2422,
+      "unity_z_m": 192.797,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_13313713050",
+      "osm_node_id": "13313713050",
+      "unity_x_m": 1182.2405,
+      "unity_z_m": -1028.2361,
+      "degree": 5
+    },
+    {
+      "node_id": "NODE_13318861531",
+      "osm_node_id": "13318861531",
+      "unity_x_m": 262.2613,
+      "unity_z_m": 118.9509,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_13318878727",
+      "osm_node_id": "13318878727",
+      "unity_x_m": 302.4944,
+      "unity_z_m": 127.6227,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13318878733",
+      "osm_node_id": "13318878733",
+      "unity_x_m": 145.6826,
+      "unity_z_m": -105.7765,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13318878736",
+      "osm_node_id": "13318878736",
+      "unity_x_m": 289.3529,
+      "unity_z_m": -25.8888,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13318878737",
+      "osm_node_id": "13318878737",
+      "unity_x_m": 288.8377,
+      "unity_z_m": -10.0631,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13318878744",
+      "osm_node_id": "13318878744",
+      "unity_x_m": 139.4773,
+      "unity_z_m": -27.4182,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13318878746",
+      "osm_node_id": "13318878746",
+      "unity_x_m": 138.0235,
+      "unity_z_m": -105.522,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13318878747",
+      "osm_node_id": "13318878747",
+      "unity_x_m": 140.8766,
+      "unity_z_m": -105.6311,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_13318878754",
+      "osm_node_id": "13318878754",
+      "unity_x_m": 68.1334,
+      "unity_z_m": -27.1242,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13318878755",
+      "osm_node_id": "13318878755",
+      "unity_x_m": 65.0389,
+      "unity_z_m": -101.0007,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13318878756",
+      "osm_node_id": "13318878756",
+      "unity_x_m": 73.8158,
+      "unity_z_m": -101.2411,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13318878757",
+      "osm_node_id": "13318878757",
+      "unity_x_m": 69.8234,
+      "unity_z_m": -101.1237,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_13318878758",
+      "osm_node_id": "13318878758",
+      "unity_x_m": 75.5785,
+      "unity_z_m": -26.9567,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13318878759",
+      "osm_node_id": "13318878759",
+      "unity_x_m": 71.8994,
+      "unity_z_m": -27.0407,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_13318878760",
+      "osm_node_id": "13318878760",
+      "unity_x_m": 142.6782,
+      "unity_z_m": -27.4413,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_13318878761",
+      "osm_node_id": "13318878761",
+      "unity_x_m": 246.9073,
+      "unity_z_m": -1.2963,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_13318878767",
+      "osm_node_id": "13318878767",
+      "unity_x_m": 280.5304,
+      "unity_z_m": 246.1918,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13318878769",
+      "osm_node_id": "13318878769",
+      "unity_x_m": 317.4425,
+      "unity_z_m": 302.929,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13318878772",
+      "osm_node_id": "13318878772",
+      "unity_x_m": 490.2298,
+      "unity_z_m": 296.4381,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_13318878776",
+      "osm_node_id": "13318878776",
+      "unity_x_m": 778.8799,
+      "unity_z_m": 333.1831,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_13318891524",
+      "osm_node_id": "13318891524",
+      "unity_x_m": 39.8038,
+      "unity_z_m": 165.4787,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13318891535",
+      "osm_node_id": "13318891535",
+      "unity_x_m": 746.69,
+      "unity_z_m": 332.3306,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13318891546",
+      "osm_node_id": "13318891546",
+      "unity_x_m": 636.9147,
+      "unity_z_m": 402.1074,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895178895",
+      "osm_node_id": "13895178895",
+      "unity_x_m": 1485.6237,
+      "unity_z_m": -412.2845,
+      "degree": 3
+    },
+    {
+      "node_id": "NODE_13895178896",
+      "osm_node_id": "13895178896",
+      "unity_x_m": 1339.2978,
+      "unity_z_m": -472.4646,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895178900",
+      "osm_node_id": "13895178900",
+      "unity_x_m": 1299.0628,
+      "unity_z_m": -467.7502,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_13895225133",
+      "osm_node_id": "13895225133",
+      "unity_x_m": 1409.9413,
+      "unity_z_m": -739.9635,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225135",
+      "osm_node_id": "13895225135",
+      "unity_x_m": 1448.4886,
+      "unity_z_m": -730.4038,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225137",
+      "osm_node_id": "13895225137",
+      "unity_x_m": 1573.6405,
+      "unity_z_m": -772.2497,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225139",
+      "osm_node_id": "13895225139",
+      "unity_x_m": 1573.126,
+      "unity_z_m": -736.5416,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225141",
+      "osm_node_id": "13895225141",
+      "unity_x_m": 1576.4395,
+      "unity_z_m": -714.7909,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225147",
+      "osm_node_id": "13895225147",
+      "unity_x_m": 1574.0682,
+      "unity_z_m": -801.9161,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_13895225150",
+      "osm_node_id": "13895225150",
+      "unity_x_m": 1639.1456,
+      "unity_z_m": -665.2961,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225152",
+      "osm_node_id": "13895225152",
+      "unity_x_m": 1570.3157,
+      "unity_z_m": -674.4178,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225164",
+      "osm_node_id": "13895225164",
+      "unity_x_m": 1640.4317,
+      "unity_z_m": -502.4393,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225171",
+      "osm_node_id": "13895225171",
+      "unity_x_m": 1618.4307,
+      "unity_z_m": -598.6293,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225172",
+      "osm_node_id": "13895225172",
+      "unity_x_m": 1593.2214,
+      "unity_z_m": -623.122,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225176",
+      "osm_node_id": "13895225176",
+      "unity_x_m": 1573.1982,
+      "unity_z_m": -659.8336,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225182",
+      "osm_node_id": "13895225182",
+      "unity_x_m": 1365.4169,
+      "unity_z_m": -749.248,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225186",
+      "osm_node_id": "13895225186",
+      "unity_x_m": 1483.5647,
+      "unity_z_m": -697.9493,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225191",
+      "osm_node_id": "13895225191",
+      "unity_x_m": 1340.3497,
+      "unity_z_m": -753.8811,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225202",
+      "osm_node_id": "13895225202",
+      "unity_x_m": 1258.8829,
+      "unity_z_m": -856.0174,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225204",
+      "osm_node_id": "13895225204",
+      "unity_x_m": 1229.3766,
+      "unity_z_m": -857.7308,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225206",
+      "osm_node_id": "13895225206",
+      "unity_x_m": 1200.4022,
+      "unity_z_m": -859.4148,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225227",
+      "osm_node_id": "13895225227",
+      "unity_x_m": 1001.7241,
+      "unity_z_m": -638.9922,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225233",
+      "osm_node_id": "13895225233",
+      "unity_x_m": 878.9063,
+      "unity_z_m": -485.4882,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225239",
+      "osm_node_id": "13895225239",
+      "unity_x_m": 1090.8075,
+      "unity_z_m": -641.2919,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225245",
+      "osm_node_id": "13895225245",
+      "unity_x_m": 889.3549,
+      "unity_z_m": -411.7091,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_13895225247",
+      "osm_node_id": "13895225247",
+      "unity_x_m": 1091.4082,
+      "unity_z_m": -628.6719,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225248",
+      "osm_node_id": "13895225248",
+      "unity_x_m": 1092.469,
+      "unity_z_m": -606.385,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225250",
+      "osm_node_id": "13895225250",
+      "unity_x_m": 1133.1103,
+      "unity_z_m": -611.9656,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225259",
+      "osm_node_id": "13895225259",
+      "unity_x_m": 1124.8936,
+      "unity_z_m": -609.2622,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_13895225260",
+      "osm_node_id": "13895225260",
+      "unity_x_m": 1163.9526,
+      "unity_z_m": -622.1228,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225283",
+      "osm_node_id": "13895225283",
+      "unity_x_m": 1130.5898,
+      "unity_z_m": -206.0317,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225284",
+      "osm_node_id": "13895225284",
+      "unity_x_m": 1127.4591,
+      "unity_z_m": -249.0936,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225286",
+      "osm_node_id": "13895225286",
+      "unity_x_m": 1180.8373,
+      "unity_z_m": -208.0966,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_13895225288",
+      "osm_node_id": "13895225288",
+      "unity_x_m": 1178.9022,
+      "unity_z_m": -250.8904,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225293",
+      "osm_node_id": "13895225293",
+      "unity_x_m": 1093.8524,
+      "unity_z_m": -436.4694,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_13895225296",
+      "osm_node_id": "13895225296",
+      "unity_x_m": 1136.7874,
+      "unity_z_m": -442.9628,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_13895225304",
+      "osm_node_id": "13895225304",
+      "unity_x_m": 1524.9002,
+      "unity_z_m": -391.7653,
+      "degree": 3
+    },
+    {
+      "node_id": "NODE_13895225311",
+      "osm_node_id": "13895225311",
+      "unity_x_m": 1374.3344,
+      "unity_z_m": -437.952,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_13895225323",
+      "osm_node_id": "13895225323",
+      "unity_x_m": 668.7424,
+      "unity_z_m": -587.5712,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225324",
+      "osm_node_id": "13895225324",
+      "unity_x_m": 697.5412,
+      "unity_z_m": -558.9891,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225325",
+      "osm_node_id": "13895225325",
+      "unity_x_m": 642.1007,
+      "unity_z_m": -556.1669,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225326",
+      "osm_node_id": "13895225326",
+      "unity_x_m": 672.0089,
+      "unity_z_m": -527.2388,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225331",
+      "osm_node_id": "13895225331",
+      "unity_x_m": 674.245,
+      "unity_z_m": -557.2835,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225332",
+      "osm_node_id": "13895225332",
+      "unity_x_m": 670.9661,
+      "unity_z_m": -560.546,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225333",
+      "osm_node_id": "13895225333",
+      "unity_x_m": 667.6799,
+      "unity_z_m": -557.2915,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225334",
+      "osm_node_id": "13895225334",
+      "unity_x_m": 670.9588,
+      "unity_z_m": -554.029,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225336",
+      "osm_node_id": "13895225336",
+      "unity_x_m": 659.8732,
+      "unity_z_m": -527.7932,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225337",
+      "osm_node_id": "13895225337",
+      "unity_x_m": 643.9926,
+      "unity_z_m": -528.5087,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225341",
+      "osm_node_id": "13895225341",
+      "unity_x_m": 696.4176,
+      "unity_z_m": -586.9516,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225342",
+      "osm_node_id": "13895225342",
+      "unity_x_m": 640.8392,
+      "unity_z_m": -574.6352,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225344",
+      "osm_node_id": "13895225344",
+      "unity_x_m": 616.581,
+      "unity_z_m": -585.9564,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225345",
+      "osm_node_id": "13895225345",
+      "unity_x_m": 639.9904,
+      "unity_z_m": -587.0212,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225349",
+      "osm_node_id": "13895225349",
+      "unity_x_m": 610.4303,
+      "unity_z_m": -585.6798,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225350",
+      "osm_node_id": "13895225350",
+      "unity_x_m": 409.1966,
+      "unity_z_m": -300.6842,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_13895225353",
+      "osm_node_id": "13895225353",
+      "unity_x_m": 435.1011,
+      "unity_z_m": -499.0221,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225355",
+      "osm_node_id": "13895225355",
+      "unity_x_m": 451.4622,
+      "unity_z_m": -311.1902,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_13895225356",
+      "osm_node_id": "13895225356",
+      "unity_x_m": 437.5068,
+      "unity_z_m": -455.8111,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225357",
+      "osm_node_id": "13895225357",
+      "unity_x_m": 31.5177,
+      "unity_z_m": -478.3408,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225359",
+      "osm_node_id": "13895225359",
+      "unity_x_m": -118.935,
+      "unity_z_m": -265.1056,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225371",
+      "osm_node_id": "13895225371",
+      "unity_x_m": -163.9606,
+      "unity_z_m": -537.3065,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225373",
+      "osm_node_id": "13895225373",
+      "unity_x_m": -185.6397,
+      "unity_z_m": -537.0502,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225375",
+      "osm_node_id": "13895225375",
+      "unity_x_m": -216.8996,
+      "unity_z_m": -536.6693,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225378",
+      "osm_node_id": "13895225378",
+      "unity_x_m": 100.148,
+      "unity_z_m": -438.3188,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225379",
+      "osm_node_id": "13895225379",
+      "unity_x_m": 99.2819,
+      "unity_z_m": -499.6644,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225383",
+      "osm_node_id": "13895225383",
+      "unity_x_m": 41.4084,
+      "unity_z_m": -440.0632,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225386",
+      "osm_node_id": "13895225386",
+      "unity_x_m": 58.5614,
+      "unity_z_m": -374.3431,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225387",
+      "osm_node_id": "13895225387",
+      "unity_x_m": 77.4234,
+      "unity_z_m": -315.3957,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225390",
+      "osm_node_id": "13895225390",
+      "unity_x_m": 92.0063,
+      "unity_z_m": -282.4849,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13895225391",
+      "osm_node_id": "13895225391",
+      "unity_x_m": 241.2512,
+      "unity_z_m": -255.7686,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_13895225392",
+      "osm_node_id": "13895225392",
+      "unity_x_m": 306.9582,
+      "unity_z_m": -273.3924,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_13897482799",
+      "osm_node_id": "13897482799",
+      "unity_x_m": -408.1643,
+      "unity_z_m": -1158.874,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_13897497687",
+      "osm_node_id": "13897497687",
+      "unity_x_m": -620.349,
+      "unity_z_m": -88.5176,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13897531403",
+      "osm_node_id": "13897531403",
+      "unity_x_m": -617.5916,
+      "unity_z_m": -1171.2106,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_13897531414",
+      "osm_node_id": "13897531414",
+      "unity_x_m": -474.6187,
+      "unity_z_m": -204.0125,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_13897531416",
+      "osm_node_id": "13897531416",
+      "unity_x_m": -471.3206,
+      "unity_z_m": -322.4696,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13897531418",
+      "osm_node_id": "13897531418",
+      "unity_x_m": -367.5223,
+      "unity_z_m": -369.6029,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13897531419",
+      "osm_node_id": "13897531419",
+      "unity_x_m": -272.2765,
+      "unity_z_m": -621.044,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13963282241",
+      "osm_node_id": "13963282241",
+      "unity_x_m": -519.3396,
+      "unity_z_m": -5.2155,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13963282244",
+      "osm_node_id": "13963282244",
+      "unity_x_m": -518.0255,
+      "unity_z_m": 81.8075,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13963282251",
+      "osm_node_id": "13963282251",
+      "unity_x_m": -515.7345,
+      "unity_z_m": 79.0137,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13963282253",
+      "osm_node_id": "13963282253",
+      "unity_x_m": -479.6956,
+      "unity_z_m": 80.8328,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13963282254",
+      "osm_node_id": "13963282254",
+      "unity_x_m": -543.9507,
+      "unity_z_m": 83.0354,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13963282258",
+      "osm_node_id": "13963282258",
+      "unity_x_m": -512.9157,
+      "unity_z_m": 81.6598,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13963282262",
+      "osm_node_id": "13963282262",
+      "unity_x_m": -515.9234,
+      "unity_z_m": 70.9049,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_13963282267",
+      "osm_node_id": "13963282267",
+      "unity_x_m": -515.676,
+      "unity_z_m": 84.0919,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13963282276",
+      "osm_node_id": "13963282276",
+      "unity_x_m": -515.5705,
+      "unity_z_m": 94.1597,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13963300435",
+      "osm_node_id": "13963300435",
+      "unity_x_m": -175.0933,
+      "unity_z_m": -46.488,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13963300456",
+      "osm_node_id": "13963300456",
+      "unity_x_m": -155.9224,
+      "unity_z_m": -87.421,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_13963300461",
+      "osm_node_id": "13963300461",
+      "unity_x_m": -209.6261,
+      "unity_z_m": -185.1293,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_13963300462",
+      "osm_node_id": "13963300462",
+      "unity_x_m": -179.843,
+      "unity_z_m": -185.5992,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14021323242",
+      "osm_node_id": "14021323242",
+      "unity_x_m": 937.3123,
+      "unity_z_m": 536.5225,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14021323243",
+      "osm_node_id": "14021323243",
+      "unity_x_m": 873.6713,
+      "unity_z_m": 537.9099,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14022495487",
+      "osm_node_id": "14022495487",
+      "unity_x_m": 888.0131,
+      "unity_z_m": 409.3389,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14022495488",
+      "osm_node_id": "14022495488",
+      "unity_x_m": 777.1046,
+      "unity_z_m": 412.1399,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14022495490",
+      "osm_node_id": "14022495490",
+      "unity_x_m": 889.5067,
+      "unity_z_m": 478.1703,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14023460993",
+      "osm_node_id": "14023460993",
+      "unity_x_m": 819.8602,
+      "unity_z_m": 411.0575,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14024042576",
+      "osm_node_id": "14024042576",
+      "unity_x_m": 934.3648,
+      "unity_z_m": 300.2874,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14024042593",
+      "osm_node_id": "14024042593",
+      "unity_x_m": 845.6843,
+      "unity_z_m": 346.0901,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14025738516",
+      "osm_node_id": "14025738516",
+      "unity_x_m": 309.4027,
+      "unity_z_m": 277.4615,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14026556034",
+      "osm_node_id": "14026556034",
+      "unity_x_m": 890.9981,
+      "unity_z_m": 610.002,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14038882022",
+      "osm_node_id": "14038882022",
+      "unity_x_m": 957.8775,
+      "unity_z_m": 64.7583,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14038882023",
+      "osm_node_id": "14038882023",
+      "unity_x_m": 1049.272,
+      "unity_z_m": 115.5833,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14038882024",
+      "osm_node_id": "14038882024",
+      "unity_x_m": 1051.2722,
+      "unity_z_m": 107.0273,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14038882036",
+      "osm_node_id": "14038882036",
+      "unity_x_m": 1009.6113,
+      "unity_z_m": 239.2798,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14038882040",
+      "osm_node_id": "14038882040",
+      "unity_x_m": 1027.2939,
+      "unity_z_m": 243.1911,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14038882053",
+      "osm_node_id": "14038882053",
+      "unity_x_m": 1053.4128,
+      "unity_z_m": 116.494,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14038882054",
+      "osm_node_id": "14038882054",
+      "unity_x_m": 1024.5075,
+      "unity_z_m": 240.4893,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14038882057",
+      "osm_node_id": "14038882057",
+      "unity_x_m": 1000.6617,
+      "unity_z_m": 434.253,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14040592381",
+      "osm_node_id": "14040592381",
+      "unity_x_m": 844.3353,
+      "unity_z_m": 209.9202,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14040592389",
+      "osm_node_id": "14040592389",
+      "unity_x_m": 1216.4798,
+      "unity_z_m": 299.0449,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14040592390",
+      "osm_node_id": "14040592390",
+      "unity_x_m": 1131.9964,
+      "unity_z_m": 276.6492,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14040592391",
+      "osm_node_id": "14040592391",
+      "unity_x_m": 1125.2125,
+      "unity_z_m": 274.8503,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14040592392",
+      "osm_node_id": "14040592392",
+      "unity_x_m": 1054.4163,
+      "unity_z_m": 256.0851,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14040592393",
+      "osm_node_id": "14040592393",
+      "unity_x_m": 1037.6312,
+      "unity_z_m": 260.7865,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14040592394",
+      "osm_node_id": "14040592394",
+      "unity_x_m": 1003.0291,
+      "unity_z_m": 251.9515,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14040595916",
+      "osm_node_id": "14040595916",
+      "unity_x_m": 794.4904,
+      "unity_z_m": 201.4939,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14040595917",
+      "osm_node_id": "14040595917",
+      "unity_x_m": 781.1819,
+      "unity_z_m": 199.2551,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14040595918",
+      "osm_node_id": "14040595918",
+      "unity_x_m": 728.0304,
+      "unity_z_m": 198.7858,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14040595921",
+      "osm_node_id": "14040595921",
+      "unity_x_m": 729.1404,
+      "unity_z_m": 190.1809,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14040595923",
+      "osm_node_id": "14040595923",
+      "unity_x_m": 914.1228,
+      "unity_z_m": 222.6731,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14040595924",
+      "osm_node_id": "14040595924",
+      "unity_x_m": 955.8819,
+      "unity_z_m": 232.3637,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14040595925",
+      "osm_node_id": "14040595925",
+      "unity_x_m": 1004.8611,
+      "unity_z_m": 244.1601,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14040595926",
+      "osm_node_id": "14040595926",
+      "unity_x_m": 1039.544,
+      "unity_z_m": 252.1536,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14040595928",
+      "osm_node_id": "14040595928",
+      "unity_x_m": 1132.7838,
+      "unity_z_m": 269.9607,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14040595930",
+      "osm_node_id": "14040595930",
+      "unity_x_m": 1137.1376,
+      "unity_z_m": 232.5653,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14040595932",
+      "osm_node_id": "14040595932",
+      "unity_x_m": 1138.3331,
+      "unity_z_m": 222.2559,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14040595935",
+      "osm_node_id": "14040595935",
+      "unity_x_m": 1144.4555,
+      "unity_z_m": 169.756,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14040595936",
+      "osm_node_id": "14040595936",
+      "unity_x_m": 1108.5925,
+      "unity_z_m": 165.1455,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14040595939",
+      "osm_node_id": "14040595939",
+      "unity_x_m": 1104.3404,
+      "unity_z_m": 201.5886,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14040595940",
+      "osm_node_id": "14040595940",
+      "unity_x_m": 1140.7757,
+      "unity_z_m": 201.2715,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14040595941",
+      "osm_node_id": "14040595941",
+      "unity_x_m": 1104.8826,
+      "unity_z_m": 197.0041,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14040595943",
+      "osm_node_id": "14040595943",
+      "unity_x_m": 1136.8305,
+      "unity_z_m": 235.1344,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14040595945",
+      "osm_node_id": "14040595945",
+      "unity_x_m": 1100.8864,
+      "unity_z_m": 231.31,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14040595947",
+      "osm_node_id": "14040595947",
+      "unity_x_m": 1079.318,
+      "unity_z_m": 239.3097,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14040595948",
+      "osm_node_id": "14040595948",
+      "unity_x_m": 1102.8993,
+      "unity_z_m": 213.9578,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14040701154",
+      "osm_node_id": "14040701154",
+      "unity_x_m": 830.2535,
+      "unity_z_m": 410.7946,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14040701162",
+      "osm_node_id": "14040701162",
+      "unity_x_m": 814.2329,
+      "unity_z_m": 405.6212,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14040701164",
+      "osm_node_id": "14040701164",
+      "unity_x_m": 830.2124,
+      "unity_z_m": 405.0857,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14040701165",
+      "osm_node_id": "14040701165",
+      "unity_x_m": 819.5918,
+      "unity_z_m": 405.4277,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14040701176",
+      "osm_node_id": "14040701176",
+      "unity_x_m": 894.1598,
+      "unity_z_m": 446.2384,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14040701177",
+      "osm_node_id": "14040701177",
+      "unity_x_m": 888.8214,
+      "unity_z_m": 446.2657,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14040701186",
+      "osm_node_id": "14040701186",
+      "unity_x_m": 998.0678,
+      "unity_z_m": 434.172,
+      "degree": 5
+    },
+    {
+      "node_id": "NODE_14040730553",
+      "osm_node_id": "14040730553",
+      "unity_x_m": 255.0681,
+      "unity_z_m": -70.3524,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14040730562",
+      "osm_node_id": "14040730562",
+      "unity_x_m": 289.1304,
+      "unity_z_m": -19.1269,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14040730563",
+      "osm_node_id": "14040730563",
+      "unity_x_m": 303.0173,
+      "unity_z_m": -19.4705,
+      "degree": 5
+    },
+    {
+      "node_id": "NODE_14040730566",
+      "osm_node_id": "14040730566",
+      "unity_x_m": 246.8476,
+      "unity_z_m": -6.5514,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14040730568",
+      "osm_node_id": "14040730568",
+      "unity_x_m": 239.9296,
+      "unity_z_m": -16.3819,
+      "degree": 5
+    },
+    {
+      "node_id": "NODE_14040730574",
+      "osm_node_id": "14040730574",
+      "unity_x_m": 252.202,
+      "unity_z_m": -8.8914,
+      "degree": 3
+    },
+    {
+      "node_id": "NODE_14040730578",
+      "osm_node_id": "14040730578",
+      "unity_x_m": 252.4602,
+      "unity_z_m": -18.2316,
+      "degree": 3
+    },
+    {
+      "node_id": "NODE_14041614601",
+      "osm_node_id": "14041614601",
+      "unity_x_m": 306.9559,
+      "unity_z_m": 127.8671,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14041614608",
+      "osm_node_id": "14041614608",
+      "unity_x_m": 453.0059,
+      "unity_z_m": 149.7721,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14041614609",
+      "osm_node_id": "14041614609",
+      "unity_x_m": 420.3619,
+      "unity_z_m": 144.6745,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14041614610",
+      "osm_node_id": "14041614610",
+      "unity_x_m": 357.1927,
+      "unity_z_m": 134.9067,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14041614611",
+      "osm_node_id": "14041614611",
+      "unity_x_m": 455.7381,
+      "unity_z_m": 129.8919,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14041614612",
+      "osm_node_id": "14041614612",
+      "unity_x_m": 304.9348,
+      "unity_z_m": 107.9216,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14041614613",
+      "osm_node_id": "14041614613",
+      "unity_x_m": 303.2749,
+      "unity_z_m": 50.8194,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14041614622",
+      "osm_node_id": "14041614622",
+      "unity_x_m": 397.0158,
+      "unity_z_m": 121.3422,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14041614623",
+      "osm_node_id": "14041614623",
+      "unity_x_m": 385.1432,
+      "unity_z_m": 119.6133,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14041614628",
+      "osm_node_id": "14041614628",
+      "unity_x_m": 421.5455,
+      "unity_z_m": 150.8177,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14041614630",
+      "osm_node_id": "14041614630",
+      "unity_x_m": 353.5278,
+      "unity_z_m": 141.2951,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14045317514",
+      "osm_node_id": "14045317514",
+      "unity_x_m": 555.9111,
+      "unity_z_m": 291.9925,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14045317524",
+      "osm_node_id": "14045317524",
+      "unity_x_m": 563.2477,
+      "unity_z_m": 304.2211,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14045317525",
+      "osm_node_id": "14045317525",
+      "unity_x_m": 550.0987,
+      "unity_z_m": 303.0434,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14045651300",
+      "osm_node_id": "14045651300",
+      "unity_x_m": 1050.6866,
+      "unity_z_m": 248.9534,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14045718472",
+      "osm_node_id": "14045718472",
+      "unity_x_m": 556.4611,
+      "unity_z_m": 288.5033,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14045718476",
+      "osm_node_id": "14045718476",
+      "unity_x_m": 553.2882,
+      "unity_z_m": 287.8955,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14045718484",
+      "osm_node_id": "14045718484",
+      "unity_x_m": 561.1225,
+      "unity_z_m": 289.3881,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14045744104",
+      "osm_node_id": "14045744104",
+      "unity_x_m": 488.7854,
+      "unity_z_m": 266.1765,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14045744120",
+      "osm_node_id": "14045744120",
+      "unity_x_m": 489.2451,
+      "unity_z_m": 275.7438,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14045744121",
+      "osm_node_id": "14045744121",
+      "unity_x_m": 512.351,
+      "unity_z_m": 295.9024,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14050330797",
+      "osm_node_id": "14050330797",
+      "unity_x_m": 918.2898,
+      "unity_z_m": 206.1019,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14050330928",
+      "osm_node_id": "14050330928",
+      "unity_x_m": 794.0066,
+      "unity_z_m": 119.201,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14050330985",
+      "osm_node_id": "14050330985",
+      "unity_x_m": 702.5833,
+      "unity_z_m": 178.9759,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14050330986",
+      "osm_node_id": "14050330986",
+      "unity_x_m": 701.6077,
+      "unity_z_m": 185.1457,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14050330987",
+      "osm_node_id": "14050330987",
+      "unity_x_m": 705.27,
+      "unity_z_m": 161.8068,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14050331013",
+      "osm_node_id": "14050331013",
+      "unity_x_m": 743.7526,
+      "unity_z_m": 76.5889,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14050331022",
+      "osm_node_id": "14050331022",
+      "unity_x_m": 641.552,
+      "unity_z_m": 152.6398,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14058849405",
+      "osm_node_id": "14058849405",
+      "unity_x_m": 567.4749,
+      "unity_z_m": 76.21,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14058849406",
+      "osm_node_id": "14058849406",
+      "unity_x_m": 562.0166,
+      "unity_z_m": 113.8238,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14058849409",
+      "osm_node_id": "14058849409",
+      "unity_x_m": 597.8027,
+      "unity_z_m": 109.2288,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14058849421",
+      "osm_node_id": "14058849421",
+      "unity_x_m": 531.3044,
+      "unity_z_m": 102.7596,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14058849424",
+      "osm_node_id": "14058849424",
+      "unity_x_m": 491.5346,
+      "unity_z_m": 96.6289,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14058849426",
+      "osm_node_id": "14058849426",
+      "unity_x_m": 548.9851,
+      "unity_z_m": 163.5966,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14058849435",
+      "osm_node_id": "14058849435",
+      "unity_x_m": 556.7164,
+      "unity_z_m": 113.1429,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14058849436",
+      "osm_node_id": "14058849436",
+      "unity_x_m": 619.2713,
+      "unity_z_m": 159.6713,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14058849439",
+      "osm_node_id": "14058849439",
+      "unity_x_m": 550.9544,
+      "unity_z_m": 150.7699,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14058849443",
+      "osm_node_id": "14058849443",
+      "unity_x_m": 548.2287,
+      "unity_z_m": 168.5478,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14061568995",
+      "osm_node_id": "14061568995",
+      "unity_x_m": 800.9789,
+      "unity_z_m": 65.7654,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14063778309",
+      "osm_node_id": "14063778309",
+      "unity_x_m": -844.0818,
+      "unity_z_m": 211.5896,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14063778317",
+      "osm_node_id": "14063778317",
+      "unity_x_m": -968.7334,
+      "unity_z_m": 191.4279,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14063778319",
+      "osm_node_id": "14063778319",
+      "unity_x_m": -837.8853,
+      "unity_z_m": 283.419,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14063778325",
+      "osm_node_id": "14063778325",
+      "unity_x_m": -777.9463,
+      "unity_z_m": 336.9673,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14063778328",
+      "osm_node_id": "14063778328",
+      "unity_x_m": -998.0861,
+      "unity_z_m": 65.8497,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14063778341",
+      "osm_node_id": "14063778341",
+      "unity_x_m": -833.6017,
+      "unity_z_m": 336.8955,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14063778345",
+      "osm_node_id": "14063778345",
+      "unity_x_m": -945.6199,
+      "unity_z_m": 820.5048,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14082415199",
+      "osm_node_id": "14082415199",
+      "unity_x_m": 6.0232,
+      "unity_z_m": -5.8966,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14082441216",
+      "osm_node_id": "14082441216",
+      "unity_x_m": 257.5267,
+      "unity_z_m": -18.3567,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14082441217",
+      "osm_node_id": "14082441217",
+      "unity_x_m": 258.3098,
+      "unity_z_m": -9.0904,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14082441231",
+      "osm_node_id": "14082441231",
+      "unity_x_m": 13.7672,
+      "unity_z_m": -16.9062,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14082441232",
+      "osm_node_id": "14082441232",
+      "unity_x_m": -2.1708,
+      "unity_z_m": -16.5919,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14082441233",
+      "osm_node_id": "14082441233",
+      "unity_x_m": 13.3168,
+      "unity_z_m": -19.1712,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14082441234",
+      "osm_node_id": "14082441234",
+      "unity_x_m": -1.8276,
+      "unity_z_m": -18.6634,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14082441235",
+      "osm_node_id": "14082441235",
+      "unity_x_m": -61.1707,
+      "unity_z_m": -15.4353,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14093657497",
+      "osm_node_id": "14093657497",
+      "unity_x_m": -10.2586,
+      "unity_z_m": -110.2154,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14093657498",
+      "osm_node_id": "14093657498",
+      "unity_x_m": -10.2886,
+      "unity_z_m": -114.3644,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14093657499",
+      "osm_node_id": "14093657499",
+      "unity_x_m": -10.2099,
+      "unity_z_m": -104.9823,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14093702425",
+      "osm_node_id": "14093702425",
+      "unity_x_m": 16.5984,
+      "unity_z_m": -105.6518,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14093702426",
+      "osm_node_id": "14093702426",
+      "unity_x_m": -12.4991,
+      "unity_z_m": -104.9215,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14093702427",
+      "osm_node_id": "14093702427",
+      "unity_x_m": 22.4737,
+      "unity_z_m": -110.983,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14093702430",
+      "osm_node_id": "14093702430",
+      "unity_x_m": -18.5475,
+      "unity_z_m": -110.0228,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14093702431",
+      "osm_node_id": "14093702431",
+      "unity_x_m": 0.2981,
+      "unity_z_m": -162.9802,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14093702448",
+      "osm_node_id": "14093702448",
+      "unity_x_m": -55.2942,
+      "unity_z_m": -109.1708,
+      "degree": 5
+    },
+    {
+      "node_id": "NODE_14093702449",
+      "osm_node_id": "14093702449",
+      "unity_x_m": 1.5681,
+      "unity_z_m": -146.4039,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14093702455",
+      "osm_node_id": "14093702455",
+      "unity_x_m": 8.7025,
+      "unity_z_m": -189.2413,
+      "degree": 5
+    },
+    {
+      "node_id": "NODE_14093702468",
+      "osm_node_id": "14093702468",
+      "unity_x_m": 138.6699,
+      "unity_z_m": -83.6303,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14093702469",
+      "osm_node_id": "14093702469",
+      "unity_x_m": 74.2365,
+      "unity_z_m": -83.5522,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14093702488",
+      "osm_node_id": "14093702488",
+      "unity_x_m": 141.3711,
+      "unity_z_m": -83.7383,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14093702491",
+      "osm_node_id": "14093702491",
+      "unity_x_m": 70.2622,
+      "unity_z_m": -85.4377,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14093702522",
+      "osm_node_id": "14093702522",
+      "unity_x_m": 353.4572,
+      "unity_z_m": -276.1731,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14093702528",
+      "osm_node_id": "14093702528",
+      "unity_x_m": 424.0371,
+      "unity_z_m": -228.9836,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14093702530",
+      "osm_node_id": "14093702530",
+      "unity_x_m": 390.0398,
+      "unity_z_m": -167.3757,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14093702533",
+      "osm_node_id": "14093702533",
+      "unity_x_m": 357.7418,
+      "unity_z_m": -256.8414,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14093702548",
+      "osm_node_id": "14093702548",
+      "unity_x_m": 317.3768,
+      "unity_z_m": -23.502,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14093702549",
+      "osm_node_id": "14093702549",
+      "unity_x_m": 302.9259,
+      "unity_z_m": -21.6163,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14093702550",
+      "osm_node_id": "14093702550",
+      "unity_x_m": 328.7054,
+      "unity_z_m": -24.9889,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14093702554",
+      "osm_node_id": "14093702554",
+      "unity_x_m": 312.3578,
+      "unity_z_m": -132.5934,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14095322502",
+      "osm_node_id": "14095322502",
+      "unity_x_m": 257.2951,
+      "unity_z_m": 242.7194,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14095322515",
+      "osm_node_id": "14095322515",
+      "unity_x_m": 134.1217,
+      "unity_z_m": 327.8306,
+      "degree": 5
+    },
+    {
+      "node_id": "NODE_14095322516",
+      "osm_node_id": "14095322516",
+      "unity_x_m": 130.5193,
+      "unity_z_m": 246.7217,
+      "degree": 5
+    },
+    {
+      "node_id": "NODE_14095322517",
+      "osm_node_id": "14095322517",
+      "unity_x_m": 125.9206,
+      "unity_z_m": 328.1443,
+      "degree": 5
+    },
+    {
+      "node_id": "NODE_14095322518",
+      "osm_node_id": "14095322518",
+      "unity_x_m": 122.0373,
+      "unity_z_m": 247.2034,
+      "degree": 5
+    },
+    {
+      "node_id": "NODE_14100989797",
+      "osm_node_id": "14100989797",
+      "unity_x_m": 265.1324,
+      "unity_z_m": 425.0144,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14101005215",
+      "osm_node_id": "14101005215",
+      "unity_x_m": 317.795,
+      "unity_z_m": 311.1694,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14101435318",
+      "osm_node_id": "14101435318",
+      "unity_x_m": 873.5511,
+      "unity_z_m": -513.4203,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14101476611",
+      "osm_node_id": "14101476611",
+      "unity_x_m": 779.1284,
+      "unity_z_m": -392.0957,
+      "degree": 4
+    },
+    {
+      "node_id": "NODE_14106151170",
+      "osm_node_id": "14106151170",
+      "unity_x_m": 727.3719,
+      "unity_z_m": 63.6288,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14119543253",
+      "osm_node_id": "14119543253",
+      "unity_x_m": 1169.9904,
+      "unity_z_m": -1034.1118,
+      "degree": 3
+    },
+    {
+      "node_id": "NODE_14119543254",
+      "osm_node_id": "14119543254",
+      "unity_x_m": 793.2811,
+      "unity_z_m": -387.1855,
+      "degree": 3
+    },
+    {
+      "node_id": "NODE_14124978213",
+      "osm_node_id": "14124978213",
+      "unity_x_m": 115.5281,
+      "unity_z_m": -77.1233,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14124978218",
+      "osm_node_id": "14124978218",
+      "unity_x_m": 98.5465,
+      "unity_z_m": -77.0671,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14148952155",
+      "osm_node_id": "14148952155",
+      "unity_x_m": 78.3679,
+      "unity_z_m": 674.5037,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14154048643",
+      "osm_node_id": "14154048643",
+      "unity_x_m": 132.9312,
+      "unity_z_m": 508.5202,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14154048699",
+      "osm_node_id": "14154048699",
+      "unity_x_m": 386.5305,
+      "unity_z_m": 432.2706,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14154070714",
+      "osm_node_id": "14154070714",
+      "unity_x_m": 461.0161,
+      "unity_z_m": 303.5529,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14154070716",
+      "osm_node_id": "14154070716",
+      "unity_x_m": 477.3224,
+      "unity_z_m": 437.1147,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14154070717",
+      "osm_node_id": "14154070717",
+      "unity_x_m": 477.9372,
+      "unity_z_m": 367.3828,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14154070718",
+      "osm_node_id": "14154070718",
+      "unity_x_m": 365.0385,
+      "unity_z_m": 371.107,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14154070727",
+      "osm_node_id": "14154070727",
+      "unity_x_m": 362.6381,
+      "unity_z_m": 331.691,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14154070738",
+      "osm_node_id": "14154070738",
+      "unity_x_m": 290.0299,
+      "unity_z_m": 383.6863,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14165878668",
+      "osm_node_id": "14165878668",
+      "unity_x_m": 353.2333,
+      "unity_z_m": -216.944,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14165878669",
+      "osm_node_id": "14165878669",
+      "unity_x_m": 352.1701,
+      "unity_z_m": -203.3715,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14165878671",
+      "osm_node_id": "14165878671",
+      "unity_x_m": 378.892,
+      "unity_z_m": -164.8722,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14165878672",
+      "osm_node_id": "14165878672",
+      "unity_x_m": 379.5075,
+      "unity_z_m": -184.8588,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14165878673",
+      "osm_node_id": "14165878673",
+      "unity_x_m": 390.6598,
+      "unity_z_m": -185.2269,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14165878675",
+      "osm_node_id": "14165878675",
+      "unity_x_m": 388.698,
+      "unity_z_m": -150.3048,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14165878676",
+      "osm_node_id": "14165878676",
+      "unity_x_m": 391.3387,
+      "unity_z_m": -228.0176,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14167004875",
+      "osm_node_id": "14167004875",
+      "unity_x_m": 390.2074,
+      "unity_z_m": -163.6925,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14180868710",
+      "osm_node_id": "14180868710",
+      "unity_x_m": 178.4828,
+      "unity_z_m": 431.836,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14180868711",
+      "osm_node_id": "14180868711",
+      "unity_x_m": 226.211,
+      "unity_z_m": 428.1389,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14180868712",
+      "osm_node_id": "14180868712",
+      "unity_x_m": 106.1899,
+      "unity_z_m": 512.3757,
+      "degree": 6
+    },
+    {
+      "node_id": "NODE_14180868742",
+      "osm_node_id": "14180868742",
+      "unity_x_m": 80.8748,
+      "unity_z_m": 249.5587,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14180868743",
+      "osm_node_id": "14180868743",
+      "unity_x_m": 86.0977,
+      "unity_z_m": 329.6602,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14180868744",
+      "osm_node_id": "14180868744",
+      "unity_x_m": 96.2474,
+      "unity_z_m": 432.3526,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14180868745",
+      "osm_node_id": "14180868745",
+      "unity_x_m": 93.0442,
+      "unity_z_m": 394.5025,
+      "degree": 8
+    },
+    {
+      "node_id": "NODE_14180868747",
+      "osm_node_id": "14180868747",
+      "unity_x_m": 100.2516,
+      "unity_z_m": 438.387,
+      "degree": 6
+    }
+  ]
+}

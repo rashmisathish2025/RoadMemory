@@ -1,0 +1,39 @@
+RoadMemory — VIT Vellore OpenStreetMap Infrastructure Coverage Report
+======================================================================
+Data Source: OpenStreetMap (real records only, no simulated hazards)
+
+Road Attribute Coverage:
+  - total_road_segments: 2271
+  - roads_with_speed_limits: 27
+  - roads_with_surface: 424
+  - roads_with_smoothness: 0
+  - roads_with_width: 0
+  - roads_with_lanes: 84
+  - roads_with_incline: 10
+  - roads_with_access_restrictions: 56
+
+Infrastructure Category Counts:
+  - traffic_calming: 2
+  - traffic_signals_signs: 47
+  - pedestrian_infrastructure: 129
+  - streetlights_safety: 26
+  - parking_bus_stops: 28
+  - bridges_tunnels_drainage: 26
+  - green_spaces_trees: 98
+
+Specific Feature Counts:
+  - mapped_speed_breakers_traffic_calming: 2
+  - pedestrian_crossings: 37
+  - traffic_signals: 0
+  - stop_signs: 0
+  - point_streetlights: 0
+  - ways_with_lit_tag: 5
+
+Missing / Incomplete OSM Data:
+  - Road smoothness tag: 0 segments mapped in OSM.
+  - Road width tag: 0 segments mapped in OSM.
+  - Traffic signals (highway=traffic_signals): 0 mapped in OSM.
+  - Stop signs (highway=stop): 0 mapped in OSM.
+  - Point streetlights (highway=street_lamp): 0 mapped in OSM (only 5 ways carry lit=* tags).
+  - Speed limits: only 27/2271 road segments have maxspeed mapped in OSM.
+  - Road surface: only 424/2271 road segments have surface mapped in OSM.

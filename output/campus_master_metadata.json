@@ -1,0 +1,75 @@
+{
+  "project": "RoadMemory — VIT Vellore 2D Digital Twin (Master Unity Dataset)",
+  "campus": "Vellore Institute of Technology (VIT), Vellore, Tamil Nadu, India",
+  "data_source": "OpenStreetMap (real verified records only; no simulated hazards)",
+  "coordinate_system": {
+    "source_crs": "EPSG:4326",
+    "projected_crs": "EPSG:32644",
+    "origin_lat": 12.9698,
+    "origin_lon": 79.1559,
+    "origin_utm_easting": 299967.8635,
+    "origin_utm_northing": 1434518.6872,
+    "unity_axes": {
+      "x": "East (metres)",
+      "y": "Up (metres, 0.0 on 2D ground plane)",
+      "z": "North (metres)"
+    },
+    "scale_meters_per_unity_unit": 1.0
+  },
+  "datasets": {
+    "road_master_json": "output/road_master.json",
+    "vit_road_network_json": "output/vit_road_network.json",
+    "vit_roads_geojson": "output/vit_roads.geojson",
+    "vit_intersections_geojson": "output/vit_intersections.geojson",
+    "vit_buildings_geojson": "output/vit_buildings.geojson",
+    "vit_campus_graphml": "output/vit_campus.graphml",
+    "building_registry_csv": "data/building_registry.csv",
+    "osm_coverage_report_json": "output/osm_coverage_report.json",
+    "infrastructure_dir": "output/infrastructure/"
+  },
+  "counts": {
+    "road_segments": 2271,
+    "nodes": 881,
+    "intersections_3plus": 716,
+    "buildings_total": 411,
+    "buildings_verified": 84,
+    "buildings_unidentified": 327,
+    "linked_infrastructure_total": 344,
+    "infrastructure_by_category": {
+      "traffic_calming": 2,
+      "traffic_signals_signs": 47,
+      "pedestrian_infrastructure": 129,
+      "streetlights_safety": 26,
+      "parking_bus_stops": 28,
+      "bridges_tunnels_drainage": 26,
+      "green_spaces_trees": 98
+    }
+  },
+  "road_attribute_coverage": {
+    "total_road_segments": 2271,
+    "roads_with_speed_limits": 27,
+    "roads_with_surface": 424,
+    "roads_with_smoothness": 0,
+    "roads_with_width": 0,
+    "roads_with_lanes": 84,
+    "roads_with_incline": 10,
+    "roads_with_access_restrictions": 56
+  },
+  "validation": {
+    "status": "PASSED",
+    "unique_road_segments": 2271,
+    "unique_nodes": 881,
+    "unique_buildings": 411,
+    "unique_infrastructure_features": 356,
+    "invalid_road_geometries": 0,
+    "invalid_building_geometries": 0,
+    "max_coordinate_roundtrip_error_deg": 0.0
+  },
+  "future_compatibility": {
+    "unity_3d": "Uses unity_x_m (+East), unity_y_m (+Up), unity_z_m (+North) at 1 unit = 1m.",
+    "yolo_detection": "road_master.json includes future_modules.yolo_detections per segment.",
+    "xgboost_risk": "road_master.json includes future_modules.xgboost_risk_class.",
+    "graphsage_gnn": "vit_campus.graphml and graphsage_node_edge_id preserve topology.",
+    "risk_routing": "future_modules.traversal_cost_m and risk_score ready for weighted A*/Dijkstra."
+  }
+}

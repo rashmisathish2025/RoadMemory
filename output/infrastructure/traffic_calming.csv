@@ -1,0 +1,3 @@
+infra_id,osm_element_type,osm_element_id,category,subtype,name,data_source,raw_tags_json,nearest_road_segment_id,distance_to_road_m,geometry_wkt
+TRAFFIC_CALMING_node_10946008126,node,10946008126,traffic_calming,bump,UNKNOWN,openstreetmap,"{""crossing:markings"": ""ladder"", ""traffic_calming"": ""bump""}",SEG_1041161741_10219868348_0,0.0,POINT (79.1562005 12.9680262)
+TRAFFIC_CALMING_way_1452295923,way,1452295923,traffic_calming,table,UNKNOWN,openstreetmap,"{""highway"": ""footway"", ""crossing"": ""uncontrolled"", ""crossing:markings"": ""yes"", ""traffic_calming"": ""table"", ""footway"": ""crossing"", ""crossing:island"": ""no""}",SEG_5487048398_13318878727_0,0.0,"LINESTRING (79.1587418 12.970977, 79.1587203 12.9709757, 79.1586792 12.9709732)"

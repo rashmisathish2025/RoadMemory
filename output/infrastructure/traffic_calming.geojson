@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "traffic_calming.tmp",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "infra_id": "TRAFFIC_CALMING_node_10946008126", "osm_element_type": "node", "osm_element_id": "10946008126", "category": "traffic_calming", "subtype": "bump", "name": "UNKNOWN", "data_source": "openstreetmap", "raw_tags_json": { "crossing:markings": "ladder", "traffic_calming": "bump" }, "nearest_road_segment_id": "SEG_1041161741_10219868348_0", "distance_to_road_m": 0.0 }, "geometry": { "type": "Point", "coordinates": [ 79.1562005, 12.9680262 ] } },
+{ "type": "Feature", "properties": { "infra_id": "TRAFFIC_CALMING_way_1452295923", "osm_element_type": "way", "osm_element_id": "1452295923", "category": "traffic_calming", "subtype": "table", "name": "UNKNOWN", "data_source": "openstreetmap", "raw_tags_json": { "highway": "footway", "crossing": "uncontrolled", "crossing:markings": "yes", "traffic_calming": "table", "footway": "crossing", "crossing:island": "no" }, "nearest_road_segment_id": "SEG_5487048398_13318878727_0", "distance_to_road_m": 0.0 }, "geometry": { "type": "LineString", "coordinates": [ [ 79.1587418, 12.970977 ], [ 79.1587203, 12.9709757 ], [ 79.1586792, 12.9709732 ] ] } }
+]
+}

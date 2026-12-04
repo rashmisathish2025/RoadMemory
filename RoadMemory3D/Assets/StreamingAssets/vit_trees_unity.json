@@ -1,0 +1,2303 @@
+{
+  "total_trees": 383,
+  "trees": [
+    {
+      "infra_id": "GREEN_SPACES_TREES_relation_21134207",
+      "x_m": 309.7398,
+      "z_m": 65.0881,
+      "scale": 1.17
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_relation_21134207",
+      "x_m": 317.8137,
+      "z_m": 102.7933,
+      "scale": 0.84
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_relation_21134207",
+      "x_m": 308.7595,
+      "z_m": 81.0223,
+      "scale": 0.81
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_relation_21134207",
+      "x_m": 314.9811,
+      "z_m": 64.8939,
+      "scale": 1.09
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_relation_21134207",
+      "x_m": 357.8963,
+      "z_m": 125.761,
+      "scale": 0.97
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_relation_21134207",
+      "x_m": 345.2091,
+      "z_m": 128.3378,
+      "scale": 1.16
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_relation_21134207",
+      "x_m": 331.0099,
+      "z_m": 122.6234,
+      "scale": 1.21
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_relation_21134207",
+      "x_m": 343.5342,
+      "z_m": 126.0113,
+      "scale": 0.82
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_relation_21134207",
+      "x_m": 372.6491,
+      "z_m": 130.9894,
+      "scale": 0.84
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_relation_21134207",
+      "x_m": 379.6154,
+      "z_m": 132.3014,
+      "scale": 0.9
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_relation_21134207",
+      "x_m": 377.0944,
+      "z_m": 130.5923,
+      "scale": 0.91
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_relation_21134207",
+      "x_m": 384.379,
+      "z_m": 130.4915,
+      "scale": 0.92
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_relation_21134207",
+      "x_m": 434.2357,
+      "z_m": 131.8198,
+      "scale": 1.09
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_relation_21134207",
+      "x_m": 446.1914,
+      "z_m": 134.7274,
+      "scale": 0.91
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_relation_21134207",
+      "x_m": 442.4442,
+      "z_m": 135.253,
+      "scale": 0.83
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_relation_21134207",
+      "x_m": 439.9541,
+      "z_m": 140.9571,
+      "scale": 1.07
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_198033931",
+      "x_m": 259.1773,
+      "z_m": -41.1854,
+      "scale": 0.86
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_198033931",
+      "x_m": 267.8778,
+      "z_m": -48.1675,
+      "scale": 1.28
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_198033931",
+      "x_m": 290.8096,
+      "z_m": -55.3668,
+      "scale": 1.05
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_198033931",
+      "x_m": 254.6555,
+      "z_m": -31.1133,
+      "scale": 1.24
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_570870179",
+      "x_m": 81.9573,
+      "z_m": -159.0502,
+      "scale": 1.1
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_570870179",
+      "x_m": 59.0613,
+      "z_m": -146.6449,
+      "scale": 1.07
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_570870179",
+      "x_m": 157.6784,
+      "z_m": -170.3543,
+      "scale": 0.8
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_570870179",
+      "x_m": 181.6802,
+      "z_m": -136.0186,
+      "scale": 1.22
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1259735185",
+      "x_m": 95.7036,
+      "z_m": 185.2285,
+      "scale": 1.24
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1259735185",
+      "x_m": 100.3771,
+      "z_m": 185.8124,
+      "scale": 1.18
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1259735185",
+      "x_m": 107.7213,
+      "z_m": 188.9979,
+      "scale": 1.04
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1259735185",
+      "x_m": 102.1239,
+      "z_m": 196.5173,
+      "scale": 1.24
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1532064065",
+      "x_m": 226.8584,
+      "z_m": 596.0796,
+      "scale": 1.07
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1532064065",
+      "x_m": 351.6857,
+      "z_m": 590.2344,
+      "scale": 0.96
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1532064065",
+      "x_m": 233.9732,
+      "z_m": 738.0191,
+      "scale": 0.86
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1532064065",
+      "x_m": 146.5178,
+      "z_m": 655.3027,
+      "scale": 1.09
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1532064065",
+      "x_m": 84.9444,
+      "z_m": 791.8132,
+      "scale": 0.91
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1532064065",
+      "x_m": 326.9219,
+      "z_m": 596.4896,
+      "scale": 0.87
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1532064065",
+      "x_m": 248.9387,
+      "z_m": 861.9154,
+      "scale": 1.2
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1532064065",
+      "x_m": 230.7891,
+      "z_m": 694.3935,
+      "scale": 1.03
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1532064065",
+      "x_m": 352.9201,
+      "z_m": 809.5024,
+      "scale": 1.29
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1532064065",
+      "x_m": 95.3394,
+      "z_m": 685.6403,
+      "scale": 0.97
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540172820",
+      "x_m": 497.6226,
+      "z_m": 472.3793,
+      "scale": 0.9
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540172820",
+      "x_m": 458.9474,
+      "z_m": 494.822,
+      "scale": 0.94
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540172820",
+      "x_m": 440.7187,
+      "z_m": 559.1046,
+      "scale": 1.02
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540172820",
+      "x_m": 497.8705,
+      "z_m": 510.9754,
+      "scale": 0.83
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540172820",
+      "x_m": 496.3265,
+      "z_m": 461.8527,
+      "scale": 1.04
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540172820",
+      "x_m": 436.8465,
+      "z_m": 492.3148,
+      "scale": 0.83
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540172820",
+      "x_m": 442.0378,
+      "z_m": 541.2854,
+      "scale": 1.03
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540172820",
+      "x_m": 457.0341,
+      "z_m": 563.3438,
+      "scale": 1.3
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540172820",
+      "x_m": 469.2955,
+      "z_m": 532.6874,
+      "scale": 0.88
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540172820",
+      "x_m": 445.1702,
+      "z_m": 564.8869,
+      "scale": 1.09
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540172821",
+      "x_m": 519.8876,
+      "z_m": 400.497,
+      "scale": 0.83
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540172821",
+      "x_m": 522.4536,
+      "z_m": 369.9615,
+      "scale": 1.23
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540172821",
+      "x_m": 494.5455,
+      "z_m": 427.1729,
+      "scale": 0.84
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540172821",
+      "x_m": 496.1014,
+      "z_m": 381.6281,
+      "scale": 1.14
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540172821",
+      "x_m": 498.9517,
+      "z_m": 322.4535,
+      "scale": 1.25
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540172821",
+      "x_m": 500.1085,
+      "z_m": 381.535,
+      "scale": 1.11
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540172821",
+      "x_m": 511.5798,
+      "z_m": 380.1019,
+      "scale": 1.06
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540172821",
+      "x_m": 545.447,
+      "z_m": 332.6223,
+      "scale": 1.16
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540172821",
+      "x_m": 499.4304,
+      "z_m": 356.7984,
+      "scale": 1.14
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540172821",
+      "x_m": 503.4276,
+      "z_m": 346.8586,
+      "scale": 1.18
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540221427",
+      "x_m": 121.2663,
+      "z_m": 98.248,
+      "scale": 1.3
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540221427",
+      "x_m": 141.1762,
+      "z_m": 88.1103,
+      "scale": 1.27
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540221427",
+      "x_m": 236.2931,
+      "z_m": 119.2072,
+      "scale": 0.98
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540221427",
+      "x_m": 210.9938,
+      "z_m": 105.5395,
+      "scale": 1.29
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540221427",
+      "x_m": 203.7248,
+      "z_m": 74.3371,
+      "scale": 1.21
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540221427",
+      "x_m": 153.5783,
+      "z_m": 108.6306,
+      "scale": 1.27
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540221427",
+      "x_m": 129.9131,
+      "z_m": 80.4396,
+      "scale": 0.85
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540221427",
+      "x_m": 189.5058,
+      "z_m": 88.1313,
+      "scale": 1.1
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540221427",
+      "x_m": 212.8411,
+      "z_m": 84.4043,
+      "scale": 1.12
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540221427",
+      "x_m": 148.483,
+      "z_m": 99.617,
+      "scale": 1.25
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540589238",
+      "x_m": 783.2501,
+      "z_m": 498.635,
+      "scale": 1.01
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540589238",
+      "x_m": 571.3227,
+      "z_m": 458.3434,
+      "scale": 1.24
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540589238",
+      "x_m": 830.3114,
+      "z_m": 497.7616,
+      "scale": 1.22
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540589238",
+      "x_m": 605.5404,
+      "z_m": 478.5492,
+      "scale": 1.25
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540746393",
+      "x_m": 777.7154,
+      "z_m": 702.3254,
+      "scale": 1.25
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540746393",
+      "x_m": 628.1434,
+      "z_m": 584.8815,
+      "scale": 0.85
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540746393",
+      "x_m": 773.6863,
+      "z_m": 706.8984,
+      "scale": 1.0
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540746393",
+      "x_m": 732.2033,
+      "z_m": 565.7136,
+      "scale": 1.26
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540746394",
+      "x_m": 874.6982,
+      "z_m": 622.0438,
+      "scale": 0.81
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540746394",
+      "x_m": 878.7625,
+      "z_m": 615.1754,
+      "scale": 0.93
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540746394",
+      "x_m": 879.4213,
+      "z_m": 619.801,
+      "scale": 0.91
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540746394",
+      "x_m": 835.6131,
+      "z_m": 613.9953,
+      "scale": 0.91
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540746394",
+      "x_m": 813.4629,
+      "z_m": 555.8725,
+      "scale": 0.96
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540746394",
+      "x_m": 878.8936,
+      "z_m": 630.2856,
+      "scale": 0.94
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540746394",
+      "x_m": 820.1719,
+      "z_m": 579.1901,
+      "scale": 1.16
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540746394",
+      "x_m": 836.1364,
+      "z_m": 595.6869,
+      "scale": 1.06
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540746394",
+      "x_m": 831.6572,
+      "z_m": 605.6465,
+      "scale": 0.8
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1540746394",
+      "x_m": 817.3657,
+      "z_m": 601.4381,
+      "scale": 0.97
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1542862450",
+      "x_m": 1124.8102,
+      "z_m": 239.4336,
+      "scale": 0.95
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1542862450",
+      "x_m": 1115.2505,
+      "z_m": 243.8901,
+      "scale": 0.95
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1542862450",
+      "x_m": 1106.5968,
+      "z_m": 244.728,
+      "scale": 1.27
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1542862450",
+      "x_m": 1121.5994,
+      "z_m": 239.4836,
+      "scale": 1.07
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1542862451",
+      "x_m": 1122.3725,
+      "z_m": 191.5429,
+      "scale": 1.13
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1542862451",
+      "x_m": 1123.4211,
+      "z_m": 186.9926,
+      "scale": 0.91
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1542862451",
+      "x_m": 1123.7824,
+      "z_m": 202.1196,
+      "scale": 1.2
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1542862451",
+      "x_m": 1125.0208,
+      "z_m": 193.2694,
+      "scale": 0.97
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114463",
+      "x_m": 1144.5926,
+      "z_m": 258.1207,
+      "scale": 1.14
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114463",
+      "x_m": 1141.4705,
+      "z_m": 260.1178,
+      "scale": 0.84
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114463",
+      "x_m": 1140.8843,
+      "z_m": 255.7167,
+      "scale": 0.9
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114463",
+      "x_m": 1143.4404,
+      "z_m": 252.987,
+      "scale": 0.92
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114464",
+      "x_m": 1090.9811,
+      "z_m": 230.9159,
+      "scale": 0.89
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114464",
+      "x_m": 1095.7842,
+      "z_m": 236.7749,
+      "scale": 1.05
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114464",
+      "x_m": 1094.4199,
+      "z_m": 227.5659,
+      "scale": 0.92
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114464",
+      "x_m": 1094.9115,
+      "z_m": 234.9272,
+      "scale": 0.94
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114465",
+      "x_m": 1148.3977,
+      "z_m": 184.5243,
+      "scale": 0.92
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114465",
+      "x_m": 1150.2695,
+      "z_m": 204.8744,
+      "scale": 0.83
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114465",
+      "x_m": 1147.0146,
+      "z_m": 199.0255,
+      "scale": 1.01
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114465",
+      "x_m": 1150.3258,
+      "z_m": 210.2624,
+      "scale": 1.18
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114466",
+      "x_m": 1098.6149,
+      "z_m": 188.5716,
+      "scale": 1.23
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114466",
+      "x_m": 1100.9041,
+      "z_m": 177.8823,
+      "scale": 0.91
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114466",
+      "x_m": 1098.4572,
+      "z_m": 187.0841,
+      "scale": 1.0
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114466",
+      "x_m": 1096.8173,
+      "z_m": 182.8553,
+      "scale": 0.86
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114467",
+      "x_m": 1117.9746,
+      "z_m": 217.589,
+      "scale": 0.81
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114467",
+      "x_m": 1116.6068,
+      "z_m": 219.7203,
+      "scale": 1.19
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114467",
+      "x_m": 1109.587,
+      "z_m": 220.2486,
+      "scale": 1.08
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114467",
+      "x_m": 1112.4722,
+      "z_m": 220.9702,
+      "scale": 1.18
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543124852",
+      "x_m": 587.0423,
+      "z_m": 401.4046,
+      "scale": 1.17
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543124852",
+      "x_m": 579.9731,
+      "z_m": 430.9125,
+      "scale": 1.28
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543124852",
+      "x_m": 578.2989,
+      "z_m": 320.6802,
+      "scale": 0.96
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543124852",
+      "x_m": 618.4418,
+      "z_m": 416.1485,
+      "scale": 0.84
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544015752",
+      "x_m": 533.5778,
+      "z_m": 455.6689,
+      "scale": 0.85
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544015752",
+      "x_m": 535.2676,
+      "z_m": 459.8966,
+      "scale": 1.1
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544015752",
+      "x_m": 535.4045,
+      "z_m": 450.3326,
+      "scale": 1.01
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544015752",
+      "x_m": 527.0744,
+      "z_m": 453.4104,
+      "scale": 0.97
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544027044",
+      "x_m": 813.1602,
+      "z_m": 308.2709,
+      "scale": 1.15
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544027044",
+      "x_m": 900.7763,
+      "z_m": 266.3299,
+      "scale": 1.04
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544027044",
+      "x_m": 536.2234,
+      "z_m": 223.942,
+      "scale": 1.15
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710208",
+      "x_m": 802.8538,
+      "z_m": 171.7931,
+      "scale": 0.97
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710208",
+      "x_m": 809.7521,
+      "z_m": 158.8984,
+      "scale": 0.93
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710208",
+      "x_m": 795.1013,
+      "z_m": 166.1683,
+      "scale": 1.18
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710208",
+      "x_m": 796.6924,
+      "z_m": 157.5178,
+      "scale": 1.04
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710209",
+      "x_m": 859.7355,
+      "z_m": 199.006,
+      "scale": 1.05
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710209",
+      "x_m": 920.4693,
+      "z_m": 143.0373,
+      "scale": 0.84
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710209",
+      "x_m": 861.488,
+      "z_m": 162.71,
+      "scale": 0.95
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710209",
+      "x_m": 915.578,
+      "z_m": 167.4825,
+      "scale": 1.2
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710218",
+      "x_m": 816.3389,
+      "z_m": 184.8407,
+      "scale": 1.03
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710218",
+      "x_m": 824.1176,
+      "z_m": 196.3005,
+      "scale": 1.3
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710218",
+      "x_m": 819.1889,
+      "z_m": 188.1786,
+      "scale": 1.1
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710218",
+      "x_m": 831.6647,
+      "z_m": 172.2622,
+      "scale": 0.89
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544951555",
+      "x_m": 737.7486,
+      "z_m": 337.1304,
+      "scale": 1.03
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544951555",
+      "x_m": 734.1127,
+      "z_m": 337.0459,
+      "scale": 1.27
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544951555",
+      "x_m": 696.6326,
+      "z_m": 330.3115,
+      "scale": 0.84
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1545711995",
+      "x_m": 542.3597,
+      "z_m": 115.1703,
+      "scale": 1.05
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1545711995",
+      "x_m": 528.2201,
+      "z_m": 111.2133,
+      "scale": 0.97
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1545711995",
+      "x_m": 544.8043,
+      "z_m": 118.3077,
+      "scale": 0.96
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1545711995",
+      "x_m": 545.4185,
+      "z_m": 110.2439,
+      "scale": 1.27
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1545711996",
+      "x_m": 506.9749,
+      "z_m": 93.778,
+      "scale": 1.29
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1545711996",
+      "x_m": 511.182,
+      "z_m": 94.1155,
+      "scale": 0.85
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1546907901",
+      "x_m": 311.4514,
+      "z_m": 234.4374,
+      "scale": 1.05
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1546907901",
+      "x_m": 354.8357,
+      "z_m": 204.7253,
+      "scale": 0.95
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1546907901",
+      "x_m": 319.2244,
+      "z_m": 198.9236,
+      "scale": 1.07
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1546907901",
+      "x_m": 303.8225,
+      "z_m": 217.2373,
+      "scale": 1.07
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1546907902",
+      "x_m": 393.28,
+      "z_m": 186.5838,
+      "scale": 1.21
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1546907902",
+      "x_m": 302.5024,
+      "z_m": 181.3146,
+      "scale": 1.23
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1546907902",
+      "x_m": 311.3088,
+      "z_m": 174.3894,
+      "scale": 1.16
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1546907902",
+      "x_m": 267.9741,
+      "z_m": 184.8903,
+      "scale": 0.88
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1548815393",
+      "x_m": 1039.3272,
+      "z_m": 55.2041,
+      "scale": 0.97
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1548815393",
+      "x_m": 1104.7465,
+      "z_m": -21.5206,
+      "scale": 1.23
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1548815393",
+      "x_m": 1152.2841,
+      "z_m": 28.1609,
+      "scale": 0.99
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1548815393",
+      "x_m": 993.7309,
+      "z_m": -4.2761,
+      "scale": 1.18
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1548815393",
+      "x_m": 920.2169,
+      "z_m": -24.6531,
+      "scale": 1.26
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1548815393",
+      "x_m": 1087.705,
+      "z_m": 31.7855,
+      "scale": 1.02
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1548815393",
+      "x_m": 1105.5648,
+      "z_m": 39.0219,
+      "scale": 0.82
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1548815393",
+      "x_m": 1009.9413,
+      "z_m": -141.2418,
+      "scale": 1.07
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1548815393",
+      "x_m": 1067.5245,
+      "z_m": 12.8149,
+      "scale": 0.88
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1548815393",
+      "x_m": 974.3867,
+      "z_m": -173.4998,
+      "scale": 1.2
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1549529394",
+      "x_m": 4.7962,
+      "z_m": -14.3296,
+      "scale": 0.9
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1549529395",
+      "x_m": 82.8165,
+      "z_m": -92.9804,
+      "scale": 1.29
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1549529395",
+      "x_m": 108.0359,
+      "z_m": -81.9791,
+      "scale": 1.22
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1549529395",
+      "x_m": 90.7478,
+      "z_m": -84.5089,
+      "scale": 1.04
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1549529395",
+      "x_m": 125.3795,
+      "z_m": -87.0948,
+      "scale": 0.97
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1549529407",
+      "x_m": 248.8758,
+      "z_m": -12.4126,
+      "scale": 1.29
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1549529407",
+      "x_m": 246.4159,
+      "z_m": -12.0764,
+      "scale": 0.81
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1549529407",
+      "x_m": 247.255,
+      "z_m": -13.6917,
+      "scale": 1.14
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1549529407",
+      "x_m": 247.9356,
+      "z_m": -13.0749,
+      "scale": 1.21
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1550345547",
+      "x_m": 259.1866,
+      "z_m": 429.3074,
+      "scale": 0.83
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1550345547",
+      "x_m": 247.5152,
+      "z_m": 430.7008,
+      "scale": 0.87
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1550345547",
+      "x_m": 250.4141,
+      "z_m": 432.5162,
+      "scale": 1.17
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1550345547",
+      "x_m": 251.0811,
+      "z_m": 430.6738,
+      "scale": 1.28
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1550345559",
+      "x_m": 1064.8541,
+      "z_m": 130.1688,
+      "scale": 1.23
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1550345559",
+      "x_m": 1063.7053,
+      "z_m": 127.7094,
+      "scale": 1.07
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1550345559",
+      "x_m": 1064.6544,
+      "z_m": 123.083,
+      "scale": 0.86
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1550345559",
+      "x_m": 1066.1513,
+      "z_m": 125.5402,
+      "scale": 1.13
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1552511969",
+      "x_m": 1284.7878,
+      "z_m": 88.7173,
+      "scale": 1.18
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1552511969",
+      "x_m": 1258.8375,
+      "z_m": 176.4763,
+      "scale": 0.8
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1552511969",
+      "x_m": 1303.5726,
+      "z_m": 96.5908,
+      "scale": 0.86
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1552511969",
+      "x_m": 1290.9046,
+      "z_m": 84.1648,
+      "scale": 0.81
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1552515792",
+      "x_m": 809.9594,
+      "z_m": 102.7087,
+      "scale": 0.83
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1552515792",
+      "x_m": 803.0423,
+      "z_m": 108.5932,
+      "scale": 1.27
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1552515792",
+      "x_m": 800.9489,
+      "z_m": 113.5542,
+      "scale": 1.23
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1552515792",
+      "x_m": 816.4024,
+      "z_m": 107.6863,
+      "scale": 1.28
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1555145365",
+      "x_m": -46.4114,
+      "z_m": -97.0856,
+      "scale": 1.1
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1555145365",
+      "x_m": 21.3396,
+      "z_m": -57.8699,
+      "scale": 0.96
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1555145365",
+      "x_m": -29.1206,
+      "z_m": -65.7256,
+      "scale": 0.91
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1555145365",
+      "x_m": -14.1809,
+      "z_m": -65.6685,
+      "scale": 1.01
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1556052391",
+      "x_m": 113.8125,
+      "z_m": 464.6231,
+      "scale": 1.13
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1556052391",
+      "x_m": 146.0395,
+      "z_m": 443.1894,
+      "scale": 1.26
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1556052391",
+      "x_m": 110.7971,
+      "z_m": 495.9681,
+      "scale": 0.85
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1556052391",
+      "x_m": 114.1583,
+      "z_m": 488.7531,
+      "scale": 1.21
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1556052397",
+      "x_m": 409.7663,
+      "z_m": 425.9135,
+      "scale": 1.08
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1556052397",
+      "x_m": 403.6803,
+      "z_m": 426.8214,
+      "scale": 1.18
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1556052397",
+      "x_m": 419.1424,
+      "z_m": 427.3202,
+      "scale": 1.28
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1556052397",
+      "x_m": 411.0709,
+      "z_m": 423.332,
+      "scale": 1.09
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1556052413",
+      "x_m": 91.9428,
+      "z_m": 298.6444,
+      "scale": 0.91
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1556052413",
+      "x_m": 98.2376,
+      "z_m": 306.077,
+      "scale": 1.09
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1556052413",
+      "x_m": 108.093,
+      "z_m": 297.5362,
+      "scale": 0.81
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1556052413",
+      "x_m": 93.905,
+      "z_m": 264.9854,
+      "scale": 1.15
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1049.6444,
+      "z_m": 259.4498,
+      "scale": 1.0
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1058.3557,
+      "z_m": 261.711,
+      "scale": 1.02
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1067.067,
+      "z_m": 263.9722,
+      "scale": 0.85
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1075.7784,
+      "z_m": 266.2334,
+      "scale": 1.28
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1084.4897,
+      "z_m": 268.4945,
+      "scale": 1.13
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1093.201,
+      "z_m": 270.7557,
+      "scale": 1.05
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1101.9123,
+      "z_m": 273.0169,
+      "scale": 0.92
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1110.6236,
+      "z_m": 275.2781,
+      "scale": 1.17
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1119.3349,
+      "z_m": 277.5393,
+      "scale": 0.87
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1128.0463,
+      "z_m": 279.8005,
+      "scale": 1.22
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1136.7576,
+      "z_m": 282.0616,
+      "scale": 0.96
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1145.4689,
+      "z_m": 284.3228,
+      "scale": 1.06
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1154.1802,
+      "z_m": 286.584,
+      "scale": 1.02
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1162.8915,
+      "z_m": 288.8452,
+      "scale": 1.04
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1171.6028,
+      "z_m": 291.1064,
+      "scale": 1.21
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1180.3142,
+      "z_m": 293.3676,
+      "scale": 1.24
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1189.0255,
+      "z_m": 295.6287,
+      "scale": 1.13
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1197.7368,
+      "z_m": 297.8899,
+      "scale": 0.89
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1206.4481,
+      "z_m": 300.1511,
+      "scale": 0.88
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1215.1594,
+      "z_m": 302.4123,
+      "scale": 0.93
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1223.8707,
+      "z_m": 304.6735,
+      "scale": 1.16
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114435",
+      "x_m": 1232.5821,
+      "z_m": 306.9347,
+      "scale": 1.19
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114436",
+      "x_m": 1009.5115,
+      "z_m": 249.5482,
+      "scale": 0.99
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114436",
+      "x_m": 1018.2765,
+      "z_m": 251.5916,
+      "scale": 1.18
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114437",
+      "x_m": 964.7981,
+      "z_m": 237.9424,
+      "scale": 1.09
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114437",
+      "x_m": 973.533,
+      "z_m": 240.1108,
+      "scale": 1.07
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114437",
+      "x_m": 982.2678,
+      "z_m": 242.2792,
+      "scale": 0.99
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114437",
+      "x_m": 991.0027,
+      "z_m": 244.4476,
+      "scale": 1.23
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114441",
+      "x_m": 850.9909,
+      "z_m": 216.4887,
+      "scale": 0.91
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114441",
+      "x_m": 859.8364,
+      "z_m": 218.1493,
+      "scale": 1.06
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114441",
+      "x_m": 868.6818,
+      "z_m": 219.8099,
+      "scale": 0.99
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114441",
+      "x_m": 877.5273,
+      "z_m": 221.4705,
+      "scale": 1.19
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114441",
+      "x_m": 886.3728,
+      "z_m": 223.1311,
+      "scale": 1.09
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114441",
+      "x_m": 895.2183,
+      "z_m": 224.7917,
+      "scale": 1.18
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114441",
+      "x_m": 904.0637,
+      "z_m": 226.4523,
+      "scale": 0.87
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114441",
+      "x_m": 912.9188,
+      "z_m": 228.0597,
+      "scale": 1.05
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114441",
+      "x_m": 921.7896,
+      "z_m": 229.5793,
+      "scale": 1.15
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114441",
+      "x_m": 930.6516,
+      "z_m": 231.1481,
+      "scale": 0.85
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114441",
+      "x_m": 939.5032,
+      "z_m": 232.7755,
+      "scale": 1.0
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114442",
+      "x_m": 797.0716,
+      "z_m": 207.3283,
+      "scale": 0.96
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114442",
+      "x_m": 805.9217,
+      "z_m": 208.9642,
+      "scale": 0.92
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114442",
+      "x_m": 814.7717,
+      "z_m": 210.6002,
+      "scale": 0.98
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114442",
+      "x_m": 823.6218,
+      "z_m": 212.2361,
+      "scale": 1.01
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114443",
+      "x_m": 737.3369,
+      "z_m": 196.7715,
+      "scale": 0.85
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114443",
+      "x_m": 746.2169,
+      "z_m": 198.2362,
+      "scale": 1.22
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114443",
+      "x_m": 755.0969,
+      "z_m": 199.701,
+      "scale": 0.94
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114443",
+      "x_m": 763.9769,
+      "z_m": 201.1657,
+      "scale": 1.04
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114443",
+      "x_m": 772.8569,
+      "z_m": 202.6304,
+      "scale": 1.2
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114444",
+      "x_m": 633.2937,
+      "z_m": 178.1472,
+      "scale": 1.1
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114444",
+      "x_m": 642.1549,
+      "z_m": 179.7215,
+      "scale": 1.27
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114444",
+      "x_m": 651.0162,
+      "z_m": 181.2958,
+      "scale": 1.25
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114444",
+      "x_m": 659.8774,
+      "z_m": 182.8701,
+      "scale": 0.89
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114444",
+      "x_m": 668.7387,
+      "z_m": 184.4444,
+      "scale": 1.28
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114444",
+      "x_m": 677.5999,
+      "z_m": 186.0187,
+      "scale": 0.87
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114444",
+      "x_m": 686.4611,
+      "z_m": 187.593,
+      "scale": 0.86
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114444",
+      "x_m": 695.3224,
+      "z_m": 189.1673,
+      "scale": 1.31
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114444",
+      "x_m": 704.1836,
+      "z_m": 190.7416,
+      "scale": 1.28
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114444",
+      "x_m": 713.0449,
+      "z_m": 192.3158,
+      "scale": 1.14
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543114444",
+      "x_m": 721.9061,
+      "z_m": 193.8901,
+      "scale": 1.14
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543129931",
+      "x_m": 891.377,
+      "z_m": 448.5598,
+      "scale": 1.2
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543129931",
+      "x_m": 891.603,
+      "z_m": 457.557,
+      "scale": 1.06
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543129931",
+      "x_m": 891.8289,
+      "z_m": 466.5541,
+      "scale": 0.91
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543129931",
+      "x_m": 892.0549,
+      "z_m": 475.5513,
+      "scale": 0.86
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543129931",
+      "x_m": 892.2808,
+      "z_m": 484.5485,
+      "scale": 1.01
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543129931",
+      "x_m": 892.5068,
+      "z_m": 493.5456,
+      "scale": 1.25
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543129931",
+      "x_m": 892.7327,
+      "z_m": 502.5428,
+      "scale": 1.16
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543129931",
+      "x_m": 892.9587,
+      "z_m": 511.5399,
+      "scale": 1.27
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543129932",
+      "x_m": 889.109,
+      "z_m": 358.059,
+      "scale": 1.31
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543129932",
+      "x_m": 889.3354,
+      "z_m": 367.0562,
+      "scale": 0.89
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543129932",
+      "x_m": 889.5618,
+      "z_m": 376.0533,
+      "scale": 1.27
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543129932",
+      "x_m": 889.7882,
+      "z_m": 385.0505,
+      "scale": 0.97
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543129932",
+      "x_m": 890.0146,
+      "z_m": 394.0476,
+      "scale": 1.14
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543129932",
+      "x_m": 890.241,
+      "z_m": 403.0448,
+      "scale": 1.11
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543129932",
+      "x_m": 890.4674,
+      "z_m": 412.0419,
+      "scale": 1.05
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543129932",
+      "x_m": 890.6938,
+      "z_m": 421.0391,
+      "scale": 1.01
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543129932",
+      "x_m": 890.9201,
+      "z_m": 430.0362,
+      "scale": 1.02
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1543129932",
+      "x_m": 891.1465,
+      "z_m": 439.0334,
+      "scale": 1.02
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710206",
+      "x_m": 948.9573,
+      "z_m": 221.5705,
+      "scale": 0.93
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710206",
+      "x_m": 940.2014,
+      "z_m": 219.4972,
+      "scale": 1.11
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710206",
+      "x_m": 933.2998,
+      "z_m": 214.1606,
+      "scale": 0.91
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710206",
+      "x_m": 931.0934,
+      "z_m": 205.6365,
+      "scale": 1.1
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710206",
+      "x_m": 931.3982,
+      "z_m": 196.6822,
+      "scale": 1.3
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710206",
+      "x_m": 933.4426,
+      "z_m": 187.9175,
+      "scale": 1.02
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710206",
+      "x_m": 935.487,
+      "z_m": 179.1527,
+      "scale": 1.21
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710206",
+      "x_m": 937.5314,
+      "z_m": 170.388,
+      "scale": 1.26
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710206",
+      "x_m": 939.5758,
+      "z_m": 161.6233,
+      "scale": 1.26
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710206",
+      "x_m": 941.6201,
+      "z_m": 152.8585,
+      "scale": 0.97
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710206",
+      "x_m": 943.6645,
+      "z_m": 144.0938,
+      "scale": 0.92
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710206",
+      "x_m": 945.7089,
+      "z_m": 135.3291,
+      "scale": 0.95
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710206",
+      "x_m": 947.7533,
+      "z_m": 126.5643,
+      "scale": 1.15
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710206",
+      "x_m": 949.7977,
+      "z_m": 117.7996,
+      "scale": 1.23
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710206",
+      "x_m": 951.8421,
+      "z_m": 109.0349,
+      "scale": 1.18
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710206",
+      "x_m": 953.8865,
+      "z_m": 100.2702,
+      "scale": 0.94
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710206",
+      "x_m": 955.9308,
+      "z_m": 91.5054,
+      "scale": 1.24
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710207",
+      "x_m": 828.035,
+      "z_m": 60.3484,
+      "scale": 1.1
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710207",
+      "x_m": 837.0195,
+      "z_m": 59.8201,
+      "scale": 1.23
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710207",
+      "x_m": 846.004,
+      "z_m": 59.2918,
+      "scale": 1.23
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710207",
+      "x_m": 854.9884,
+      "z_m": 58.7635,
+      "scale": 1.07
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710207",
+      "x_m": 863.9729,
+      "z_m": 58.2352,
+      "scale": 1.31
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710207",
+      "x_m": 872.9574,
+      "z_m": 57.7068,
+      "scale": 1.13
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710207",
+      "x_m": 881.331,
+      "z_m": 54.7417,
+      "scale": 1.17
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710207",
+      "x_m": 889.5427,
+      "z_m": 52.4165,
+      "scale": 1.16
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710207",
+      "x_m": 897.0039,
+      "z_m": 57.4101,
+      "scale": 1.28
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710207",
+      "x_m": 904.2934,
+      "z_m": 62.6886,
+      "scale": 1.16
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710207",
+      "x_m": 911.583,
+      "z_m": 67.9671,
+      "scale": 0.93
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710207",
+      "x_m": 918.8726,
+      "z_m": 73.2456,
+      "scale": 0.88
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710207",
+      "x_m": 926.1621,
+      "z_m": 78.5241,
+      "scale": 1.07
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710207",
+      "x_m": 933.4517,
+      "z_m": 83.8025,
+      "scale": 1.0
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710207",
+      "x_m": 940.7412,
+      "z_m": 89.081,
+      "scale": 0.99
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710211",
+      "x_m": 934.0047,
+      "z_m": 105.4143,
+      "scale": 0.88
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710211",
+      "x_m": 931.4737,
+      "z_m": 114.0511,
+      "scale": 1.1
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710211",
+      "x_m": 928.9427,
+      "z_m": 122.6879,
+      "scale": 1.01
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710211",
+      "x_m": 926.4117,
+      "z_m": 131.3246,
+      "scale": 1.08
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710211",
+      "x_m": 923.8806,
+      "z_m": 139.9614,
+      "scale": 0.88
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710211",
+      "x_m": 921.3496,
+      "z_m": 148.5982,
+      "scale": 1.27
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710213",
+      "x_m": 640.602,
+      "z_m": 100.589,
+      "scale": 0.89
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710213",
+      "x_m": 639.5103,
+      "z_m": 109.5225,
+      "scale": 1.28
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710213",
+      "x_m": 638.4185,
+      "z_m": 118.4561,
+      "scale": 1.28
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710213",
+      "x_m": 637.3268,
+      "z_m": 127.3896,
+      "scale": 1.16
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710213",
+      "x_m": 636.235,
+      "z_m": 136.3232,
+      "scale": 1.1
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710214",
+      "x_m": 636.0937,
+      "z_m": 161.6412,
+      "scale": 1.08
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710214",
+      "x_m": 644.9752,
+      "z_m": 163.0967,
+      "scale": 1.13
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710214",
+      "x_m": 653.8567,
+      "z_m": 164.5523,
+      "scale": 1.25
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710214",
+      "x_m": 662.7383,
+      "z_m": 166.0078,
+      "scale": 1.3
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710214",
+      "x_m": 671.6198,
+      "z_m": 167.4634,
+      "scale": 1.07
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710214",
+      "x_m": 680.5013,
+      "z_m": 168.9189,
+      "scale": 1.25
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710215",
+      "x_m": 747.5513,
+      "z_m": 79.726,
+      "scale": 1.18
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710215",
+      "x_m": 756.2308,
+      "z_m": 82.1064,
+      "scale": 1.01
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710215",
+      "x_m": 764.9103,
+      "z_m": 84.4868,
+      "scale": 1.09
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710215",
+      "x_m": 769.7954,
+      "z_m": 89.4684,
+      "scale": 0.93
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710215",
+      "x_m": 768.8861,
+      "z_m": 98.4224,
+      "scale": 0.88
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710215",
+      "x_m": 772.3157,
+      "z_m": 104.5123,
+      "scale": 0.9
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710216",
+      "x_m": 657.8568,
+      "z_m": 91.7903,
+      "scale": 1.3
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710216",
+      "x_m": 663.8659,
+      "z_m": 85.0903,
+      "scale": 1.02
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710216",
+      "x_m": 672.4088,
+      "z_m": 83.8602,
+      "scale": 1.21
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710216",
+      "x_m": 681.4053,
+      "z_m": 83.6096,
+      "scale": 1.1
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710216",
+      "x_m": 690.4018,
+      "z_m": 83.359,
+      "scale": 0.94
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710216",
+      "x_m": 699.3983,
+      "z_m": 83.1084,
+      "scale": 0.97
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710216",
+      "x_m": 708.3948,
+      "z_m": 82.8577,
+      "scale": 1.07
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710219",
+      "x_m": 717.7778,
+      "z_m": 177.9038,
+      "scale": 1.07
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710219",
+      "x_m": 726.6894,
+      "z_m": 179.1624,
+      "scale": 1.11
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710219",
+      "x_m": 735.6009,
+      "z_m": 180.421,
+      "scale": 0.93
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710219",
+      "x_m": 744.5125,
+      "z_m": 181.6797,
+      "scale": 1.04
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710219",
+      "x_m": 753.424,
+      "z_m": 182.9383,
+      "scale": 0.99
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710219",
+      "x_m": 762.3356,
+      "z_m": 184.1969,
+      "scale": 1.05
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710219",
+      "x_m": 771.2613,
+      "z_m": 185.2352,
+      "scale": 1.02
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710219",
+      "x_m": 778.3046,
+      "z_m": 180.5007,
+      "scale": 1.15
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710219",
+      "x_m": 780.0894,
+      "z_m": 171.6991,
+      "scale": 1.24
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710219",
+      "x_m": 781.5687,
+      "z_m": 162.8215,
+      "scale": 1.17
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710219",
+      "x_m": 783.048,
+      "z_m": 153.944,
+      "scale": 0.88
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710219",
+      "x_m": 784.5273,
+      "z_m": 145.0664,
+      "scale": 0.9
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710219",
+      "x_m": 786.0066,
+      "z_m": 136.1888,
+      "scale": 1.19
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710219",
+      "x_m": 787.486,
+      "z_m": 127.3112,
+      "scale": 0.99
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710219",
+      "x_m": 788.9653,
+      "z_m": 118.4336,
+      "scale": 1.21
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710220",
+      "x_m": 789.8211,
+      "z_m": 190.4632,
+      "scale": 1.18
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710220",
+      "x_m": 791.3086,
+      "z_m": 181.587,
+      "scale": 1.3
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710220",
+      "x_m": 792.767,
+      "z_m": 172.706,
+      "scale": 1.29
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710220",
+      "x_m": 794.1864,
+      "z_m": 163.8186,
+      "scale": 1.02
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710220",
+      "x_m": 795.6058,
+      "z_m": 154.9313,
+      "scale": 1.14
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710220",
+      "x_m": 797.0019,
+      "z_m": 146.0402,
+      "scale": 0.92
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710220",
+      "x_m": 798.3921,
+      "z_m": 137.1482,
+      "scale": 1.02
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1544710220",
+      "x_m": 799.7824,
+      "z_m": 128.2563,
+      "scale": 1.33
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1545711994",
+      "x_m": 584.8954,
+      "z_m": 105.4714,
+      "scale": 1.2
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1545711994",
+      "x_m": 586.0799,
+      "z_m": 96.5497,
+      "scale": 1.05
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1545711994",
+      "x_m": 587.2644,
+      "z_m": 87.628,
+      "scale": 1.15
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1549728991",
+      "x_m": 126.8273,
+      "z_m": 252.3691,
+      "scale": 1.32
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1549728991",
+      "x_m": 127.2191,
+      "z_m": 261.3606,
+      "scale": 1.0
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1549728991",
+      "x_m": 127.6109,
+      "z_m": 270.352,
+      "scale": 1.04
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1549728991",
+      "x_m": 128.0027,
+      "z_m": 279.3435,
+      "scale": 1.25
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1549728991",
+      "x_m": 128.3945,
+      "z_m": 288.335,
+      "scale": 1.26
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1549728991",
+      "x_m": 128.7864,
+      "z_m": 297.3264,
+      "scale": 1.19
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1549728991",
+      "x_m": 129.1782,
+      "z_m": 306.3179,
+      "scale": 1.26
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1549728991",
+      "x_m": 129.57,
+      "z_m": 315.3094,
+      "scale": 1.22
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1552515793",
+      "x_m": 918.2144,
+      "z_m": 160.938,
+      "scale": 1.19
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1552515793",
+      "x_m": 916.1182,
+      "z_m": 169.6905,
+      "scale": 1.11
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1552515793",
+      "x_m": 914.0221,
+      "z_m": 178.443,
+      "scale": 1.17
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1552515793",
+      "x_m": 911.9259,
+      "z_m": 187.1955,
+      "scale": 1.06
+    },
+    {
+      "infra_id": "GREEN_SPACES_TREES_way_1552515793",
+      "x_m": 909.8298,
+      "z_m": 195.948,
+      "scale": 1.03
+    }
+  ]
+}
