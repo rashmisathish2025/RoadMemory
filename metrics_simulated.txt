@@ -1,0 +1,15 @@
+              precision    recall  f1-score   support
+
+         Low       0.87      0.89      0.88       245
+      Medium       0.77      0.74      0.75       203
+        High       0.86      0.88      0.87       152
+
+    accuracy                           0.84       600
+   macro avg       0.84      0.84      0.84       600
+weighted avg       0.84      0.84      0.84       600
+
+Confusion matrix:
+ [[218  27   0]
+ [ 32 150  21]
+ [  0  18 134]]
+Saved model/risk_model.joblib
