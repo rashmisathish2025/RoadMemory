@@ -245,4 +245,65 @@ namespace RoadMemory.Data
         public InfraGroupJson parking_bus_stops;
         public InfraGroupJson bridges_tunnels_drainage;
     }
+
+    [Serializable]
+    public class BoundaryWallSegmentJson
+    {
+        public string wall_id;
+        public string campus_zone;
+        public FootprintPointXZ[] points;
+    }
+
+    [Serializable]
+    public class BoundaryZoneJson
+    {
+        public string zone_id;
+        public string name;
+        public FootprintPointXZ[] roof_vertices;
+        public int[] roof_triangles;
+    }
+
+    [Serializable]
+    public class CampusBoundaryRoot
+    {
+        public string source;
+        public int wall_segment_count;
+        public int zone_count;
+        public BoundaryWallSegmentJson[] wall_segments;
+        public BoundaryZoneJson[] interior_polygons;
+        public BoundaryZoneJson exterior_ground;
+    }
+
+    [Serializable]
+    public class RoadHazardJson
+    {
+        public string hazard_id;
+        public string hazard_type;
+        public string display_name;
+        public string category;
+        public bool is_dynamic;
+        public double latitude;
+        public double longitude;
+        public float unity_x_m;
+        public float unity_y_m;
+        public float unity_z_m;
+        public float yaw_deg;
+        public string road_segment_id;
+        public string road_name;
+        public string severity;
+        public float risk_score;
+        public string status;
+        public bool is_simulated;
+    }
+
+    [Serializable]
+    public class RoadHazardsRoot
+    {
+        public string schema_version;
+        public string source;
+        public bool is_simulated;
+        public int total_hazards;
+        public int hazard_types_count;
+        public RoadHazardJson[] hazards;
+    }
 }

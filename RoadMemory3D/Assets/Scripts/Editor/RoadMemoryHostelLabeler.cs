@@ -100,6 +100,34 @@ namespace RoadMemory.EditorTools
                     continue;
                 }
 
+                // Rebuild J Block (BLDG_1557664366) in-place if its levels were updated to match G & H Block (17 levels)
+                if (bldg.building_id == "BLDG_1557664366" && bldg.levels >= 10f)
+                {
+                    var oldBd = targetGo.GetComponent<BuildingData>();
+                    if (oldBd == null || oldBd.heightMeters < 40f)
+                    {
+                        Transform parentTf = targetGo.transform.parent;
+                        var mrOld = targetGo.GetComponent<MeshRenderer>();
+                        Material[] oldMats = mrOld != null ? mrOld.sharedMaterials : null;
+                        int oldLayer = targetGo.layer;
+                        UnityEngine.Object.DestroyImmediate(targetGo);
+
+                        Material facadeMat = oldMats != null && oldMats.Length > 0 ? oldMats[0] : null;
+                        Material trimMat = oldMats != null && oldMats.Length > 1 ? oldMats[1] : facadeMat;
+                        Material roofMat = oldMats != null && oldMats.Length > 2 ? oldMats[2] : facadeMat;
+                        targetGo = BuildingMeshBuilder.CreateBuildingObject(
+                            bldg,
+                            BuildingArchitecturalStyle.Hostel_Tower,
+                            parentTf,
+                            facadeMat,
+                            trimMat,
+                            roofMat,
+                            oldLayer,
+                            out _
+                        );
+                    }
+                }
+
                 // Clear any existing signboard children on this hostel to prevent duplicates
                 SignboardBuilder.ClearExistingSignboards(targetGo);
 

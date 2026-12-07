@@ -67,7 +67,6 @@ namespace RoadMemory.Data
                 { "BLDG_1539926098", new VerifiedBuildingLabel { displayText = "<b><size=130%>P BLOCK - SARDAR PATEL BLOCK</size></b>\n<size=85%>MEN'S HOSTEL</size>", style = SignboardCategoryStyle.MensHostel } },
                 { "BLDG_21111598",   new VerifiedBuildingLabel { displayText = "<b><size=130%>Q BLOCK - VAJPAYEE BLOCK</size></b>\n<size=85%>MEN'S HOSTEL</size>", style = SignboardCategoryStyle.MensHostel } },
                 { "BLDG_21116787",   new VerifiedBuildingLabel { displayText = "<b><size=115%>R BLOCK - MUTHAMIZH ARIGNAR KALAIGNAR M. KARUNANIDHI BLOCK</size></b>\n<size=85%>MEN'S HOSTEL</size>", style = SignboardCategoryStyle.MensHostel } },
-                { "BLDG_1432256652", new VerifiedBuildingLabel { displayText = "<b><size=130%>S BLOCK - ABDUL KALAM BLOCK</size></b>\n<size=85%>MEN'S HOSTEL</size>", style = SignboardCategoryStyle.MensHostel } },
                 { "BLDG_1432256651", new VerifiedBuildingLabel { displayText = "<b><size=125%>T BLOCK - JAGADISH CHANDRA BOSE BLOCK</size></b>\n<size=85%>MEN'S HOSTEL</size>", style = SignboardCategoryStyle.MensHostel } },
 
                 // --- PART 2B: Verified LADIES HOSTEL Blocks ---
@@ -81,6 +80,7 @@ namespace RoadMemory.Data
                 { "BLDG_1095528323", new VerifiedBuildingLabel { displayText = "<b><size=145%>G BLOCK</size></b>\n<size=85%>LADIES HOSTEL</size>", style = SignboardCategoryStyle.WomensHostel } },
                 { "BLDG_1095528324", new VerifiedBuildingLabel { displayText = "<b><size=145%>H BLOCK</size></b>\n<size=85%>LADIES HOSTEL</size>", style = SignboardCategoryStyle.WomensHostel } },
                 { "BLDG_1557664366", new VerifiedBuildingLabel { displayText = "<b><size=145%>J BLOCK</size></b>\n<size=85%>LADIES HOSTEL</size>", style = SignboardCategoryStyle.WomensHostel } },
+                { "BLDG_1432256652", new VerifiedBuildingLabel { displayText = "<b><size=145%>S BLOCK</size></b>\n<size=85%>LADIES HOSTEL</size>", style = SignboardCategoryStyle.WomensHostel } },
 
                 // --- Food Outlets & Key Campus Facilities ---
                 { "BLDG_93175238",   new VerifiedBuildingLabel { displayText = "<b>FOODYS</b>", style = SignboardCategoryStyle.FoodOutlet } },

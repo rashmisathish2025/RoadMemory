@@ -54,5 +54,11 @@ namespace RoadMemory.Import
 
         public static SubwaysRoot LoadSubways() =>
             LoadFromStreamingAssets<SubwaysRoot>("vit_subways_unity.json");
+
+        public static CampusBoundaryRoot LoadCampusBoundary() =>
+            LoadFromStreamingAssets<CampusBoundaryRoot>("vit_campus_boundary_unity.json");
+
+        public static RoadHazardsRoot LoadRoadHazards() =>
+            LoadFromStreamingAssets<RoadHazardsRoot>("road_hazards_unity.json");
     }
 }

@@ -6,13 +6,14 @@ using UnityEngine;
 namespace RoadMemory.Builders
 {
     /// <summary>
-    /// Generates 3D drivable road meshes with kerbs/sidewalks and smooth intersection pads.
+    /// Generates accurate, smooth 3D drivable road meshes from OpenStreetMap centerlines
+    /// with realistic OSM road-type widths, corner beveling, miter compensation, kerb setbacks,
+    /// and flush intersection pads.
     /// </summary>
     public static class RoadMeshBuilder
     {
         public static float GetRoadWidth(RoadSegmentJson segment)
         {
-            // Preserve mapped OSM width when available
             if (segment.attributes != null && !string.IsNullOrEmpty(segment.attributes.width) && segment.attributes.width != "UNKNOWN")
             {
                 string clean = segment.attributes.width.Replace("m", "").Trim();
@@ -22,19 +23,20 @@ namespace RoadMemory.Builders
                 }
             }
 
-            // Documented visual approximations when OSM width is unmapped
+            string rType = (segment.road_type ?? string.Empty).ToLowerInvariant();
+            if (rType.Contains("primary") || rType.Contains("trunk")) return 7.0f;
+            if (rType.Contains("secondary") || rType.Contains("tertiary")) return 5.8f;
+            if (rType.Contains("residential") || rType.Contains("unclassified")) return 4.4f;
+            if (rType.Contains("service")) return 3.5f;
+            if (rType.Contains("footway") || rType.Contains("pedestrian") || rType.Contains("path") || rType.Contains("steps")) return 1.9f;
+
             switch (segment.road_category)
             {
-                case "main_road":
-                    return 7.5f;
-                case "internal_road":
-                    return 5.0f;
-                case "connecting_road":
-                    return 4.0f;
-                case "pedestrian_path":
-                    return 2.2f;
-                default:
-                    return 4.5f;
+                case "main_road": return 7.0f;
+                case "internal_road": return 4.2f;
+                case "connecting_road": return 3.5f;
+                case "pedestrian_path": return 1.9f;
+                default: return 3.8f;
             }
         }
 
@@ -42,16 +44,11 @@ namespace RoadMemory.Builders
         {
             switch (roadCategory)
             {
-                case "main_road":
-                    return 0.05f;
-                case "internal_road":
-                    return 0.04f;
-                case "connecting_road":
-                    return 0.035f;
-                case "pedestrian_path":
-                    return 0.03f;
-                default:
-                    return 0.035f;
+                case "main_road": return 0.050f;
+                case "internal_road": return 0.042f;
+                case "connecting_road": return 0.038f;
+                case "pedestrian_path": return 0.032f;
+                default: return 0.040f;
             }
         }
 
@@ -63,76 +60,70 @@ namespace RoadMemory.Builders
             int layer
         )
         {
-            if (segment.waypoints == null || segment.waypoints.Length < 2)
-            {
-                return null;
-            }
+            if (segment.waypoints == null || segment.waypoints.Length < 2) return null;
 
             float halfWidth = GetRoadWidth(segment) * 0.5f;
             float y = GetRoadElevation(segment.road_category);
             bool addKerbs = segment.road_category == "main_road" || segment.road_category == "internal_road";
-            float kerbWidth = 0.6f;
-            float kerbY = y + 0.06f;
+            float kerbWidth = 0.42f;
+            float kerbY = y + 0.032f;
 
-            var pts = new List<Vector3>(segment.waypoints.Length);
+            var rawPts = new List<Vector3>(segment.waypoints.Length);
             for (int i = 0; i < segment.waypoints.Length; i++)
             {
                 var wp = segment.waypoints[i];
                 Vector3 p = new Vector3(wp.x_m, y, wp.z_m);
-                if (pts.Count == 0 || Vector3.SqrMagnitude(p - pts[pts.Count - 1]) > 0.0025f)
+                if (rawPts.Count == 0 || Vector3.SqrMagnitude(p - rawPts[rawPts.Count - 1]) > 0.04f)
                 {
-                    pts.Add(p);
+                    rawPts.Add(p);
                 }
             }
+            if (rawPts.Count < 2) return null;
 
-            if (pts.Count < 2)
-            {
-                return null;
-            }
-
+            // Smooth sharp interior corners while keeping exact OSM start/end node positions locked
+            var pts = SmoothInteriorCorners(rawPts);
             int n = pts.Count;
-            var vertices = new List<Vector3>(n * (addKerbs ? 6 : 2));
-            var uvs = new List<Vector2>(n * (addKerbs ? 6 : 2));
+
+            float totalLen = 0f;
+            var cumDist = new float[n];
+            for (int i = 1; i < n; i++)
+            {
+                totalLen += Vector3.Distance(pts[i - 1], pts[i]);
+                cumDist[i] = totalLen;
+            }
+            if (totalLen < 0.2f) return null;
+
+            // Set back kerbs at intersections so kerbs never cut across junctions
+            float kerbSetback = Mathf.Min(3.0f, totalLen * 0.25f);
+            bool hasLongEnoughBodyForKerbs = addKerbs && totalLen > 6.5f;
+
+            var vertices = new List<Vector3>(n * (hasLongEnoughBodyForKerbs ? 6 : 2));
+            var uvs = new List<Vector2>(n * (hasLongEnoughBodyForKerbs ? 6 : 2));
             var roadTris = new List<int>((n - 1) * 6);
             var kerbTris = new List<int>((n - 1) * 12);
-            float cumulativeDist = 0f;
-
-            int stride = addKerbs ? 6 : 2;
+            int stride = hasLongEnoughBodyForKerbs ? 6 : 2;
 
             for (int i = 0; i < n; i++)
             {
-                Vector3 dir;
-                if (i == 0) dir = (pts[1] - pts[0]).normalized;
-                else if (i == n - 1) dir = (pts[n - 1] - pts[n - 2]).normalized;
-                else
-                {
-                    Vector3 d1 = (pts[i] - pts[i - 1]).normalized;
-                    Vector3 d2 = (pts[i + 1] - pts[i]).normalized;
-                    dir = (d1 + d2).sqrMagnitude > 1e-4f ? (d1 + d2).normalized : d1;
-                }
+                Vector3 miterRight = ComputeMiterRight(pts, i, out float miterScale);
+                float effectiveHalfW = halfWidth * miterScale;
+                float vCoord = cumDist[i] * 0.14f;
 
-                if (i > 0) cumulativeDist += Vector3.Distance(pts[i - 1], pts[i]);
-
-                Vector3 right = new Vector3(dir.z, 0f, -dir.x);
-                float vCoord = cumulativeDist * 0.12f;
-
-                // Carriageway left (0) & right (1)
-                vertices.Add(pts[i] - right * halfWidth);
-                vertices.Add(pts[i] + right * halfWidth);
+                vertices.Add(pts[i] - miterRight * effectiveHalfW);
+                vertices.Add(pts[i] + miterRight * effectiveHalfW);
                 uvs.Add(new Vector2(0f, vCoord));
                 uvs.Add(new Vector2(1f, vCoord));
 
-                if (addKerbs)
+                if (hasLongEnoughBodyForKerbs)
                 {
                     Vector3 centerKerb = new Vector3(pts[i].x, kerbY, pts[i].z);
-                    // Left kerb inner (2) & outer (3)
-                    vertices.Add(centerKerb - right * halfWidth);
-                    vertices.Add(centerKerb - right * (halfWidth + kerbWidth));
+                    vertices.Add(centerKerb - miterRight * effectiveHalfW);
+                    vertices.Add(centerKerb - miterRight * (effectiveHalfW + kerbWidth));
                     uvs.Add(new Vector2(0f, vCoord));
                     uvs.Add(new Vector2(1f, vCoord));
-                    // Right kerb inner (4) & outer (5)
-                    vertices.Add(centerKerb + right * halfWidth);
-                    vertices.Add(centerKerb + right * (halfWidth + kerbWidth));
+
+                    vertices.Add(centerKerb + miterRight * effectiveHalfW);
+                    vertices.Add(centerKerb + miterRight * (effectiveHalfW + kerbWidth));
                     uvs.Add(new Vector2(0f, vCoord));
                     uvs.Add(new Vector2(1f, vCoord));
                 }
@@ -142,18 +133,20 @@ namespace RoadMemory.Builders
                     int b0 = i * stride;
                     int b1 = (i + 1) * stride;
 
-                    // Carriageway quad
                     roadTris.Add(b0 + 0); roadTris.Add(b1 + 0); roadTris.Add(b0 + 1);
                     roadTris.Add(b0 + 1); roadTris.Add(b1 + 0); roadTris.Add(b1 + 1);
 
-                    if (addKerbs)
+                    if (hasLongEnoughBodyForKerbs)
                     {
-                        // Left kerb strip
-                        kerbTris.Add(b0 + 3); kerbTris.Add(b1 + 3); kerbTris.Add(b0 + 2);
-                        kerbTris.Add(b0 + 2); kerbTris.Add(b1 + 3); kerbTris.Add(b1 + 2);
-                        // Right kerb strip
-                        kerbTris.Add(b0 + 4); kerbTris.Add(b1 + 4); kerbTris.Add(b0 + 5);
-                        kerbTris.Add(b0 + 5); kerbTris.Add(b1 + 4); kerbTris.Add(b1 + 5);
+                        float midDist = 0.5f * (cumDist[i] + cumDist[i + 1]);
+                        if (midDist >= kerbSetback && midDist <= totalLen - kerbSetback)
+                        {
+                            kerbTris.Add(b0 + 3); kerbTris.Add(b1 + 3); kerbTris.Add(b0 + 2);
+                            kerbTris.Add(b0 + 2); kerbTris.Add(b1 + 3); kerbTris.Add(b1 + 2);
+
+                            kerbTris.Add(b0 + 4); kerbTris.Add(b1 + 4); kerbTris.Add(b0 + 5);
+                            kerbTris.Add(b0 + 5); kerbTris.Add(b1 + 4); kerbTris.Add(b1 + 5);
+                        }
                     }
                 }
             }
@@ -163,10 +156,10 @@ namespace RoadMemory.Builders
                 name = $"Mesh_{segment.road_segment_id}",
                 vertices = vertices.ToArray(),
                 uv = uvs.ToArray(),
-                subMeshCount = addKerbs ? 2 : 1,
+                subMeshCount = hasLongEnoughBodyForKerbs && kerbTris.Count > 0 ? 2 : 1,
             };
             mesh.SetTriangles(roadTris, 0);
-            if (addKerbs)
+            if (mesh.subMeshCount > 1)
             {
                 mesh.SetTriangles(kerbTris, 1);
             }
@@ -179,23 +172,82 @@ namespace RoadMemory.Builders
 
             go.AddComponent<MeshFilter>().sharedMesh = mesh;
             var mr = go.AddComponent<MeshRenderer>();
-            mr.sharedMaterials = addKerbs ? new[] { carriagewayMat, kerbMat } : new[] { carriagewayMat };
+            mr.sharedMaterials = mesh.subMeshCount > 1 ? new[] { carriagewayMat, kerbMat } : new[] { carriagewayMat };
             go.AddComponent<MeshCollider>().sharedMesh = mesh;
             go.AddComponent<RoadSegmentData>().Initialize(segment);
 
             return go;
         }
 
+        private static List<Vector3> SmoothInteriorCorners(List<Vector3> pts)
+        {
+            if (pts.Count < 3) return pts;
+            var smoothed = new List<Vector3>(pts.Count * 2);
+            smoothed.Add(pts[0]); // Lock exact OSM start node
+
+            for (int i = 1; i < pts.Count - 1; i++)
+            {
+                Vector3 prev = pts[i - 1];
+                Vector3 curr = pts[i];
+                Vector3 next = pts[i + 1];
+                Vector3 d1 = (curr - prev).normalized;
+                Vector3 d2 = (next - curr).normalized;
+                float dot = Vector3.Dot(d1, d2);
+
+                // Bevel bends sharper than ~22 degrees while preserving centerline
+                if (dot < 0.92f && Vector3.Distance(prev, curr) > 2.2f && Vector3.Distance(curr, next) > 2.2f)
+                {
+                    smoothed.Add(Vector3.Lerp(prev, curr, 0.80f));
+                    smoothed.Add(Vector3.Lerp(curr, next, 0.20f));
+                }
+                else
+                {
+                    smoothed.Add(curr);
+                }
+            }
+
+            smoothed.Add(pts[pts.Count - 1]); // Lock exact OSM end node
+            return smoothed;
+        }
+
+        private static Vector3 ComputeMiterRight(List<Vector3> pts, int i, out float scale)
+        {
+            scale = 1.0f;
+            if (i == 0)
+            {
+                Vector3 d = (pts[1] - pts[0]).normalized;
+                return new Vector3(d.z, 0f, -d.x);
+            }
+            if (i == pts.Count - 1)
+            {
+                Vector3 d = (pts[i] - pts[i - 1]).normalized;
+                return new Vector3(d.z, 0f, -d.x);
+            }
+
+            Vector3 d1 = (pts[i] - pts[i - 1]).normalized;
+            Vector3 d2 = (pts[i + 1] - pts[i]).normalized;
+            Vector3 n1 = new Vector3(d1.z, 0f, -d1.x);
+            Vector3 n2 = new Vector3(d2.z, 0f, -d2.x);
+            Vector3 miter = (n1 + n2);
+            if (miter.sqrMagnitude < 1e-4f) return n1;
+            miter.Normalize();
+
+            float cosHalf = Vector3.Dot(miter, n1);
+            scale = cosHalf > 0.4f ? Mathf.Clamp(1.0f / cosHalf, 0.85f, 1.45f) : 1.0f;
+            return miter;
+        }
+
         public static GameObject CreateIntersectionPad(
             IntersectionJson node,
             Transform parent,
             Material asphaltMat,
-            int layer
+            int layer,
+            float customRadius = -1f
         )
         {
-            const int segments = 12;
-            float radius = node.degree >= 4 ? 4.2f : 3.4f;
-            float y = 0.045f;
+            const int segments = 16;
+            float radius = customRadius > 0f ? customRadius : (node.degree >= 4 ? 3.8f : 2.8f);
+            float y = 0.051f;
 
             var verts = new Vector3[segments + 1];
             var uvs = new Vector2[segments + 1];

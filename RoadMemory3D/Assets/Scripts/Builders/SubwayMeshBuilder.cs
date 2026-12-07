@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using RoadMemory.Data;
+using TMPro;
 using UnityEngine;
 
 namespace RoadMemory.Builders
@@ -19,6 +20,11 @@ namespace RoadMemory.Builders
         )
         {
             if (passage.waypoints == null || passage.waypoints.Length < 2) return null;
+
+            if (passage.feature_id == "SUBWAY_412268150")
+            {
+                return CreateTTTunnelWithStaircases(passage, parent, concreteMat, portalMat, layer);
+            }
 
             var rawPts = new List<Vector3>(passage.waypoints.Length);
             foreach (var wp in passage.waypoints)
@@ -41,10 +47,10 @@ namespace RoadMemory.Builders
             }
             if (totalLen < 1f) return null;
 
-            float depth = passage.depth_m < -1f ? passage.depth_m : -3.6f;
-            float halfW = Mathf.Max(1.4f, passage.width_m * 0.5f);
-            float clearH = 3.2f;
-            float rampLen = Mathf.Min(16f, totalLen * 0.28f);
+            float depth = passage.depth_m < -1f ? Mathf.Min(passage.depth_m, -4.4f) : -4.4f;
+            float halfW = Mathf.Max(1.6f, passage.width_m * 0.5f);
+            float clearH = 4.1f;
+            float rampLen = Mathf.Min(24f, totalLen * 0.30f);
 
             var floorPts = new Vector3[n];
             for (int i = 0; i < n; i++)
@@ -52,9 +58,9 @@ namespace RoadMemory.Builders
                 float d = cumDist[i];
                 float y;
                 if (d < rampLen)
-                    y = Mathf.Lerp(0f, depth, d / rampLen);
+                    y = Mathf.Lerp(0f, depth, Mathf.SmoothStep(0f, 1f, d / rampLen));
                 else if (d > totalLen - rampLen)
-                    y = Mathf.Lerp(0f, depth, (totalLen - d) / rampLen);
+                    y = Mathf.Lerp(0f, depth, Mathf.SmoothStep(0f, 1f, (totalLen - d) / rampLen));
                 else
                     y = depth;
                 floorPts[i] = new Vector3(pts[i].x, y, pts[i].z);
@@ -75,25 +81,42 @@ namespace RoadMemory.Builders
                 // Floor quad
                 AddQuad(verts, uvs, tris,
                     p0 - right * halfW, p1 - right * halfW, p1 + right * halfW, p0 + right * halfW);
+
+                // Side drainage / safety curb ledges along both walls
+                for (int side = -1; side <= 1; side += 2)
+                {
+                    float inner = halfW - 0.38f;
+                    Vector3 c0 = p0 + right * (side * inner);
+                    Vector3 c1 = p1 + right * (side * inner);
+                    Vector3 e0 = p0 + right * (side * halfW);
+                    Vector3 e1 = p1 + right * (side * halfW);
+                    if (side < 0)
+                        AddQuad(verts, uvs, tris, e0 + Vector3.up * 0.18f, e1 + Vector3.up * 0.18f, c1 + Vector3.up * 0.18f, c0 + Vector3.up * 0.18f);
+                    else
+                        AddQuad(verts, uvs, tris, c0 + Vector3.up * 0.18f, c1 + Vector3.up * 0.18f, e1 + Vector3.up * 0.18f, e0 + Vector3.up * 0.18f);
+                }
+
+                // Retaining walls rising up to surface y = 0.25m on ramps, or clearH in tunnel
+                float wallTop0 = Mathf.Max(p0.y + clearH, 0.25f);
+                float wallTop1 = Mathf.Max(p1.y + clearH, 0.25f);
                 // Left wall (facing inward)
                 AddQuad(verts, uvs, tris,
-                    p0 - right * halfW, p0 - right * halfW + Vector3.up * clearH,
-                    p1 - right * halfW + Vector3.up * clearH, p1 - right * halfW);
+                    p0 - right * halfW, new Vector3(p0.x, wallTop0, p0.z) - right * halfW,
+                    new Vector3(p1.x, wallTop1, p1.z) - right * halfW, p1 - right * halfW);
                 // Right wall (facing inward)
                 AddQuad(verts, uvs, tris,
                     p0 + right * halfW, p1 + right * halfW,
-                    p1 + right * halfW + Vector3.up * clearH, p0 + right * halfW + Vector3.up * clearH);
+                    new Vector3(p1.x, wallTop1, p1.z) + right * halfW, new Vector3(p0.x, wallTop0, p0.z) + right * halfW);
 
-                // Covered roof slab on underground section (where floor <= depth * 0.75)
-                if (p0.y <= depth * 0.75f && p1.y <= depth * 0.75f)
+                // Covered reinforced-concrete roof slab on underground section (where floor <= depth * 0.65)
+                if (p0.y <= depth * 0.65f && p1.y <= depth * 0.65f)
                 {
                     Vector3 r0L = p0 - right * halfW + Vector3.up * clearH;
                     Vector3 r1L = p1 - right * halfW + Vector3.up * clearH;
                     Vector3 r1R = p1 + right * halfW + Vector3.up * clearH;
                     Vector3 r0R = p0 + right * halfW + Vector3.up * clearH;
-                    // Underside + topside of roof slab
                     AddQuad(verts, uvs, tris, r0L, r0R, r1R, r1L);
-                    AddQuad(verts, uvs, tris, r0L + Vector3.up * 0.35f, r1L + Vector3.up * 0.35f, r1R + Vector3.up * 0.35f, r0R + Vector3.up * 0.35f);
+                    AddQuad(verts, uvs, tris, r0L + Vector3.up * 0.45f, r1L + Vector3.up * 0.45f, r1R + Vector3.up * 0.45f, r0R + Vector3.up * 0.45f);
                 }
             }
 
@@ -114,22 +137,274 @@ namespace RoadMemory.Builders
             go.AddComponent<MeshCollider>().sharedMesh = mesh;
             go.AddComponent<SubwayPassageData>().Initialize(passage);
 
-            // Entrance & Exit Portal Arches
-            CreatePortalMarker(go.transform, floorPts[0], (floorPts[1] - floorPts[0]).normalized, halfW, portalMat, layer, "EntrancePortal");
-            CreatePortalMarker(go.transform, floorPts[n - 1], (floorPts[n - 1] - floorPts[n - 2]).normalized, halfW, portalMat, layer, "ExitPortal");
+            // Entrance & Exit Portal Arches + Signboards for verified Main & SMV Subways
+            Vector3 startDir = (floorPts[1] - floorPts[0]).normalized;
+            Vector3 endDir = (floorPts[n - 1] - floorPts[n - 2]).normalized;
+            CreatePortalMarker(go.transform, floorPts[0], startDir, halfW, portalMat, layer, "EntrancePortal");
+            CreatePortalMarker(go.transform, floorPts[n - 1], endDir, halfW, portalMat, layer, "ExitPortal");
 
-            // Interior tunnel point light at midpoint
-            Vector3 mid = floorPts[n / 2] + Vector3.up * (clearH - 0.5f);
-            var lightGo = new GameObject("TunnelLight") { layer = layer };
-            lightGo.transform.SetParent(go.transform, false);
-            lightGo.transform.position = mid;
-            var ptLight = lightGo.AddComponent<Light>();
-            ptLight.type = LightType.Point;
-            ptLight.color = new Color(1.0f, 0.92f, 0.75f);
-            ptLight.intensity = 2.2f;
-            ptLight.range = 24f;
+            string labelText = null;
+            if (passage.feature_id == "SUBWAY_1259738116" || passage.feature_id == "SUBWAY_1543129933")
+                labelText = "<b>MAIN SUBWAY</b>\n<size=72%>PRP TO S/T BLOCK</size>";
+            else if (passage.feature_id == "SUBWAY_443998174")
+                labelText = "<b>SMV SUBWAY</b>\n<size=72%>UNDERGROUND PASSAGE</size>";
+
+            if (!string.IsNullOrEmpty(labelText))
+            {
+                CreateSubwaySignboard(go.transform, floorPts[0] + Vector3.up * 4.2f, startDir, labelText, portalMat, layer, "Sign_Entrance");
+                CreateSubwaySignboard(go.transform, floorPts[n - 1] + Vector3.up * 4.2f, -endDir, labelText, portalMat, layer, "Sign_Exit");
+            }
+
+            // Three interior tunnel ceiling lights (entrance, midpoint, exit of covered section)
+            int[] lightIndices = { n / 3, n / 2, (2 * n) / 3 };
+            foreach (int li in lightIndices)
+            {
+                Vector3 lp = floorPts[Mathf.Clamp(li, 0, n - 1)] + Vector3.up * (clearH - 0.35f);
+                var lightGo = new GameObject($"TunnelLight_{li}") { layer = layer };
+                lightGo.transform.SetParent(go.transform, false);
+                lightGo.transform.position = lp;
+                var ptLight = lightGo.AddComponent<Light>();
+                ptLight.type = LightType.Point;
+                ptLight.color = new Color(1.0f, 0.92f, 0.75f);
+                ptLight.intensity = 4.5f;
+                ptLight.range = 24f;
+            }
 
             return go;
+        }
+
+        private static GameObject CreateTTTunnelWithStaircases(
+            SubwayPassageJson passage,
+            Transform parent,
+            Material concreteMat,
+            Material portalMat,
+            int layer
+        )
+        {
+            // S2 — TT Tunnel: x = 485.7, z = 159.8 (South/TT) to z = 200.8 (North/K Block)
+            Vector3 pStart = new Vector3(passage.waypoints[0].x_m, 0f, passage.waypoints[0].z_m);
+            Vector3 pEnd = new Vector3(passage.waypoints[passage.waypoints.Length - 1].x_m, 0f, passage.waypoints[passage.waypoints.Length - 1].z_m);
+            float totalLen = Vector3.Distance(pStart, pEnd);
+            if (totalLen < 10f) return null;
+
+            Vector3 dir = (pEnd - pStart).normalized;
+            Vector3 right = Vector3.Cross(Vector3.up, dir).normalized;
+            Quaternion rot = Quaternion.LookRotation(dir, Vector3.up);
+
+            var root = new GameObject(passage.feature_id) { layer = layer };
+            root.transform.SetParent(parent, false);
+            root.transform.position = pStart;
+            root.transform.rotation = rot;
+            root.AddComponent<SubwayPassageData>().Initialize(passage);
+
+            const float depth = -4.2f;
+            const float clearH = 4.0f;
+            const float roadHalfW = 2.6f;     // 5.2m central vehicle road
+            const float totalHalfW = 5.4f;    // includes separated 2.2m staircase/walkway bays on both sides
+            float rampLen = Mathf.Min(13.5f, totalLen * 0.32f);
+
+            // 1. Central Underground Vehicle Road (descending ramp -> tunnel beneath railway -> ascending ramp)
+            int roadSegs = 12;
+            var roadVerts = new List<Vector3>();
+            var roadUvs = new List<Vector2>();
+            var roadTris = new List<int>();
+            Vector3 prevCenter = Vector3.zero;
+
+            for (int i = 0; i <= roadSegs; i++)
+            {
+                float d = (totalLen * i) / roadSegs;
+                float y;
+                if (d < rampLen) y = Mathf.Lerp(0f, depth, Mathf.SmoothStep(0f, 1f, d / rampLen));
+                else if (d > totalLen - rampLen) y = Mathf.Lerp(0f, depth, Mathf.SmoothStep(0f, 1f, (totalLen - d) / rampLen));
+                else y = depth;
+
+                Vector3 curr = new Vector3(0f, y, d);
+                if (i > 0)
+                {
+                    AddQuad(roadVerts, roadUvs, roadTris,
+                        prevCenter + new Vector3(-roadHalfW, 0f, 0f),
+                        curr + new Vector3(-roadHalfW, 0f, 0f),
+                        curr + new Vector3(roadHalfW, 0f, 0f),
+                        prevCenter + new Vector3(roadHalfW, 0f, 0f));
+
+                    // Outer concrete retaining walls at +-totalHalfW
+                    float wallTopPrev = Mathf.Max(prevCenter.y + clearH, 0.30f);
+                    float wallTopCurr = Mathf.Max(curr.y + clearH, 0.30f);
+                    AddQuad(roadVerts, roadUvs, roadTris,
+                        new Vector3(-totalHalfW, prevCenter.y, prevCenter.z),
+                        new Vector3(-totalHalfW, wallTopPrev, prevCenter.z),
+                        new Vector3(-totalHalfW, wallTopCurr, curr.z),
+                        new Vector3(-totalHalfW, curr.y, curr.z));
+                    AddQuad(roadVerts, roadUvs, roadTris,
+                        new Vector3(totalHalfW, prevCenter.y, prevCenter.z),
+                        new Vector3(totalHalfW, curr.y, curr.z),
+                        new Vector3(totalHalfW, wallTopCurr, curr.z),
+                        new Vector3(totalHalfW, wallTopPrev, prevCenter.z));
+
+                    // Tunnel ceiling slab beneath the railway corridor (middle underground section)
+                    if (prevCenter.y <= depth * 0.65f && curr.y <= depth * 0.65f)
+                    {
+                        AddQuad(roadVerts, roadUvs, roadTris,
+                            new Vector3(-totalHalfW, clearH + depth, prevCenter.z),
+                            new Vector3(totalHalfW, clearH + depth, prevCenter.z),
+                            new Vector3(totalHalfW, clearH + depth, curr.z),
+                            new Vector3(-totalHalfW, clearH + depth, curr.z));
+                        AddQuad(roadVerts, roadUvs, roadTris,
+                            new Vector3(-totalHalfW, clearH + depth + 0.45f, prevCenter.z),
+                            new Vector3(-totalHalfW, clearH + depth + 0.45f, curr.z),
+                            new Vector3(totalHalfW, clearH + depth + 0.45f, curr.z),
+                            new Vector3(totalHalfW, clearH + depth + 0.45f, prevCenter.z));
+                    }
+                }
+                prevCenter = curr;
+            }
+
+            var mesh = new Mesh
+            {
+                name = $"Mesh_{passage.feature_id}_TT",
+                vertices = roadVerts.ToArray(),
+                uv = roadUvs.ToArray(),
+                triangles = roadTris.ToArray()
+            };
+            mesh.RecalculateNormals();
+            mesh.RecalculateBounds();
+            root.AddComponent<MeshFilter>().sharedMesh = mesh;
+            root.AddComponent<MeshRenderer>().sharedMaterial = concreteMat;
+            root.AddComponent<MeshCollider>().sharedMesh = mesh;
+
+            // 2. Pedestrian Staircases on BOTH sides (West & East side bays, z = 0..rampLen & totalLen-rampLen..totalLen)
+            // Separated safely from the central 5.2m vehicle road by concrete safety curbs!
+            for (int side = -1; side <= 1; side += 2)
+            {
+                float bayCenterX = side * (roadHalfW + 1.35f); // +-3.95m
+                float bayWidth = 2.1f;
+
+                // Safety separator curb dividing central road from pedestrian walkway/stairs
+                float innerWallX = side * (roadHalfW + 0.18f);
+                CreateLocalBox(root.transform, $"RoadBarrierCurb_{side}", new Vector3(innerWallX, depth + 0.45f, totalLen * 0.5f), new Vector3(0.32f, 0.90f, totalLen - 2f), portalMat, layer);
+
+                // Underground flat pedestrian walkway floor inside tunnel
+                float tunnelWalkLen = Mathf.Max(2f, totalLen - 2f * rampLen);
+                CreateLocalBox(root.transform, $"UndergroundWalkway_{side}", new Vector3(bayCenterX, depth - 0.1f, totalLen * 0.5f), new Vector3(bayWidth, 0.2f, tunnelWalkLen + 0.5f), concreteMat, layer);
+
+                // Descending staircase at Start (TT side) & Ascending staircase at End (Hostel side)
+                BuildDetailedStairFlight(root.transform, $"Stairs_Start_{side}", bayCenterX, bayWidth, 0f, rampLen, 0f, depth, concreteMat, portalMat, layer);
+                BuildDetailedStairFlight(root.transform, $"Stairs_End_{side}", bayCenterX, bayWidth, totalLen - rampLen, totalLen, depth, 0f, concreteMat, portalMat, layer);
+            }
+
+            // 3. TT TUNNEL Entrance & Exit Signboards + Warm Tunnel Ceiling Lights
+            CreateSubwaySignboard(root.transform, pStart + Vector3.up * 4.1f, dir, "<b>TT TUNNEL</b>\n<size=72%>STAIRS + CENTRAL ROAD</size>", portalMat, layer, "Sign_TT_Start");
+            CreateSubwaySignboard(root.transform, pEnd + Vector3.up * 4.1f, -dir, "<b>TT TUNNEL</b>\n<size=72%>STAIRS + CENTRAL ROAD</size>", portalMat, layer, "Sign_TT_End");
+
+            for (int l = 0; l < 3; l++)
+            {
+                float lz = Mathf.Lerp(rampLen + 2f, totalLen - rampLen - 2f, l / 2f);
+                var lightGo = new GameObject($"TT_TunnelLight_{l}") { layer = layer };
+                lightGo.transform.SetParent(root.transform, false);
+                lightGo.transform.localPosition = new Vector3(0f, depth + clearH - 0.35f, lz);
+                var pt = lightGo.AddComponent<Light>();
+                pt.type = LightType.Point;
+                pt.color = new Color(1.0f, 0.92f, 0.75f);
+                pt.intensity = 4.5f;
+                pt.range = 20f;
+            }
+
+            return root;
+        }
+
+        private static void BuildDetailedStairFlight(
+            Transform parent,
+            string name,
+            float centerX,
+            float width,
+            float zStart,
+            float zEnd,
+            float yStart,
+            float yEnd,
+            Material stepMat,
+            Material railMat,
+            int layer
+        )
+        {
+            var flight = new GameObject(name) { layer = layer };
+            flight.transform.SetParent(parent, false);
+
+            const int steps = 14;
+            float dz = (zEnd - zStart) / steps;
+            float dy = (yEnd - yStart) / steps;
+            float stepHeight = Mathf.Abs(dy) + 0.08f;
+
+            for (int s = 0; s < steps; s++)
+            {
+                float sz = zStart + (s + 0.5f) * dz;
+                float sy = yStart + (s + 0.5f) * dy;
+                CreateLocalBox(flight.transform, $"Step_{s}", new Vector3(centerX, sy - 0.05f, sz), new Vector3(width, stepHeight, Mathf.Abs(dz) * 1.05f), stepMat, layer);
+            }
+
+            // Metal handrails along both sides of the staircase
+            float len = Vector3.Distance(new Vector3(0f, yStart, zStart), new Vector3(0f, yEnd, zEnd));
+            float midZ = 0.5f * (zStart + zEnd);
+            float midY = 0.5f * (yStart + yEnd) + 0.95f;
+            float pitch = Mathf.Atan2(yStart - yEnd, zEnd - zStart) * Mathf.Rad2Deg;
+
+            for (int side = -1; side <= 1; side += 2)
+            {
+                float rx = centerX + side * (width * 0.46f);
+                var rail = CreateLocalBox(flight.transform, $"Handrail_{side}", new Vector3(rx, midY, midZ), new Vector3(0.08f, 0.08f, len), railMat, layer);
+                rail.transform.localRotation = Quaternion.Euler(pitch, 0f, 0f);
+                // Start, mid, end handrail posts
+                CreateLocalBox(flight.transform, $"PostA_{side}", new Vector3(rx, yStart + 0.48f, zStart + 0.2f), new Vector3(0.08f, 0.96f, 0.08f), railMat, layer);
+                CreateLocalBox(flight.transform, $"PostM_{side}", new Vector3(rx, 0.5f * (yStart + yEnd) + 0.48f, midZ), new Vector3(0.08f, 0.96f, 0.08f), railMat, layer);
+                CreateLocalBox(flight.transform, $"PostB_{side}", new Vector3(rx, yEnd + 0.48f, zEnd - 0.2f), new Vector3(0.08f, 0.96f, 0.08f), railMat, layer);
+            }
+        }
+
+        private static GameObject CreateLocalBox(Transform parent, string name, Vector3 localPos, Vector3 localScale, Material mat, int layer)
+        {
+            var go = GameObject.CreatePrimitive(PrimitiveType.Cube);
+            go.name = name;
+            go.layer = layer;
+            go.transform.SetParent(parent, false);
+            go.transform.localPosition = localPos;
+            go.transform.localScale = localScale;
+            if (mat != null) go.GetComponent<MeshRenderer>().sharedMaterial = mat;
+            return go;
+        }
+
+        private static void CreateSubwaySignboard(Transform parent, Vector3 pos, Vector3 forward, string text, Material boardMat, int layer, string name)
+        {
+            if (forward.sqrMagnitude < 1e-4f) forward = Vector3.forward;
+            var sign = new GameObject(name) { layer = layer };
+            sign.transform.SetParent(parent, false);
+            sign.transform.position = pos;
+            sign.transform.rotation = Quaternion.LookRotation(forward, Vector3.up);
+
+            var plate = GameObject.CreatePrimitive(PrimitiveType.Cube);
+            plate.name = "SignPlate";
+            plate.layer = layer;
+            plate.transform.SetParent(sign.transform, false);
+            plate.transform.localScale = new Vector3(6.8f, 1.45f, 0.22f);
+            if (boardMat != null) plate.GetComponent<MeshRenderer>().sharedMaterial = boardMat;
+            Object.DestroyImmediate(plate.GetComponent<Collider>());
+
+            for (int side = 0; side < 2; side++)
+            {
+                var tGo = new GameObject($"Text_{side}") { layer = layer };
+                tGo.transform.SetParent(sign.transform, false);
+                tGo.transform.localPosition = new Vector3(0f, 0f, side == 0 ? -0.14f : 0.14f);
+                tGo.transform.localRotation = side == 0 ? Quaternion.identity : Quaternion.Euler(0f, 180f, 0f);
+                var tmp = tGo.AddComponent<TextMeshPro>();
+                var fontAsset = Resources.Load<TMP_FontAsset>("Fonts & Materials/LiberationSans SDF");
+                if (fontAsset != null) tmp.font = fontAsset;
+                tmp.rectTransform.sizeDelta = new Vector2(6.4f, 1.25f);
+                tmp.text = text;
+                tmp.alignment = TextAlignmentOptions.Center;
+                tmp.enableAutoSizing = true;
+                tmp.fontSizeMin = 1.5f;
+                tmp.fontSizeMax = 4.8f;
+                tmp.fontStyle = FontStyles.Bold;
+                tmp.color = Color.white;
+            }
         }
 
         public static GameObject CreateStaircaseOrRamp(

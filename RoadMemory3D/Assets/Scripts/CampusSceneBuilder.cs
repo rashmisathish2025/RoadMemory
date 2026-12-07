@@ -312,8 +312,17 @@ namespace RoadMemory
             // 1. Roads
             if (roadMaster.road_segments != null)
             {
+                var renderedPairs = new HashSet<string>();
                 foreach (var seg in roadMaster.road_segments)
                 {
+                    string a = seg.start_node_id ?? string.Empty;
+                    string b = seg.end_node_id ?? string.Empty;
+                    string pairKey = string.CompareOrdinal(a, b) <= 0 ? $"{a}|{b}|{seg.road_type}" : $"{b}|{a}|{seg.road_type}";
+                    if (!string.IsNullOrEmpty(a) && !string.IsNullOrEmpty(b) && !renderedPairs.Add(pairKey))
+                    {
+                        continue;
+                    }
+
                     Material rMat = seg.road_category == "main_road"
                         ? mats.mainRoadMat
                         : (seg.road_category == "pedestrian_path" ? mats.pedestrianPathMat : mats.internalRoadMat);
@@ -469,6 +478,18 @@ namespace RoadMemory
                         mats.treeLeafMat,
                         buildingsLayer
                     );
+                    MainEntranceBuilder.BuildGate1A(
+                        gatesParent.transform,
+                        roadMaster,
+                        mats.gateMat,
+                        mats.buildingTrimMat,
+                        mats.cafeteriaMat,
+                        mats.ttCurtainWallMat,
+                        mats.cafeteriaMat,
+                        mats.crosswalkMat,
+                        mats.cafeteriaMat,
+                        buildingsLayer
+                    );
                     MainEntranceBuilder.BuildGdnCommemorativePillar(
                         gatesParent.transform,
                         mats.gateMat,
@@ -506,6 +527,14 @@ namespace RoadMemory
                     buildingsLayer
                 );
                 InfrastructureBuilder.BuildWaterBodies(infraRoot.bridges_tunnels_drainage, groundParent.transform, mats.waterMat, groundLayer);
+                LakeFenceBuilder.BuildLakePerimeterFenceAndGates(
+                    infraRoot,
+                    mats.buildingTrimMat,
+                    mats.buildingTrimMat,
+                    mats.gateMat,
+                    mats.signboardMat,
+                    buildingsLayer
+                );
             }
             InfrastructureBuilder.BuildOutdoorSeatingNearFoodOutlets(buildingsRoot, streetInfraParent.transform, mats.cafeteriaMat, mats.buildingTrimMat, roadsLayer);
             InfrastructureBuilder.BuildCampusStreetlights(roadMaster, streetInfraParent.transform, mats.buildingTrimMat, mats.lampGlowMat, roadsLayer);

@@ -32083,7 +32083,7 @@
       "building_id": "BLDG_1432256652",
       "osm_id": "1432256652",
       "name": "S Block",
-      "building_category": "hostel_mens",
+      "building_category": "hostel_womens",
       "identification_status": "verified",
       "area_m2": 3247.76,
       "levels": 0.0,
@@ -40329,7 +40329,7 @@
       "building_category": "hostel_womens",
       "identification_status": "verified",
       "area_m2": 1038.75,
-      "levels": 0.0,
+      "levels": 17.0,
       "unity_x_m": 355.5137,
       "unity_z_m": -182.1078,
       "footprint": [
