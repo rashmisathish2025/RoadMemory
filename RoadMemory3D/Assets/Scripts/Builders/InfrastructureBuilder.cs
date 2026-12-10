@@ -577,6 +577,12 @@ namespace RoadMemory.Builders
                 float zOff = Mathf.Lerp(-len * 0.5f, len * 0.5f, t);
                 CreateBlock(segRoot.transform, $"Post_{p}", new Vector3(0f, 0.575f, zOff), new Vector3(0.14f, 1.15f, 0.14f), mat, layer);
             }
+
+            // Continuous solid BoxCollider so vehicles/raycasts cannot pass between bars or posts
+            var railCol = segRoot.AddComponent<BoxCollider>();
+            railCol.center = new Vector3(0f, 0.575f, 0f);
+            railCol.size = new Vector3(0.22f, 1.15f, len);
+            railCol.isTrigger = false;
         }
 
         private static void CreateFoodiesSign(

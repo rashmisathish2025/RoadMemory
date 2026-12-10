@@ -1,0 +1,84 @@
+[
+  {
+    "detector_backend": "opencv_fallback",
+    "events": [
+      {
+        "vehicle_id": "VEH_01",
+        "hazard_type": "pothole",
+        "confidence": 0.9893,
+        "bounding_box": [
+          324,
+          224,
+          349,
+          237
+        ],
+        "latitude": 12.9712001,
+        "longitude": 79.159999,
+        "estimated_distance_ahead_m": 10.89,
+        "road_segment_id": "SEG_DEMO",
+        "speed_kmh": 24.0,
+        "imu_raw": {
+          "accel_x": 0.4,
+          "accel_y": 0.0,
+          "accel_z": 4.1
+        },
+        "timestamp": "2026-12-02T10:00:00",
+        "detector_backend": "opencv_fallback",
+        "simulated": true
+      }
+    ],
+    "backend_responses": [
+      {
+        "hazard_id": 5,
+        "segment": "SEG_DEMO",
+        "action": "created_new",
+        "risk_category": "High"
+      }
+    ],
+    "true_hazard_position": [
+      12.9712,
+      79.16
+    ]
+  },
+  {
+    "detector_backend": "opencv_fallback",
+    "events": [
+      {
+        "vehicle_id": "VEH_02",
+        "hazard_type": "pothole",
+        "confidence": 0.9893,
+        "bounding_box": [
+          280,
+          246,
+          305,
+          259
+        ],
+        "latitude": 12.9712001,
+        "longitude": 79.1599996,
+        "estimated_distance_ahead_m": 7.46,
+        "road_segment_id": "SEG_DEMO",
+        "speed_kmh": 27.0,
+        "imu_raw": {
+          "accel_x": -0.5,
+          "accel_y": 0.1,
+          "accel_z": 5.2
+        },
+        "timestamp": "2026-12-02T10:01:00",
+        "detector_backend": "opencv_fallback",
+        "simulated": true
+      }
+    ],
+    "backend_responses": [
+      {
+        "hazard_id": 5,
+        "segment": "SEG_DEMO",
+        "action": "updated_existing",
+        "risk_category": "Medium"
+      }
+    ],
+    "true_hazard_position": [
+      12.9712,
+      79.16
+    ]
+  }
+]

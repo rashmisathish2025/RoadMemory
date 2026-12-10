@@ -441,6 +441,12 @@ namespace RoadMemory.Builders
             mesh.RecalculateBounds();
             go.AddComponent<MeshFilter>().sharedMesh = mesh;
             go.AddComponent<MeshRenderer>().sharedMaterial = mat;
+            if (!name.Contains("SquareWire"))
+            {
+                var mc = go.AddComponent<MeshCollider>();
+                mc.sharedMesh = mesh;
+                mc.convex = false;
+            }
         }
 
         private static void AddOrientedBox(List<Vector3> verts, List<Vector2> uvs, List<int> tris, Vector3 center, Vector3 fwd, Vector3 right, float width, float height, float depth)

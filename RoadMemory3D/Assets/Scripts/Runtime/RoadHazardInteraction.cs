@@ -66,27 +66,44 @@ namespace RoadMemory.Runtime
             if (mouse != null && mouse.leftButton.wasPressedThisFrame && Camera.main != null)
             {
                 Vector2 screenPos = mouse.position.ReadValue();
-                Ray ray = Camera.main.ScreenPointToRay(screenPos);
-                if (Physics.Raycast(ray, out RaycastHit hit, 2500f))
+                if (!float.IsNaN(screenPos.x) && !float.IsNaN(screenPos.y) &&
+                    !float.IsInfinity(screenPos.x) && !float.IsInfinity(screenPos.y) &&
+                    screenPos.x >= 0f && screenPos.y >= 0f &&
+                    screenPos.x <= Screen.width && screenPos.y <= Screen.height)
                 {
-                    var hd = hit.collider.GetComponentInParent<RoadHazardData>();
-                    if (hd != null)
+                    Ray ray = Camera.main.ScreenPointToRay(screenPos);
+                    if (Physics.Raycast(ray, out RaycastHit hit, 2500f))
                     {
-                        _selectedHazard = hd;
+                        var hd = hit.collider.GetComponentInParent<RoadHazardData>();
+                        if (hd != null)
+                        {
+                            _selectedHazard = hd;
+                        }
                     }
                 }
             }
 #endif
         }
 
+        private Transform _cachedCamTf;
+        private float _billboardTimer;
+
         private void UpdateBillboards()
         {
-            if (!showLabels || Camera.main == null) return;
-            Transform camTf = Camera.main.transform;
+            if (!showLabels) return;
+            _billboardTimer += Time.deltaTime;
+            if (_billboardTimer < 0.06f) return;
+            _billboardTimer = 0f;
+
+            if (_cachedCamTf == null && Camera.main != null)
+                _cachedCamTf = Camera.main.transform;
+            if (_cachedCamTf == null) return;
+
+            Vector3 camPos = _cachedCamTf.position;
             foreach (var lbl in _billboardLabels)
             {
                 if (lbl == null || !lbl.gameObject.activeInHierarchy) continue;
-                lbl.rotation = Quaternion.LookRotation(lbl.position - camTf.position, Vector3.up);
+                lbl.rotation = Quaternion.LookRotation(lbl.position - camPos, Vector3.up);
             }
         }
 
@@ -112,11 +129,11 @@ namespace RoadMemory.Runtime
 
         private void OnGUI()
         {
-            GUI.Box(new Rect(Screen.width - 220f, 12f, 208f, 28f), "Click any Hazard to inspect");
+            GUI.Box(new Rect(Screen.width * 0.5f - 104f, Screen.height - 38f, 208f, 28f), "Click any Hazard to inspect");
 
             if (_selectedHazard == null) return;
 
-            Rect card = new Rect(Screen.width - 350f, 48f, 338f, 218f);
+            Rect card = new Rect(Screen.width * 0.5f - 169f, Screen.height - 264f, 338f, 218f);
             GUI.Box(card, string.Empty);
             GUILayout.BeginArea(new Rect(card.x + 12f, card.y + 10f, card.width - 24f, card.height - 20f));
             GUILayout.Label($"<b>HAZARD INSPECTOR ({_selectedHazard.hazardId})</b>");

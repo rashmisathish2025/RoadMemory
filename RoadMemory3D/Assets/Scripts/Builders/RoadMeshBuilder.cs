@@ -14,30 +14,34 @@ namespace RoadMemory.Builders
     {
         public static float GetRoadWidth(RoadSegmentJson segment)
         {
-            if (segment.attributes != null && !string.IsNullOrEmpty(segment.attributes.width) && segment.attributes.width != "UNKNOWN")
+            string rType = (segment.road_type ?? string.Empty).ToLowerInvariant();
+            if (segment.road_category == "pedestrian_path" || rType.Contains("footway") || rType.Contains("pedestrian") || rType.Contains("path") || rType.Contains("steps"))
+                return 1.9f;
+
+            float baseWidth;
+            if (rType.Contains("primary") || rType.Contains("trunk")) baseWidth = 10.5f;
+            else if (rType.Contains("secondary") || rType.Contains("tertiary")) baseWidth = 8.8f;
+            else if (rType.Contains("residential") || rType.Contains("unclassified")) baseWidth = 7.4f;
+            else if (rType.Contains("service")) baseWidth = 6.2f;
+            else
             {
-                string clean = segment.attributes.width.Replace("m", "").Trim();
-                if (float.TryParse(clean, NumberStyles.Float, CultureInfo.InvariantCulture, out float parsedWidth) && parsedWidth >= 1.5f && parsedWidth <= 30f)
+                switch (segment.road_category)
                 {
-                    return parsedWidth;
+                    case "main_road": baseWidth = 10.5f; break;
+                    case "internal_road": baseWidth = 7.4f; break;
+                    case "connecting_road": baseWidth = 6.2f; break;
+                    default: baseWidth = 6.8f; break;
                 }
             }
 
-            string rType = (segment.road_type ?? string.Empty).ToLowerInvariant();
-            if (rType.Contains("primary") || rType.Contains("trunk")) return 7.0f;
-            if (rType.Contains("secondary") || rType.Contains("tertiary")) return 5.8f;
-            if (rType.Contains("residential") || rType.Contains("unclassified")) return 4.4f;
-            if (rType.Contains("service")) return 3.5f;
-            if (rType.Contains("footway") || rType.Contains("pedestrian") || rType.Contains("path") || rType.Contains("steps")) return 1.9f;
-
-            switch (segment.road_category)
+            if (segment.attributes != null && !string.IsNullOrEmpty(segment.attributes.width) && segment.attributes.width != "UNKNOWN")
             {
-                case "main_road": return 7.0f;
-                case "internal_road": return 4.2f;
-                case "connecting_road": return 3.5f;
-                case "pedestrian_path": return 1.9f;
-                default: return 3.8f;
+                string clean = segment.attributes.width.Replace("m", "").Trim();
+                if (float.TryParse(clean, NumberStyles.Float, CultureInfo.InvariantCulture, out float parsedWidth) && parsedWidth >= 3.0f && parsedWidth <= 30f)
+                    return Mathf.Max(parsedWidth, baseWidth);
             }
+
+            return baseWidth;
         }
 
         public static float GetRoadElevation(string roadCategory)
@@ -246,7 +250,7 @@ namespace RoadMemory.Builders
         )
         {
             const int segments = 16;
-            float radius = customRadius > 0f ? customRadius : (node.degree >= 4 ? 3.8f : 2.8f);
+            float radius = customRadius > 0f ? customRadius : (node.degree >= 4 ? 5.2f : 4.0f);
             float y = 0.051f;
 
             var verts = new Vector3[segments + 1];

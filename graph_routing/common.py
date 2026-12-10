@@ -25,7 +25,16 @@ def load_network(path=NETWORK_JSON):
 
 
 def is_drivable(seg):
-    return seg["road_category"] != "pedestrian_path"
+    if seg["road_category"] == "pedestrian_path":
+        return False
+    try:
+        from src.campus_boundary import get_campus_segment_ids
+        campus_ids = get_campus_segment_ids()
+        if campus_ids and seg["road_segment_id"] not in campus_ids:
+            return False
+    except Exception:
+        pass
+    return True
 
 
 def speed_kmh(seg):

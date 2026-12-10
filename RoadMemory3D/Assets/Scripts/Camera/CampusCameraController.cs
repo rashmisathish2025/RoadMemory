@@ -261,17 +261,17 @@ namespace RoadMemory.CameraTools
 
         private void OnGUI()
         {
-            GUI.Box(new Rect(12, 12, 380, 82), GUIContent.none);
+            GUI.Box(new Rect(12, 62, 380, 82), GUIContent.none);
             GUI.Label(
-                new Rect(20, 16, 365, 24),
+                new Rect(20, 66, 365, 24),
                 $"RoadMemory 3D — VIT Vellore | Mode: {activeMode}"
             );
-            if (GUI.Button(new Rect(20, 42, 82, 24), "1: Aerial")) SetMode(CampusCameraMode.Aerial);
-            if (GUI.Button(new Rect(108, 42, 95, 24), "2: Walk")) SetMode(CampusCameraMode.GroundWalk);
-            if (GUI.Button(new Rect(209, 42, 92, 24), "3: Vehicle")) SetMode(CampusCameraMode.VehicleFollow);
-            if (GUI.Button(new Rect(307, 42, 72, 24), "R: Reset")) ResetToOverview();
+            if (GUI.Button(new Rect(20, 92, 82, 24), "1: Aerial")) SetMode(CampusCameraMode.Aerial);
+            if (GUI.Button(new Rect(108, 92, 95, 24), "2: Walk")) SetMode(CampusCameraMode.GroundWalk);
+            if (GUI.Button(new Rect(209, 92, 92, 24), "3: Vehicle")) SetMode(CampusCameraMode.VehicleFollow);
+            if (GUI.Button(new Rect(307, 92, 72, 24), "R: Reset")) ResetToOverview();
             GUI.Label(
-                new Rect(20, 68, 365, 22),
+                new Rect(20, 118, 365, 22),
                 "Click Game view: WASD Move | Q/E Height | Right-Drag Look | Scroll Zoom"
             );
         }
